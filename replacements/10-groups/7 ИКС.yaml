@@ -4022,5 +4022,88 @@ dates:
           sourceSha256: 52ddb57ac78ab8fae7e1650d2295300435e2c252b7d07b00793975bd98c576fc
     replacements:
       - *a118
+  2026-11-30:
+    date: 2026-11-30
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-11-30
+        day: Понедельник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 9f063120496eafc0777ac4a135c0b0233da468d5a7652f7ef63a187b4fb3f109
+          fetchedAt: 2026-11-28T17:29:59.180Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ac41f-5434"
+          lastModified: Sat, 28 Nov 2026 12:07:59 GMT
+        replacements:
+          - &a119
+            date: 2026-11-30
+            group: 7 ИКС
+            lessonNumbers:
+              - 0
+            type: cancel
+            original:
+              raw: МДК 01.01
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 75
+              rawGroupName: 7 ИКС
+              rawLessonNumbers: "0"
+              rawOriginal: МДК 01.01
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a120
+            date: 2026-11-30
+            group: 7 ИКС
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: УП 06 пгр 2
+            replacement:
+              raw: Информ. Ефимова А.С.
+              room: к.34
+            source:
+              shift: first
+              row: 76
+              rawGroupName: 7 ИКС
+              rawLessonNumbers: "2"
+              rawOriginal: УП 06 пгр 2
+              rawReplacement: Информ. Ефимова А.С.
+              rawRoom: к.34
+          - &a121
+            date: 2026-11-30
+            group: 7 ИКС
+            lessonNumbers:
+              - 3
+              - 4
+            type: replace
+            original:
+              raw: УП 06 пгр 2, ..
+            replacement:
+              raw: МДК 06.01 Богачев Е.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 77
+              rawGroupName: 7 ИКС
+              rawLessonNumbers: 3,4
+              rawOriginal: УП 06 пгр 2, ..
+              rawReplacement: МДК 06.01 Богачев Е.В.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a119
+      - *a120
+      - *a121
 diagnostics: []
-semanticHash: 59ae55e8ac40e966e1d47d4dd28610957f4de5ccab256a4169b5afd8b3fea87e
+semanticHash: 41c652eecddf8640ea8f072a226caba7a6ca505f1224db83812b7403a00b1649

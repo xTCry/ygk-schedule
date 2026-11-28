@@ -2616,7 +2616,7 @@ dates:
         day: Суббота
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2647,8 +2647,75 @@ dates:
               rawReplacement: МДК 02.03 Зайцев Р.А.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-11-30
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: e4080935763e7311c3ca0a55823d0365869f88f5178f50a11e37ff35ad4ec6fb
     replacements:
       - *a75
+  2026-11-30:
+    date: 2026-11-30
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-11-30
+        day: Понедельник
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: e4080935763e7311c3ca0a55823d0365869f88f5178f50a11e37ff35ad4ec6fb
+          fetchedAt: 2026-11-28T17:29:59.188Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0ac597-26e4"
+          lastModified: Sat, 28 Nov 2026 12:14:15 GMT
+        replacements:
+          - &a76
+            date: 2026-11-30
+            group: СА1-41
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: МДК03.02
+            replacement:
+              raw: 1,2 п/гр. Грехова Е.И.
+              room: Б305
+            source:
+              shift: second
+              row: 11
+              rawGroupName: СА1-41
+              rawLessonNumbers: "3"
+              rawOriginal: МДК03.02
+              rawReplacement: 1,2 п/гр. Грехова Е.И.
+              rawRoom: Б305
+          - &a77
+            date: 2026-11-30
+            group: СА1-41
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: МДК 02.03
+            replacement:
+              raw: 1,2 п/гр. Зайцев Р.А.
+              room: Б304
+            source:
+              shift: second
+              row: 12
+              rawGroupName: СА1-41
+              rawLessonNumbers: "4"
+              rawOriginal: МДК 02.03
+              rawReplacement: 1,2 п/гр. Зайцев Р.А.
+              rawRoom: Б304
+        diagnostics: []
+    replacements:
+      - *a76
+      - *a77
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -2679,4 +2746,4 @@ diagnostics:
       date: 2026-09-23
       shift: second
       sourceSha256: de5024a8471bcc89243463615c019b8cbbdabecab5607001203f66bb38ddc4b4
-semanticHash: 42e11fc0aff05f691b912faea10ebc77ba4ddff839b5bad7ca5f9601b46e78e0
+semanticHash: 5c240c5d8485ea24f756f88af57945461127282ac7c6b5a74ad354690fda0536

@@ -3683,7 +3683,7 @@ dates:
         day: Суббота
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3734,8 +3734,95 @@ dates:
               rawReplacement: 1,2 п/гр. Пономаренко В.С.
               rawRoom: Б407,Б406
         diagnostics: []
+        finalizedBy:
+          date: 2026-11-30
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: e4080935763e7311c3ca0a55823d0365869f88f5178f50a11e37ff35ad4ec6fb
     replacements:
       - *a99
       - *a100
+  2026-11-30:
+    date: 2026-11-30
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-11-30
+        day: Понедельник
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: e4080935763e7311c3ca0a55823d0365869f88f5178f50a11e37ff35ad4ec6fb
+          fetchedAt: 2026-11-28T17:29:59.188Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0ac597-26e4"
+          lastModified: Sat, 28 Nov 2026 12:14:15 GMT
+        replacements:
+          - &a101
+            date: 2026-11-30
+            group: РК1-33
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: Инф.технол.
+            replacement:
+              raw: 1,2 п/гр. Пономаренко В.С.
+              room: ДОТ
+            source:
+              shift: second
+              row: 34
+              rawGroupName: РК1-33
+              rawLessonNumbers: "2"
+              rawOriginal: Инф.технол.
+              rawReplacement: 1,2 п/гр. Пономаренко В.С.
+              rawRoom: ДОТ
+          - &a102
+            date: 2026-11-30
+            group: РК1-33
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: МДК 03.02
+            replacement:
+              raw: МДК 04.01 Анисимова С.А.Рудина М.И
+              room: ДОТ
+            source:
+              shift: second
+              row: 35
+              rawGroupName: РК1-33
+              rawLessonNumbers: "4"
+              rawOriginal: МДК 03.02
+              rawReplacement: МДК 04.01 Анисимова С.А.Рудина М.И
+              rawRoom: ДОТ
+          - &a103
+            date: 2026-11-30
+            group: РК1-33
+            lessonNumbers:
+              - 5
+            type: replace
+            original:
+              raw: МДК 04.03
+            replacement:
+              raw: 1,2 п/гр. Пономаренко В.С.
+              room: ДОТ
+            source:
+              shift: second
+              row: 36
+              rawGroupName: РК1-33
+              rawLessonNumbers: "5"
+              rawOriginal: МДК 04.03
+              rawReplacement: 1,2 п/гр. Пономаренко В.С.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a101
+      - *a102
+      - *a103
 diagnostics: []
-semanticHash: 05070171aa6ee9ed0c54a42563f49d472edc56eb24bbd0fa7f10916177d083e4
+semanticHash: f4136687647fee9de5dc1bc218cf88da6be517e8db5a38e52f9e4cdd40df038b

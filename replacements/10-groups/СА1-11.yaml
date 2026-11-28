@@ -2174,5 +2174,67 @@ dates:
           sourceSha256: 52ddb57ac78ab8fae7e1650d2295300435e2c252b7d07b00793975bd98c576fc
     replacements:
       - *a55
+  2026-11-30:
+    date: 2026-11-30
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-11-30
+        day: Понедельник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 9f063120496eafc0777ac4a135c0b0233da468d5a7652f7ef63a187b4fb3f109
+          fetchedAt: 2026-11-28T17:29:59.180Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ac41f-5434"
+          lastModified: Sat, 28 Nov 2026 12:07:59 GMT
+        replacements:
+          - &a56
+            date: 2026-11-30
+            group: СА1-11
+            lessonNumbers:
+              - 0
+            type: replace
+            original:
+              raw: Разг. о важном
+            replacement:
+              raw: История Свободина Н.В.
+              room: Б508
+            source:
+              shift: first
+              row: 44
+              rawGroupName: СА1-11
+              rawLessonNumbers: "0"
+              rawOriginal: Разг. о важном
+              rawReplacement: История Свободина Н.В.
+              rawRoom: Б508
+          - &a57
+            date: 2026-11-30
+            group: СА1-11
+            lessonNumbers:
+              - 2
+            type: cancel
+            original:
+              raw: Обществ.
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 43
+              rawGroupName: СА1-11
+              rawLessonNumbers: "2"
+              rawOriginal: Обществ.
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a56
+      - *a57
 diagnostics: []
-semanticHash: 21857745421da62fdf9acba1915c384949bc7e61dad9276389a809e9516fd712
+semanticHash: af50532b5607ed741a3277d6df1e52f1f1c66e2c9960d73a54a4432814604ddc

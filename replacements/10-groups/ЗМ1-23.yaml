@@ -1443,7 +1443,7 @@ dates:
         day: Суббота
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1473,7 +1473,54 @@ dates:
               rawReplacement: 1,2 п/гр.Ин.язык Махрова Н.Н.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-11-30
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 9f063120496eafc0777ac4a135c0b0233da468d5a7652f7ef63a187b4fb3f109
     replacements:
       - *a39
+  2026-11-30:
+    date: 2026-11-30
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-11-30
+        day: Понедельник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 9f063120496eafc0777ac4a135c0b0233da468d5a7652f7ef63a187b4fb3f109
+          fetchedAt: 2026-11-28T17:29:59.180Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ac41f-5434"
+          lastModified: Sat, 28 Nov 2026 12:07:59 GMT
+        replacements:
+          - &a40
+            date: 2026-11-30
+            group: ЗМ1-23
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: Физкультура
+            replacement:
+              raw: Осн.геодез. Сивачева М.С.
+              room: А202
+            source:
+              shift: first
+              row: 53
+              rawGroupName: ЗМ1-23
+              rawLessonNumbers: "1"
+              rawOriginal: Физкультура
+              rawReplacement: Осн.геодез. Сивачева М.С.
+              rawRoom: А202
+        diagnostics: []
+    replacements:
+      - *a40
 diagnostics: []
-semanticHash: f3dea69f51a40a0623d6c846f7bbd48a4bf472c70a2fcec3c54ea090c2e10409
+semanticHash: a3b3a2b6716eacecdba47b5adedfa04ef7a997b0d53182bba11bb30d75bbadb3

@@ -3396,7 +3396,7 @@ dates:
         day: Суббота
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3428,7 +3428,54 @@ dates:
               rawReplacement: Истор. Ушкало Ю.А
               rawRoom: Б402,А203
         diagnostics: []
+        finalizedBy:
+          date: 2026-11-30
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 9f063120496eafc0777ac4a135c0b0233da468d5a7652f7ef63a187b4fb3f109
     replacements:
       - *a94
+  2026-11-30:
+    date: 2026-11-30
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-11-30
+        day: Понедельник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 9f063120496eafc0777ac4a135c0b0233da468d5a7652f7ef63a187b4fb3f109
+          fetchedAt: 2026-11-28T17:29:59.180Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ac41f-5434"
+          lastModified: Sat, 28 Nov 2026 12:07:59 GMT
+        replacements:
+          - &a95
+            date: 2026-11-30
+            group: СТ1-15
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: Инд.проект пгр
+            replacement:
+              raw: Обществ.Утешев В.В
+              room: А202
+            source:
+              shift: first
+              row: 38
+              rawGroupName: СТ1-15
+              rawLessonNumbers: "3"
+              rawOriginal: Инд.проект пгр
+              rawReplacement: Обществ.Утешев В.В
+              rawRoom: А202
+        diagnostics: []
+    replacements:
+      - *a95
 diagnostics: []
-semanticHash: c8bc4356f8e1b5338e1448befa1c17b4cd26217e2c7fd4ff8df4c58c8f1894f4
+semanticHash: 3a10372a137c5329bfee44f1a8708e32b0ee698231f864994e6bdd8a58a870e1

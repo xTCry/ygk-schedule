@@ -2278,7 +2278,7 @@ dates:
         day: Суббота
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2327,9 +2327,57 @@ dates:
               rawReplacement: МДК 03.02 Бобкова Е.А.
               rawRoom: Б507
         diagnostics: []
+        finalizedBy:
+          date: 2026-11-30
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: e4080935763e7311c3ca0a55823d0365869f88f5178f50a11e37ff35ad4ec6fb
     replacements:
       - *a56
       - *a57
+  2026-11-30:
+    date: 2026-11-30
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-11-30
+        day: Понедельник
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: e4080935763e7311c3ca0a55823d0365869f88f5178f50a11e37ff35ad4ec6fb
+          fetchedAt: 2026-11-28T17:29:59.188Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0ac597-26e4"
+          lastModified: Sat, 28 Nov 2026 12:14:15 GMT
+        replacements:
+          - &a58
+            date: 2026-11-30
+            group: РК1-41
+            lessonNumbers:
+              - 3
+              - 4
+            type: replace
+            original:
+              raw: УП 01.03
+            replacement:
+              raw: 1,2 п/гр. Пономаренко В.С.
+              room: ДОТ
+            source:
+              shift: second
+              row: 29
+              rawGroupName: РК1-41
+              rawLessonNumbers: 3,4
+              rawOriginal: УП 01.03
+              rawReplacement: 1,2 п/гр. Пономаренко В.С.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a58
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -2360,4 +2408,4 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-semanticHash: aa7376205e2025feb095a27d1551df60c0546319ed12d03085dfe6620808778e
+semanticHash: 4c428be53b334fa8cc9dad6f340a029a7813404c1e63d5cd91590725ddf51731

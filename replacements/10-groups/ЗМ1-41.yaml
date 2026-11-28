@@ -2584,7 +2584,7 @@ dates:
         day: Суббота
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2651,10 +2651,57 @@ dates:
               rawReplacement: Снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-11-30
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 9f063120496eafc0777ac4a135c0b0233da468d5a7652f7ef63a187b4fb3f109
     replacements:
       - *a65
       - *a66
       - *a67
+  2026-11-30:
+    date: 2026-11-30
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-11-30
+        day: Понедельник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 9f063120496eafc0777ac4a135c0b0233da468d5a7652f7ef63a187b4fb3f109
+          fetchedAt: 2026-11-28T17:29:59.180Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ac41f-5434"
+          lastModified: Sat, 28 Nov 2026 12:07:59 GMT
+        replacements:
+          - &a68
+            date: 2026-11-30
+            group: ЗМ1-41
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: МДК 04.01
+            replacement:
+              raw: МДК 03.01 Воробьева Н.Е.
+              room: ДОТ
+            source:
+              shift: first
+              row: 45
+              rawGroupName: ЗМ1-41
+              rawLessonNumbers: "2"
+              rawOriginal: МДК 04.01
+              rawReplacement: МДК 03.01 Воробьева Н.Е.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a68
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -2685,4 +2732,4 @@ diagnostics:
       date: 2026-09-25
       shift: first
       sourceSha256: 9de4232229dd55a601b1918f1030d6d80842ae4b201f3cb9b7b333ab1955b12f
-semanticHash: be5f5603c702d721d36a41ea07b8cde33959ac5231e34722f2e83b870062804c
+semanticHash: c3ecf00e07536058a91108c03359eda3a53532150835659ad799b3bfb456a5d4

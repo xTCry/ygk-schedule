@@ -1801,7 +1801,7 @@ dates:
         day: Суббота
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -1848,8 +1848,55 @@ dates:
               rawReplacement: Снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-11-30
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: e4080935763e7311c3ca0a55823d0365869f88f5178f50a11e37ff35ad4ec6fb
     replacements:
       - *a48
       - *a49
+  2026-11-30:
+    date: 2026-11-30
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-11-30
+        day: Понедельник
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: e4080935763e7311c3ca0a55823d0365869f88f5178f50a11e37ff35ad4ec6fb
+          fetchedAt: 2026-11-28T17:29:59.188Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0ac597-26e4"
+          lastModified: Sat, 28 Nov 2026 12:14:15 GMT
+        replacements:
+          - &a50
+            date: 2026-11-30
+            group: ЭК1-21
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: ОФГ
+            replacement:
+              raw: Математика Саввина Е.А.
+              room: Ф302
+            source:
+              shift: second
+              row: 2
+              rawGroupName: ЭК1-21
+              rawLessonNumbers: "4"
+              rawOriginal: ОФГ
+              rawReplacement: Математика Саввина Е.А.
+              rawRoom: Ф302
+        diagnostics: []
+    replacements:
+      - *a50
 diagnostics: []
-semanticHash: f8744d809bb696c7b676e3f82fdc545376dc161b625eab1cd61764cf63d2604e
+semanticHash: 2484b4e59e63354ac6ffebfaddbf612ca36af5b3834050583e9064f7e34b9815

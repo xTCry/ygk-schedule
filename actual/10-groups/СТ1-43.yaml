@@ -3350,6 +3350,134 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
               status: scheduled
               replacements: []
+  2026-11-30:
+    date: 2026-11-30
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-11-30
+        day: Понедельник
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 9f063120496eafc0777ac4a135c0b0233da468d5a7652f7ef63a187b4fb3f109
+          fetchedAt: 2026-11-28T17:29:59.180Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ac41f-5434"
+          lastModified: Sat, 28 Nov 2026 12:07:59 GMT
+      second:
+        date: 2026-11-30
+        day: Понедельник
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: e4080935763e7311c3ca0a55823d0365869f88f5178f50a11e37ff35ad4ec6fb
+          fetchedAt: 2026-11-28T17:29:59.188Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0ac597-26e4"
+          lastModified: Sat, 28 Nov 2026 12:14:15 GMT
+    groups:
+      СТ1-43:
+        group: СТ1-43
+        date: 2026-11-30
+        day: Понедельник
+        lessons:
+          - number: 1
+            variants:
+              - subject: МДК.03.01 Т.1.3. Правовое обеспечение профессиональной деятельности
+                teacher: Серых Л.В.
+                room: ДОТ
+                weekType: both
+                sourceRow: 53
+            source:
+              sheet: СТ 4 курс
+              rowStart: 53
+              rowEnd: 54
+              rawGroupName: СТ1-43/СТ1-44
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements: []
+          - number: 2
+            variants:
+              - subject: Общие сведения об инженерных сетях территорий и зданий
+                teacher: Нечипорук.О.Л.
+                room: ДОТ
+                weekType: both
+                sourceRow: 55
+            source:
+              sheet: СТ 4 курс
+              rowStart: 55
+              rowEnd: 56
+              rawGroupName: СТ1-43/СТ1-44
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements: []
+          - number: 3
+            variants:
+              - subject: МДК 01.02
+                teacher: Шалопьева Е.Н.
+                room: ДОТ
+                weekType: both
+                subgroup: "1"
+                rawSubject: МДК 01.02 п/гр 1 Шалопьева Е.Н.
+                rawTeacher: Шалопьева Е.Н.
+                rawRoom: ДОТ
+                sourceRow: 2
+            source:
+              sheet: СТ 4 курс
+              rowStart: 57
+              rowEnd: 58
+              rawGroupName: СТ1-43/СТ1-44
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a6
+                  date: 2026-11-30
+                  group: СТ1-43
+                  lessonNumbers:
+                    - 3
+                    - 4
+                  type: replace
+                  original:
+                    raw: Физкультура, ...
+                  replacement:
+                    raw: МДК 01.02 п/гр 1 Шалопьева Е.Н.
+                    room: ДОТ
+                  source:
+                    shift: first
+                    row: 2
+                    rawGroupName: СТ1-43
+                    rawLessonNumbers: 3,4
+                    rawOriginal: Физкультура, ...
+                    rawReplacement: МДК 01.02 п/гр 1 Шалопьева Е.Н.
+                    rawRoom: ДОТ
+                lessonNumber: 3
+                strategy: subject-word-mention
+          - number: 4
+            variants:
+              - subject: МДК 01.02
+                teacher: Шалопьева Е.Н.
+                room: ДОТ
+                weekType: both
+                subgroup: "1"
+                rawSubject: МДК 01.02 п/гр 1 Шалопьева Е.Н.
+                rawTeacher: Шалопьева Е.Н.
+                rawRoom: ДОТ
+                sourceRow: 2
+            source: null
+            status: scheduled
+            replacements:
+              - replacement: *a6
+                lessonNumber: 4
+                strategy: ellipsis-continuation
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3382,7 +3510,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-43
-      baseSourceFiles: &a6
+      baseSourceFiles: &a7
         - so.xlsx
       requestedSubject: УП
       requestedSubgroups:
@@ -3440,7 +3568,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-43
-      baseSourceFiles: *a6
+      baseSourceFiles: *a7
       requestedSubject: УП
       requestedSubgroups:
         - "2"
@@ -3466,4 +3594,4 @@ diagnostics:
       date: 2026-09-23
       shift: first
       sourceSha256: e651dcf513b1b449e3816673d75b904788c94ef5c0313fafaf367d44f9bb372b
-semanticHash: 7c2165f0166a103ac67657e8d51d0fc9389cc9c3b78c560d59ab0c389d323e74
+semanticHash: 8c0efaeec8888bd74cb8d7813af15b6da7eda28ccba587be926819d4a3420be8
