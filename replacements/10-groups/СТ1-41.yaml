@@ -1102,6 +1102,48 @@ dates:
       - *a27
       - *a28
       - *a29
+  2026-12-01:
+    date: 2026-12-01
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-01
+        day: Вторник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
+          fetchedAt: 2026-11-30T22:21:44.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0d71c4-5349"
+          lastModified: Mon, 30 Nov 2026 12:53:24 GMT
+        replacements:
+          - &a30
+            date: 2026-12-01
+            group: СТ1-41
+            lessonNumbers:
+              - 4
+            type: add
+            original: null
+            replacement:
+              raw: Ин.язык Девлитянс О.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 58
+              rawGroupName: СТ1-41
+              rawLessonNumbers: "4"
+              rawOriginal: ""
+              rawReplacement: Ин.язык Девлитянс О.В.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a30
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -1132,4 +1174,4 @@ diagnostics:
       date: 2026-09-28
       shift: first
       sourceSha256: d7c285a2ac984e80bb095454160508f2224089ef27597a00f65cf5d29188abaf
-semanticHash: 298ea156dbe5c292648b5b6e28cb793562ce34e2af13e41e55d112b8b82eb733
+semanticHash: 21be08ced667c7fd36d2160e71a9527bf5c81dbd11dba4ebd7e2a09d6f57447d

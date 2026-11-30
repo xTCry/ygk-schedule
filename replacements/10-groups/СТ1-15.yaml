@@ -3444,7 +3444,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3475,7 +3475,75 @@ dates:
               rawReplacement: Обществ.Утешев В.В
               rawRoom: А202
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-01
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
     replacements:
       - *a95
+  2026-12-01:
+    date: 2026-12-01
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-01
+        day: Вторник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
+          fetchedAt: 2026-11-30T22:21:44.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0d71c4-5349"
+          lastModified: Mon, 30 Nov 2026 12:53:24 GMT
+        replacements:
+          - &a96
+            date: 2026-12-01
+            group: СТ1-15
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: Ин.язык
+            replacement:
+              raw: 1,2 п/гр. Девлитянс О.В.
+              room: А201
+            source:
+              shift: first
+              row: 36
+              rawGroupName: СТ1-15
+              rawLessonNumbers: "2"
+              rawOriginal: Ин.язык
+              rawReplacement: 1,2 п/гр. Девлитянс О.В.
+              rawRoom: А201
+          - &a97
+            date: 2026-12-01
+            group: СТ1-15
+            lessonNumbers:
+              - 3
+              - 4
+            type: replace
+            original:
+              raw: Осн.шахм.игры, ...
+            replacement:
+              raw: История Ушкало Ю.А
+              room: ДОТ
+            source:
+              shift: first
+              row: 37
+              rawGroupName: СТ1-15
+              rawLessonNumbers: 3,4
+              rawOriginal: Осн.шахм.игры, ...
+              rawReplacement: История Ушкало Ю.А
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a96
+      - *a97
 diagnostics: []
-semanticHash: 3a10372a137c5329bfee44f1a8708e32b0ee698231f864994e6bdd8a58a870e1
+semanticHash: e3376c6c39c579fcfcafdf2eeac2dbd73ca698958aa497a53c35c7beed400da0

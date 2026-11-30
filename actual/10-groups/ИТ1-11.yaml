@@ -7266,6 +7266,106 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
               status: scheduled
               replacements: []
+  2026-12-01:
+    date: 2026-12-01
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-01
+        day: Вторник
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
+          fetchedAt: 2026-11-30T22:21:44.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0d71c4-5349"
+          lastModified: Mon, 30 Nov 2026 12:53:24 GMT
+      second:
+        date: 2026-12-01
+        day: Вторник
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: afb45c7d8da1cdd0c093e3147cc7f90a0fb776842af3726c9e2eaf3e9afe0596
+          fetchedAt: 2026-11-30T22:21:44.840Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0d6684-2835"
+          lastModified: Mon, 30 Nov 2026 12:05:24 GMT
+    groups:
+      ИТ1-11:
+        group: ИТ1-11
+        date: 2026-12-01
+        day: Вторник
+        lessons:
+          - number: 0
+            variants:
+              - subject: Математика
+                teacher: Пухова Ю.Г.
+                room: М208
+                weekType: both
+                sourceRow: 259
+            source:
+              sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+              rowStart: 259
+              rowEnd: 260
+              rawGroupName: ИТ1-11/ИТ1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: scheduled
+            replacements: []
+          - number: 1
+            variants:
+              - subject: Физическая культура
+                teacher: Куликова А.А.
+                room: Сп.зал
+                weekType: both
+                sourceRow: 261
+            source:
+              sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+              rowStart: 261
+              rowEnd: 262
+              rawGroupName: ИТ1-11/ИТ1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: scheduled
+            replacements: []
+          - number: 2
+            variants: []
+            source:
+              sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+              rowStart: 263
+              rowEnd: 264
+              rawGroupName: ИТ1-11/ИТ1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: cancelled
+            replacements:
+              - replacement:
+                  date: 2026-12-01
+                  group: ИТ1-11
+                  lessonNumbers:
+                    - 2
+                  type: cancel
+                  original:
+                    raw: Биология
+                  replacement:
+                    raw: Снято
+                  source:
+                    shift: first
+                    row: 31
+                    rawGroupName: ИТ1-11
+                    rawLessonNumbers: "2"
+                    rawOriginal: Биология
+                    rawReplacement: Снято
+                    rawRoom: ""
+                lessonNumber: 2
+                strategy: exact-subject
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -7309,4 +7409,4 @@ diagnostics:
         - oit_1sem.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 47465652b8f997b0e3325393c5bc286010f65b3af9c9b94904060a7e882bb4a5
+semanticHash: c56ea7202fc34f16ea9292d5ca1aa64a805d464b2f2c4280654aa03946a1a2e0

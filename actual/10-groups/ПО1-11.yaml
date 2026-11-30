@@ -7345,7 +7345,7 @@ dates:
         date: 2026-11-30
         day: Понедельник
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -7355,11 +7355,15 @@ dates:
           shift: first
           etag: W/"6b0ac41f-5434"
           lastModified: Sat, 28 Nov 2026 12:07:59 GMT
+        finalizedBy:
+          date: 2026-12-01
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
       second:
         date: 2026-11-30
         day: Понедельник
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -7369,6 +7373,10 @@ dates:
           shift: second
           etag: W/"6b0ac597-26e4"
           lastModified: Sat, 28 Nov 2026 12:14:15 GMT
+        finalizedBy:
+          date: 2026-12-01
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: afb45c7d8da1cdd0c093e3147cc7f90a0fb776842af3726c9e2eaf3e9afe0596
     groups:
       ПО1-11:
         group: ПО1-11
@@ -7460,6 +7468,70 @@ dates:
                 lessonNumber: 3
                 strategy: subject-abbreviation
         unresolvedReplacements: []
+        frozenBase:
+          scheduleVersion: 0f4abf67a6bed9a0f3d953a58525057b40fbb1b8a97ce4c50686b2f5decc58df
+          dataRevision: d7a396b4c1e668e9940d28e0447eb7c08979c46b
+          lessons:
+            - number: 0
+              variants:
+                - subject: Разговоры о важном
+                  teacher: Королева Ю.А.
+                  room: В102
+                  weekType: both
+                  sourceRow: 3
+              source:
+                sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+                rowStart: 3
+                rowEnd: 4
+                rawGroupName: ПО1-11/ПО1-12
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+              status: scheduled
+              replacements: []
+            - number: 1
+              variants:
+                - subject: Математика
+                  teacher: Шереметьева Н.В.
+                  room: М106
+                  weekType: denominator
+                  sourceRow: 6
+              source:
+                sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+                rowStart: 5
+                rowEnd: 6
+                rawGroupName: ПО1-11/ПО1-12
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+              status: scheduled
+              replacements: []
+            - number: 2
+              variants:
+                - subject: История
+                  teacher: Свободина Н.В.
+                  room: Б502
+                  weekType: both
+                  sourceRow: 7
+              source:
+                sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+                rowStart: 7
+                rowEnd: 8
+                rawGroupName: ПО1-11/ПО1-12
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+              status: scheduled
+              replacements: []
+            - number: 3
+              variants:
+                - subject: Основы профессиональной деятельности
+                  teacher: Вакансия
+                  room: Б403
+                  weekType: denominator
+                  sourceRow: 10
+              source:
+                sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+                rowStart: 9
+                rowEnd: 10
+                rawGroupName: ПО1-11/ПО1-12
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+              status: scheduled
+              replacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -7551,4 +7623,4 @@ diagnostics:
         - oit_1sem.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 1251d990b1dec733fb5856cb9936721872a85d27454737231f08da028834bf35
+semanticHash: 89b0e581e96ec090b5f44e97297c99841c10a61882c3cf1ff65f72531683e1d5

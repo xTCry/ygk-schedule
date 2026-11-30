@@ -6001,7 +6001,7 @@ dates:
         date: 2026-11-30
         day: Понедельник
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -6011,11 +6011,15 @@ dates:
           shift: first
           etag: W/"6b0ac41f-5434"
           lastModified: Sat, 28 Nov 2026 12:07:59 GMT
+        finalizedBy:
+          date: 2026-12-01
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
       second:
         date: 2026-11-30
         day: Понедельник
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -6025,6 +6029,10 @@ dates:
           shift: second
           etag: W/"6b0ac597-26e4"
           lastModified: Sat, 28 Nov 2026 12:14:15 GMT
+        finalizedBy:
+          date: 2026-12-01
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: afb45c7d8da1cdd0c093e3147cc7f90a0fb776842af3726c9e2eaf3e9afe0596
     groups:
       ЭК1-21:
         group: ЭК1-21
@@ -6102,6 +6110,57 @@ dates:
                 lessonNumber: 4
                 strategy: subject-word-mention
         unresolvedReplacements: []
+        frozenBase:
+          scheduleVersion: 0f4abf67a6bed9a0f3d953a58525057b40fbb1b8a97ce4c50686b2f5decc58df
+          dataRevision: d7a396b4c1e668e9940d28e0447eb7c08979c46b
+          lessons:
+            - number: 2
+              variants:
+                - subject: Статистика
+                  teacher: Багон А.А.
+                  room: Ф104
+                  weekType: both
+                  sourceRow: 3
+              source:
+                sheet: " ЭК1-21 ЭК1-31"
+                rowStart: 3
+                rowEnd: 4
+                rawGroupName: ЭК1-21/ЭК1-22
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+              status: scheduled
+              replacements: []
+            - number: 3
+              variants:
+                - subject: Основы финансовой грамотности
+                  teacher: Сафронова Л.Н.
+                  room: Ф302
+                  weekType: denominator
+                  rawSubject: "Основы финансовой грамотности "
+                  sourceRow: 6
+              source:
+                sheet: " ЭК1-21 ЭК1-31"
+                rowStart: 5
+                rowEnd: 6
+                rawGroupName: ЭК1-21/ЭК1-22
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+              status: scheduled
+              replacements: []
+            - number: 4
+              variants:
+                - subject: Основы финансовой грамотности
+                  teacher: Сафронова Л.Н.
+                  room: Ф302
+                  weekType: both
+                  rawSubject: "Основы финансовой грамотности "
+                  sourceRow: 7
+              source:
+                sheet: " ЭК1-21 ЭК1-31"
+                rowStart: 7
+                rowEnd: 8
+                rawGroupName: ЭК1-21/ЭК1-22
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+              status: scheduled
+              replacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -6161,4 +6220,4 @@ diagnostics:
           sourceRow: 11
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-semanticHash: b9b30c8a7699552e47a62fd2c284708fa1b3234633de05831b36fb7838e3c7ff
+semanticHash: 1b5873312ae49d59745e732dd84c0257ec4154ee5241bff7d4d54a75b265f4ff

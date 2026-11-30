@@ -1918,7 +1918,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -1949,7 +1949,74 @@ dates:
               rawReplacement: Комп.сети Юров А.А.
               rawRoom: Б308
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-01
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: afb45c7d8da1cdd0c093e3147cc7f90a0fb776842af3726c9e2eaf3e9afe0596
     replacements:
       - *a52
+  2026-12-01:
+    date: 2026-12-01
+    day: Вторник
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-01
+        day: Вторник
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: afb45c7d8da1cdd0c093e3147cc7f90a0fb776842af3726c9e2eaf3e9afe0596
+          fetchedAt: 2026-11-30T22:21:44.840Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0d6684-2835"
+          lastModified: Mon, 30 Nov 2026 12:05:24 GMT
+        replacements:
+          - &a53
+            date: 2026-12-01
+            group: ИС1-31
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: УП 02
+            replacement:
+              raw: Комп.сети Юров А.А.
+              room: ДОТ
+            source:
+              shift: second
+              row: 10
+              rawGroupName: ИС1-31
+              rawLessonNumbers: "3"
+              rawOriginal: УП 02
+              rawReplacement: Комп.сети Юров А.А.
+              rawRoom: ДОТ
+          - &a54
+            date: 2026-12-01
+            group: ИС1-31
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: УП 02
+            replacement:
+              raw: МДК 02.03 Кувшинова В.А.
+              room: ДОТ
+            source:
+              shift: second
+              row: 11
+              rawGroupName: ИС1-31
+              rawLessonNumbers: "4"
+              rawOriginal: УП 02
+              rawReplacement: МДК 02.03 Кувшинова В.А.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a53
+      - *a54
 diagnostics: []
-semanticHash: effd7d3d1c129018ff78cf7affe08f372c8a857c020c4ca18a5263e5748872a5
+semanticHash: 6ab3bc6c48b3cdcff3a54298ab94f572701bd8bdfa8063f2f01a88cf9f6a2377

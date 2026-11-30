@@ -1455,7 +1455,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1486,7 +1486,92 @@ dates:
               rawReplacement: /теория Кощеев В.В
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-01
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
     replacements:
       - *a37
+  2026-12-01:
+    date: 2026-12-01
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-01
+        day: Вторник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
+          fetchedAt: 2026-11-30T22:21:44.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0d71c4-5349"
+          lastModified: Mon, 30 Nov 2026 12:53:24 GMT
+        replacements:
+          - &a38
+            date: 2026-12-01
+            group: СТ1-21
+            lessonNumbers:
+              - 2
+            type: cancel
+            original:
+              raw: Физкультура
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 9
+              rawGroupName: СТ1-21
+              rawLessonNumbers: "2"
+              rawOriginal: Физкультура
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a39
+            date: 2026-12-01
+            group: СТ1-21
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: Тех.механика
+            replacement:
+              raw: 1,2 п/гр. Кощеев В.В.
+              room: М207
+            source:
+              shift: first
+              row: 7
+              rawGroupName: СТ1-21
+              rawLessonNumbers: "3"
+              rawOriginal: Тех.механика
+              rawReplacement: 1,2 п/гр. Кощеев В.В.
+              rawRoom: М207
+          - &a40
+            date: 2026-12-01
+            group: СТ1-21
+            lessonNumbers:
+              - 4
+            type: add
+            original: null
+            replacement:
+              raw: Тех.механика п/гр 2 Кощеев В.В. п/гр 1 - по расписанию
+              room: М207 Б406
+            source:
+              shift: first
+              row: 8
+              rawGroupName: СТ1-21
+              rawLessonNumbers: "4"
+              rawOriginal: ""
+              rawReplacement: Тех.механика п/гр 2 Кощеев В.В. п/гр 1 - по расписанию
+              rawRoom: М207 Б406
+        diagnostics: []
+    replacements:
+      - *a38
+      - *a39
+      - *a40
 diagnostics: []
-semanticHash: 4525130b9efb2a52707803effb658026ac934bd64b585c018f0c1da75fe0dcf2
+semanticHash: f52924c35728190d320e983299af3d89c87926e9688de497bffb8faa186f38f9

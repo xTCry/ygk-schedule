@@ -2749,7 +2749,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2799,9 +2799,75 @@ dates:
               rawReplacement: ОС и среды Гудкова А.Л
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-01
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
     replacements:
       - *a73
       - *a74
+  2026-12-01:
+    date: 2026-12-01
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-01
+        day: Вторник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
+          fetchedAt: 2026-11-30T22:21:44.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0d71c4-5349"
+          lastModified: Mon, 30 Nov 2026 12:53:24 GMT
+        replacements:
+          - &a75
+            date: 2026-12-01
+            group: ИС1-21
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: Осн.алгорит.
+            replacement:
+              raw: 1,2 п/гр. Вершинина Н.А.
+              room: Б301
+            source:
+              shift: first
+              row: 15
+              rawGroupName: ИС1-21
+              rawLessonNumbers: "1"
+              rawOriginal: Осн.алгорит.
+              rawReplacement: 1,2 п/гр. Вершинина Н.А.
+              rawRoom: Б301
+          - &a76
+            date: 2026-12-01
+            group: ИС1-21
+            lessonNumbers:
+              - 3
+            type: cancel
+            original:
+              raw: Психол.общ.
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 16
+              rawGroupName: ИС1-21
+              rawLessonNumbers: "3"
+              rawOriginal: Психол.общ.
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a75
+      - *a76
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -2863,4 +2929,4 @@ diagnostics:
       date: 2026-11-26
       shift: first
       sourceSha256: 5f3d2503e22acd3bfcadd83eafa36e63f63155cb66d58f1c5bfdf93302e1775f
-semanticHash: 4b18ae86a371612f37e056cf725ab5844a4a6fce955bb2c6e94a51e752dae179
+semanticHash: f32b58084c974bcac3bc7077e82c61e744e0f0ac52f7a01077a7e3ea94183dde

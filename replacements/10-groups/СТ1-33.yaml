@@ -2293,7 +2293,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2362,9 +2362,115 @@ dates:
               rawReplacement: Утешев В.В
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-01
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: afb45c7d8da1cdd0c093e3147cc7f90a0fb776842af3726c9e2eaf3e9afe0596
     replacements:
       - *a60
       - *a61
       - *a62
+  2026-12-01:
+    date: 2026-12-01
+    day: Вторник
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-01
+        day: Вторник
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: afb45c7d8da1cdd0c093e3147cc7f90a0fb776842af3726c9e2eaf3e9afe0596
+          fetchedAt: 2026-11-30T22:21:44.840Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0d6684-2835"
+          lastModified: Mon, 30 Nov 2026 12:05:24 GMT
+        replacements:
+          - &a63
+            date: 2026-12-01
+            group: СТ1-33
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: Инф.технол.
+            replacement:
+              raw: /теория Костерина Е.В.
+              room: Б406
+            source:
+              shift: second
+              row: 22
+              rawGroupName: СТ1-33
+              rawLessonNumbers: "3"
+              rawOriginal: Инф.технол.
+              rawReplacement: /теория Костерина Е.В.
+              rawRoom: Б406
+          - &a64
+            date: 2026-12-01
+            group: СТ1-33
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: МДК 02.01 Т1.4
+            replacement:
+              raw: /теория Андреева Ю.Р.
+              room: Б204
+            source:
+              shift: second
+              row: 23
+              rawGroupName: СТ1-33
+              rawLessonNumbers: "4"
+              rawOriginal: МДК 02.01 Т1.4
+              rawReplacement: /теория Андреева Ю.Р.
+              rawRoom: Б204
+          - &a65
+            date: 2026-12-01
+            group: СТ1-33
+            lessonNumbers:
+              - 5
+            type: replace
+            original:
+              raw: МДк 01.01 пгр
+            replacement:
+              raw: МДК 02.01 Т1.4 /теория Андреева Ю.Р.
+              room: Б502
+            source:
+              shift: second
+              row: 24
+              rawGroupName: СТ1-33
+              rawLessonNumbers: "5"
+              rawOriginal: МДк 01.01 пгр
+              rawReplacement: МДК 02.01 Т1.4 /теория Андреева Ю.Р.
+              rawRoom: Б502
+          - &a66
+            date: 2026-12-01
+            group: СТ1-33
+            lessonNumbers:
+              - 6
+            type: cancel
+            original:
+              raw: МДк 01.01 пгр
+            replacement:
+              raw: Снято
+            source:
+              shift: second
+              row: 25
+              rawGroupName: СТ1-33
+              rawLessonNumbers: "6"
+              rawOriginal: МДк 01.01 пгр
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a63
+      - *a64
+      - *a65
+      - *a66
 diagnostics: []
-semanticHash: a606836f58530e39f5ac9f7bab1cc12dc24cb7404785b5f6684b5f87c9d82d59
+semanticHash: 9a8ed101c6287b6290b81e2de928e3ad78249dd8505bb493278cf07784983855

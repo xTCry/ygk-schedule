@@ -2190,7 +2190,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2240,8 +2240,74 @@ dates:
               rawReplacement: История России Матвеичева К.А.
               rawRoom: к.38
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-01
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
     replacements:
       - *a62
       - *a63
+  2026-12-01:
+    date: 2026-12-01
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-01
+        day: Вторник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
+          fetchedAt: 2026-11-30T22:21:44.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0d71c4-5349"
+          lastModified: Mon, 30 Nov 2026 12:53:24 GMT
+        replacements:
+          - &a64
+            date: 2026-12-01
+            group: 2 РЭУ
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: УП 01
+            replacement:
+              raw: МДК 01.02 Каргина В.А.
+              room: к.24
+            source:
+              shift: first
+              row: 89
+              rawGroupName: 2 РЭУ
+              rawLessonNumbers: "2"
+              rawOriginal: УП 01
+              rawReplacement: МДК 01.02 Каргина В.А.
+              rawRoom: к.24
+          - &a65
+            date: 2026-12-01
+            group: 2 РЭУ
+            lessonNumbers:
+              - 3
+            type: cancel
+            original:
+              raw: УП 01
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 90
+              rawGroupName: 2 РЭУ
+              rawLessonNumbers: "3"
+              rawOriginal: УП 01
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a64
+      - *a65
 diagnostics: []
-semanticHash: efb341c15e79d41d93fa55a14da73922c9d7aee808d2f4a9dbc2ef401b1855a0
+semanticHash: 3c8408923ddd13a486f0732b77dc065de6ef8945715a6603392c54af41b93635

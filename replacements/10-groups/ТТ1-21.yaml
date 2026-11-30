@@ -1850,7 +1850,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1881,7 +1881,92 @@ dates:
               rawReplacement: Тех.механика Дегтева И.Е
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-01
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
     replacements:
       - *a50
+  2026-12-01:
+    date: 2026-12-01
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-01
+        day: Вторник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
+          fetchedAt: 2026-11-30T22:21:44.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0d71c4-5349"
+          lastModified: Mon, 30 Nov 2026 12:53:24 GMT
+        replacements:
+          - &a51
+            date: 2026-12-01
+            group: ТТ1-21
+            lessonNumbers:
+              - 4
+            type: add
+            original: null
+            replacement:
+              raw: Материалов. Дегтева И.Е.
+              room: В102
+            source:
+              shift: first
+              row: 46
+              rawGroupName: ТТ1-21
+              rawLessonNumbers: "4"
+              rawOriginal: ""
+              rawReplacement: Материалов. Дегтева И.Е.
+              rawRoom: В102
+          - &a52
+            date: 2026-12-01
+            group: ТТ1-21
+            lessonNumbers:
+              - 5
+            type: replace
+            original:
+              raw: Инж.граф.
+            replacement:
+              raw: Материалов. Дегтева И.Е.
+              room: Б401
+            source:
+              shift: first
+              row: 47
+              rawGroupName: ТТ1-21
+              rawLessonNumbers: "5"
+              rawOriginal: Инж.граф.
+              rawReplacement: Материалов. Дегтева И.Е.
+              rawRoom: Б401
+          - &a53
+            date: 2026-12-01
+            group: ТТ1-21
+            lessonNumbers:
+              - 6
+            type: cancel
+            original:
+              raw: Тех.механика
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 48
+              rawGroupName: ТТ1-21
+              rawLessonNumbers: "6"
+              rawOriginal: Тех.механика
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a51
+      - *a52
+      - *a53
 diagnostics: []
-semanticHash: 41f0c665379e845a87e566a73dbc99f0887ffc3e559157f5e31fdc5015bdc725
+semanticHash: 50a903ce3faacf3151609046737717378645f1aa35ffc362ba2be93a06cb9ba6

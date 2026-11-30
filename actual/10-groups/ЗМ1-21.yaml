@@ -3900,6 +3900,138 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
               status: scheduled
               replacements: []
+  2026-12-01:
+    date: 2026-12-01
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-01
+        day: Вторник
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
+          fetchedAt: 2026-11-30T22:21:44.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0d71c4-5349"
+          lastModified: Mon, 30 Nov 2026 12:53:24 GMT
+      second:
+        date: 2026-12-01
+        day: Вторник
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: afb45c7d8da1cdd0c093e3147cc7f90a0fb776842af3726c9e2eaf3e9afe0596
+          fetchedAt: 2026-11-30T22:21:44.840Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0d6684-2835"
+          lastModified: Mon, 30 Nov 2026 12:05:24 GMT
+    groups:
+      ЗМ1-21:
+        group: ЗМ1-21
+        date: 2026-12-01
+        day: Вторник
+        lessons:
+          - number: 0
+            variants: []
+            source:
+              sheet: ЗМ1-21 ЗМ1-23
+              rowStart: 13
+              rowEnd: 14
+              rawGroupName: ЗМ1-21/ЗМ1-22
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: cancelled
+            replacements:
+              - replacement: &a13
+                  date: 2026-12-01
+                  group: ЗМ1-21
+                  lessonNumbers:
+                    - 0
+                    - 1
+                  type: cancel
+                  original:
+                    raw: МДК 01.01
+                  replacement:
+                    raw: Снято
+                  source:
+                    shift: first
+                    row: 54
+                    rawGroupName: ЗМ1-21
+                    rawLessonNumbers: 0,1
+                    rawOriginal: МДК 01.01
+                    rawReplacement: Снято
+                    rawRoom: ""
+                lessonNumber: 0
+                strategy: subject-module-code
+          - number: 1
+            variants: []
+            source:
+              sheet: ЗМ1-21 ЗМ1-23
+              rowStart: 15
+              rowEnd: 16
+              rawGroupName: ЗМ1-21/ЗМ1-22
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: cancelled
+            replacements:
+              - replacement: *a13
+                lessonNumber: 1
+                strategy: subject-module-code
+          - number: 2
+            variants:
+              - subject: Основы геологии, геоморфологии, почвоведения
+                teacher: Сивачева М.С.
+                room: Гео-кв.
+                weekType: both
+                sourceRow: 17
+            source:
+              sheet: ЗМ1-21 ЗМ1-23
+              rowStart: 17
+              rowEnd: 18
+              rawGroupName: ЗМ1-21/ЗМ1-22
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: scheduled
+            replacements: []
+          - number: 3
+            variants:
+              - subject: Матем.методы
+                teacher: Емелина Н.А.
+                room: Б502
+                weekType: both
+                rawSubject: Матем.методы Емелина Н.А.
+                rawTeacher: Емелина Н.А.
+                rawRoom: Б502
+                sourceRow: 55
+            source: null
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-01
+                  group: ЗМ1-21
+                  lessonNumbers:
+                    - 3
+                  type: add
+                  original: null
+                  replacement:
+                    raw: Матем.методы Емелина Н.А.
+                    room: Б502
+                  source:
+                    shift: first
+                    row: 55
+                    rawGroupName: ЗМ1-21
+                    rawLessonNumbers: "3"
+                    rawOriginal: ""
+                    rawReplacement: Матем.методы Емелина Н.А.
+                    rawRoom: Б502
+                lessonNumber: 3
+                strategy: add
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -3979,4 +4111,4 @@ diagnostics:
           sourceRow: 43
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: b502e389c20a26584a11ed16c69bee172adf7f8f2db6e390e22bbebbd00cba30
+semanticHash: cca8319628ffb47c7ef125d0a65a1e6a01f8e0f24f3e00049fce35b6e16ab687
