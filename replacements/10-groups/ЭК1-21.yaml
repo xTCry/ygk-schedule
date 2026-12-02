@@ -1902,5 +1902,66 @@ dates:
           sourceSha256: afb45c7d8da1cdd0c093e3147cc7f90a0fb776842af3726c9e2eaf3e9afe0596
     replacements:
       - *a50
+  2026-12-02:
+    date: 2026-12-02
+    day: Среда
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-02
+        day: Среда
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 165b62b106b44142669af711c2d27fa4299bbe9c4f1e74f217e6e7881fe01891
+          fetchedAt: 2026-12-02T06:48:35.005Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0ec9ac-2739"
+          lastModified: Tue, 01 Dec 2026 13:20:44 GMT
+        replacements:
+          - &a51
+            date: 2026-12-02
+            group: ЭК1-21
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: Физкультура Калачик Н.И.
+              room: Сп.зал
+            source:
+              shift: second
+              row: 8
+              rawGroupName: ЭК1-21
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: Физкультура Калачик Н.И.
+              rawRoom: Сп.зал
+          - &a52
+            date: 2026-12-02
+            group: ЭК1-21
+            lessonNumbers:
+              - 5
+            type: cancel
+            original:
+              raw: Ин.язык
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 9
+              rawGroupName: ЭК1-21
+              rawLessonNumbers: "5"
+              rawOriginal: Ин.язык
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a51
+      - *a52
 diagnostics: []
-semanticHash: 3adf431c61b8f73d6750f50f90def9c495fb55008ae7775522b860d6bc5c8e24
+semanticHash: a797add895c97746e0d2dbccb8f7636b28ba38f9478dd65978c0d02385bea9eb

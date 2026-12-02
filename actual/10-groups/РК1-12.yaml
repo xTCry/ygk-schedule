@@ -7569,6 +7569,106 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
               status: scheduled
               replacements: []
+  2026-12-02:
+    date: 2026-12-02
+    day: Среда
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-02
+        day: Среда
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 2e4527982e43245aa71f83e4548c214831cf0bdb312104e8eb0fcae385a363c6
+          fetchedAt: 2026-12-02T06:48:35.009Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ece9d-4f45"
+          lastModified: Tue, 01 Dec 2026 13:41:49 GMT
+      second:
+        date: 2026-12-02
+        day: Среда
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 165b62b106b44142669af711c2d27fa4299bbe9c4f1e74f217e6e7881fe01891
+          fetchedAt: 2026-12-02T06:48:35.005Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0ec9ac-2739"
+          lastModified: Tue, 01 Dec 2026 13:20:44 GMT
+    groups:
+      РК1-12:
+        group: РК1-12
+        date: 2026-12-02
+        day: Среда
+        lessons:
+          - number: 0
+            variants:
+              - subject: Литература
+                teacher: Новикова М.А.
+                room: Б501
+                weekType: both
+                sourceRow: 276
+            source:
+              sheet: 1 курс
+              rowStart: 276
+              rowEnd: 277
+              rawGroupName: РК1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+          - number: 1
+            variants:
+              - subject: Математика
+                teacher: Пухова Ю.Г.
+                room: М208
+                weekType: both
+                sourceRow: 278
+            source:
+              sheet: 1 курс
+              rowStart: 278
+              rowEnd: 279
+              rawGroupName: РК1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+          - number: 2
+            variants: []
+            source:
+              sheet: 1 курс
+              rowStart: 280
+              rowEnd: 281
+              rawGroupName: РК1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: cancelled
+            replacements:
+              - replacement:
+                  date: 2026-12-02
+                  group: РК1-12
+                  lessonNumbers:
+                    - 2
+                  type: cancel
+                  original:
+                    raw: Физкультура
+                  replacement:
+                    raw: снято
+                  source:
+                    shift: first
+                    row: 72
+                    rawGroupName: РК1-12
+                    rawLessonNumbers: "2"
+                    rawOriginal: Физкультура
+                    rawReplacement: снято
+                    rawRoom: ""
+                lessonNumber: 2
+                strategy: subject-word-mention
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -7591,4 +7691,4 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 96d38f45b6bc208ae167e8823eae3cf8d94de898d64ca902e3b34497e63d21b4
+semanticHash: 477eb48e383ddd42f407b412038a578f969b6b0fc9fecdf7d81df1f951cdb2d8

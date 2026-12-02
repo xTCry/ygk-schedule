@@ -1231,7 +1231,7 @@ dates:
         day: Вторник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1262,8 +1262,55 @@ dates:
               rawReplacement: 1,2 п/гр. Нестерова А.В.
               rawRoom: Ф306
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-02
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 2e4527982e43245aa71f83e4548c214831cf0bdb312104e8eb0fcae385a363c6
     replacements:
       - *a30
+  2026-12-02:
+    date: 2026-12-02
+    day: Среда
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-02
+        day: Среда
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 2e4527982e43245aa71f83e4548c214831cf0bdb312104e8eb0fcae385a363c6
+          fetchedAt: 2026-12-02T06:48:35.009Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ece9d-4f45"
+          lastModified: Tue, 01 Dec 2026 13:41:49 GMT
+        replacements:
+          - &a31
+            date: 2026-12-02
+            group: ЮС1-41
+            lessonNumbers:
+              - 0
+            type: replace
+            original:
+              raw: Осн.эколог.пр.
+            replacement:
+              raw: Экон.организации Сафронова Л.Н.
+              room: Ф405
+            source:
+              shift: first
+              row: 67
+              rawGroupName: ЮС1-41
+              rawLessonNumbers: "0"
+              rawOriginal: Осн.эколог.пр.
+              rawReplacement: Экон.организации Сафронова Л.Н.
+              rawRoom: Ф405
+        diagnostics: []
+    replacements:
+      - *a31
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -1294,4 +1341,4 @@ diagnostics:
       date: 2026-09-25
       shift: first
       sourceSha256: 9de4232229dd55a601b1918f1030d6d80842ae4b201f3cb9b7b333ab1955b12f
-semanticHash: 5080a2a4dff1f58199332b05be9ff3be90677e763efde6bba4ad7ea66812f16a
+semanticHash: da8ad267b8c3e6f7cb57abe61fbf495f296579e761f0aebf43447e6f42bec400

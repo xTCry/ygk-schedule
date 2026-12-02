@@ -1965,7 +1965,7 @@ dates:
         day: Вторник
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2015,8 +2015,55 @@ dates:
               rawReplacement: МДК 02.03 Кувшинова В.А.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-02
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 165b62b106b44142669af711c2d27fa4299bbe9c4f1e74f217e6e7881fe01891
     replacements:
       - *a53
       - *a54
+  2026-12-02:
+    date: 2026-12-02
+    day: Среда
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-02
+        day: Среда
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 165b62b106b44142669af711c2d27fa4299bbe9c4f1e74f217e6e7881fe01891
+          fetchedAt: 2026-12-02T06:48:35.005Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0ec9ac-2739"
+          lastModified: Tue, 01 Dec 2026 13:20:44 GMT
+        replacements:
+          - &a55
+            date: 2026-12-02
+            group: ИС1-31
+            lessonNumbers:
+              - 6
+            type: replace
+            original:
+              raw: МДК 06.02
+            replacement:
+              raw: КС Юров А.А.
+              room: Б309
+            source:
+              shift: second
+              row: 23
+              rawGroupName: ИС1-31
+              rawLessonNumbers: "6"
+              rawOriginal: МДК 06.02
+              rawReplacement: КС Юров А.А.
+              rawRoom: Б309
+        diagnostics: []
+    replacements:
+      - *a55
 diagnostics: []
-semanticHash: 6ab3bc6c48b3cdcff3a54298ab94f572701bd8bdfa8063f2f01a88cf9f6a2377
+semanticHash: 877d79b60064eabef403cea7036f76356897556df19c8722044284b26cfc4a06

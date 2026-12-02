@@ -3229,7 +3229,7 @@ dates:
         day: Вторник
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3279,8 +3279,74 @@ dates:
               rawReplacement: Рус.яз. и культ.Тихонов А.А
               rawRoom: Ф401
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-02
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 165b62b106b44142669af711c2d27fa4299bbe9c4f1e74f217e6e7881fe01891
     replacements:
       - *a92
       - *a93
+  2026-12-02:
+    date: 2026-12-02
+    day: Среда
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-02
+        day: Среда
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 165b62b106b44142669af711c2d27fa4299bbe9c4f1e74f217e6e7881fe01891
+          fetchedAt: 2026-12-02T06:48:35.005Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0ec9ac-2739"
+          lastModified: Tue, 01 Dec 2026 13:20:44 GMT
+        replacements:
+          - &a94
+            date: 2026-12-02
+            group: ЮР1-23
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: Доп.проф. Зеленцова Л.В.
+              room: Ф306
+            source:
+              shift: second
+              row: 2
+              rawGroupName: ЮР1-23
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: Доп.проф. Зеленцова Л.В.
+              rawRoom: Ф306
+          - &a95
+            date: 2026-12-02
+            group: ЮР1-23
+            lessonNumbers:
+              - 5
+            type: replace
+            original:
+              raw: Физкультура
+            replacement:
+              raw: Ин.язык Петрова У.В.Абрамова К.В.
+              room: Ф204Ф403
+            source:
+              shift: second
+              row: 3
+              rawGroupName: ЮР1-23
+              rawLessonNumbers: "5"
+              rawOriginal: Физкультура
+              rawReplacement: Ин.язык Петрова У.В.Абрамова К.В.
+              rawRoom: Ф204Ф403
+        diagnostics: []
+    replacements:
+      - *a94
+      - *a95
 diagnostics: []
-semanticHash: 703a337679563f6505e2b1f78e4b1e994fb6e9650658312bd851d6f5d098ee93
+semanticHash: 37437865dae07f570a5cbe3b53e4430707d98d099afbf2b3754c812842efadb2

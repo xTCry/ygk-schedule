@@ -6144,6 +6144,162 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
               status: scheduled
               replacements: []
+  2026-12-02:
+    date: 2026-12-02
+    day: Среда
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-02
+        day: Среда
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 2e4527982e43245aa71f83e4548c214831cf0bdb312104e8eb0fcae385a363c6
+          fetchedAt: 2026-12-02T06:48:35.009Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ece9d-4f45"
+          lastModified: Tue, 01 Dec 2026 13:41:49 GMT
+      second:
+        date: 2026-12-02
+        day: Среда
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 165b62b106b44142669af711c2d27fa4299bbe9c4f1e74f217e6e7881fe01891
+          fetchedAt: 2026-12-02T06:48:35.005Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0ec9ac-2739"
+          lastModified: Tue, 01 Dec 2026 13:20:44 GMT
+    groups:
+      АР1-13:
+        group: АР1-13
+        date: 2026-12-02
+        day: Среда
+        lessons:
+          - number: 0
+            variants:
+              - subject: Физика л/р
+                teacher: |-
+                  Галочкина Н.Н.
+                  Овсова К.С.
+                room: очно
+                weekType: denominator
+                sourceRow: 75
+                rawRoom: очно
+            source:
+              sheet: 1 курс
+              rowStart: 74
+              rowEnd: 75
+              rawGroupName: АР1-13/АР1-14
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a9
+                  date: 2026-12-02
+                  group: АР1-13
+                  lessonNumbers:
+                    - 0
+                    - 1
+                  type: replace
+                  original: null
+                  replacement:
+                    raw: по расписанию
+                    room: очно
+                  source:
+                    shift: first
+                    row: 48
+                    rawGroupName: АР1-13
+                    rawLessonNumbers: 0,1
+                    rawOriginal: ""
+                    rawReplacement: по расписанию
+                    rawRoom: очно
+                lessonNumber: 0
+                strategy: scheduled-room
+          - number: 1
+            variants:
+              - subject: Иностранный язык
+                teacher: |-
+                  Ткаченко Г.А.
+                  Темофеева Е.Н.
+                room: очно
+                weekType: both
+                sourceRow: 76
+                rawRoom: очно
+            source:
+              sheet: 1 курс
+              rowStart: 76
+              rowEnd: 77
+              rawGroupName: АР1-13/АР1-14
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements:
+              - replacement: *a9
+                lessonNumber: 1
+                strategy: scheduled-room
+          - number: 2
+            variants:
+              - subject: Математика
+                teacher: Климова А.А.
+                room: ДОТ
+                weekType: both
+                rawSubject: Математика Климова А.А.
+                rawTeacher: Климова А.А.
+                rawRoom: ДОТ
+                sourceRow: 24
+            source:
+              sheet: 1 курс
+              rowStart: 78
+              rowEnd: 79
+              rawGroupName: АР1-13/АР1-14
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a10
+                  date: 2026-12-02
+                  group: АР1-13
+                  lessonNumbers:
+                    - 2
+                    - 3
+                  type: replace
+                  original:
+                    raw: Математика...
+                  replacement:
+                    raw: Математика Климова А.А.
+                    room: ДОТ
+                  source:
+                    shift: first
+                    row: 24
+                    rawGroupName: АР1-13
+                    rawLessonNumbers: 2,3
+                    rawOriginal: Математика...
+                    rawReplacement: Математика Климова А.А.
+                    rawRoom: ДОТ
+                lessonNumber: 2
+                strategy: exact-subject
+          - number: 3
+            variants:
+              - subject: Математика
+                teacher: Климова А.А.
+                room: ДОТ
+                weekType: both
+                rawSubject: Математика Климова А.А.
+                rawTeacher: Климова А.А.
+                rawRoom: ДОТ
+                sourceRow: 24
+            source: null
+            status: scheduled
+            replacements:
+              - replacement: *a10
+                lessonNumber: 3
+                strategy: ellipsis-continuation
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -6166,4 +6322,4 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: fffeb57c5745aaf3854ce98aad1c3eb56805cc89ba5c12503a4e83d5ccf300ec
+semanticHash: d03f54bcf4fd5c7f220f3c09e70f4ddc90b99f3b15bbf0735dc9d6569dc47175

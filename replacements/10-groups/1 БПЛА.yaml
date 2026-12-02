@@ -4061,7 +4061,7 @@ dates:
         day: Вторник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -4128,9 +4128,77 @@ dates:
               rawReplacement: Снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-02
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 2e4527982e43245aa71f83e4548c214831cf0bdb312104e8eb0fcae385a363c6
     replacements:
       - *a124
       - *a125
       - *a126
+  2026-12-02:
+    date: 2026-12-02
+    day: Среда
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-02
+        day: Среда
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 2e4527982e43245aa71f83e4548c214831cf0bdb312104e8eb0fcae385a363c6
+          fetchedAt: 2026-12-02T06:48:35.009Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ece9d-4f45"
+          lastModified: Tue, 01 Dec 2026 13:41:49 GMT
+        replacements:
+          - &a127
+            date: 2026-12-02
+            group: 1 БПЛА
+            lessonNumbers:
+              - 0
+              - 1
+            type: cancel
+            original:
+              raw: УП 01 УП 04
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 81
+              rawGroupName: 1 БПЛА
+              rawLessonNumbers: 0,1
+              rawOriginal: УП 01 УП 04
+              rawReplacement: снято
+              rawRoom: ""
+          - &a128
+            date: 2026-12-02
+            group: 1 БПЛА
+            lessonNumbers:
+              - 2
+              - 3
+            type: replace
+            original:
+              raw: УП 04
+            replacement:
+              raw: Осн.авиц. Царькова Н.А.
+              room: к.25
+            source:
+              shift: first
+              row: 82
+              rawGroupName: 1 БПЛА
+              rawLessonNumbers: 2,3
+              rawOriginal: УП 04
+              rawReplacement: Осн.авиц. Царькова Н.А.
+              rawRoom: к.25
+        diagnostics: []
+    replacements:
+      - *a127
+      - *a128
 diagnostics: []
-semanticHash: be9366c42c01351c6d6b9ff3fefecebe277858f900afbcef4334fae316fe1fab
+semanticHash: 07c47a9e4b5feec050492f88f66687f068a06080b0b3eb80661f0128430b93d0

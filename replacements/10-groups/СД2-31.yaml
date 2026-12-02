@@ -1658,7 +1658,7 @@ dates:
         day: Вторник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1689,8 +1689,55 @@ dates:
               rawReplacement: МДК 03.01 Т1.3 Серых Л.В.
               rawRoom: Б508
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-02
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 2e4527982e43245aa71f83e4548c214831cf0bdb312104e8eb0fcae385a363c6
     replacements:
       - *a42
+  2026-12-02:
+    date: 2026-12-02
+    day: Среда
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-02
+        day: Среда
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 2e4527982e43245aa71f83e4548c214831cf0bdb312104e8eb0fcae385a363c6
+          fetchedAt: 2026-12-02T06:48:35.009Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ece9d-4f45"
+          lastModified: Tue, 01 Dec 2026 13:41:49 GMT
+        replacements:
+          - &a43
+            date: 2026-12-02
+            group: СД2-31
+            lessonNumbers:
+              - 5
+            type: replace
+            original:
+              raw: Экон.отрасли
+            replacement:
+              raw: ОПД Сафронова Л.Н.
+              room: Б402
+            source:
+              shift: first
+              row: 2
+              rawGroupName: СД2-31
+              rawLessonNumbers: "5"
+              rawOriginal: Экон.отрасли
+              rawReplacement: ОПД Сафронова Л.Н.
+              rawRoom: Б402
+        diagnostics: []
+    replacements:
+      - *a43
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -1721,4 +1768,4 @@ diagnostics:
       date: 2026-09-28
       shift: first
       sourceSha256: d7c285a2ac984e80bb095454160508f2224089ef27597a00f65cf5d29188abaf
-semanticHash: c758671bdbf42672e5be50289d7c95f999b1f2b50dad2786a80b8e8eb2dcabcd
+semanticHash: 4b1e6b7af0bcbbcf502775409ccf92e65a2ee044f0b6bfcbd7c83fa0bf42d342

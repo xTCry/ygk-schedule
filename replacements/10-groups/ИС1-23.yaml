@@ -3139,7 +3139,7 @@ dates:
         day: Вторник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3207,10 +3207,76 @@ dates:
               rawReplacement: Снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-02
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 2e4527982e43245aa71f83e4548c214831cf0bdb312104e8eb0fcae385a363c6
     replacements:
       - *a89
       - *a90
       - *a91
+  2026-12-02:
+    date: 2026-12-02
+    day: Среда
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-02
+        day: Среда
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 2e4527982e43245aa71f83e4548c214831cf0bdb312104e8eb0fcae385a363c6
+          fetchedAt: 2026-12-02T06:48:35.009Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ece9d-4f45"
+          lastModified: Tue, 01 Dec 2026 13:41:49 GMT
+        replacements:
+          - &a92
+            date: 2026-12-02
+            group: ИС1-23
+            lessonNumbers:
+              - 0
+            type: cancel
+            original:
+              raw: МДК 06.01
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 7
+              rawGroupName: ИС1-23
+              rawLessonNumbers: "0"
+              rawOriginal: МДК 06.01
+              rawReplacement: снято
+              rawRoom: ""
+          - &a93
+            date: 2026-12-02
+            group: ИС1-23
+            lessonNumbers:
+              - 1
+              - 2
+            type: replace
+            original: null
+            replacement:
+              raw: по расписанию
+              room: ДОТ
+            source:
+              shift: first
+              row: 8
+              rawGroupName: ИС1-23
+              rawLessonNumbers: 1,2
+              rawOriginal: ""
+              rawReplacement: по расписанию
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a92
+      - *a93
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3272,4 +3338,4 @@ diagnostics:
       date: 2026-11-21
       shift: first
       sourceSha256: dc986ad12f73fb8764d622ee5c2863a43e92d3af797c981be9a88d82325c9cc1
-semanticHash: a98159e2c810b9cf7ffb788d7c3c40689e7f1cfa054a0059667d27a1f03b2339
+semanticHash: cfd9992992393e7c8e9003d8c1f4c5bb15be8fbba7e88da88f09eb8b88b84192

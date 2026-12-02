@@ -8520,6 +8520,122 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
               status: scheduled
               replacements: []
+  2026-12-02:
+    date: 2026-12-02
+    day: Среда
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-02
+        day: Среда
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 2e4527982e43245aa71f83e4548c214831cf0bdb312104e8eb0fcae385a363c6
+          fetchedAt: 2026-12-02T06:48:35.009Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ece9d-4f45"
+          lastModified: Tue, 01 Dec 2026 13:41:49 GMT
+      second:
+        date: 2026-12-02
+        day: Среда
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 165b62b106b44142669af711c2d27fa4299bbe9c4f1e74f217e6e7881fe01891
+          fetchedAt: 2026-12-02T06:48:35.005Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0ec9ac-2739"
+          lastModified: Tue, 01 Dec 2026 13:20:44 GMT
+    groups:
+      АР1-42:
+        group: АР1-42
+        date: 2026-12-02
+        day: Среда
+        lessons:
+          - number: 4
+            variants:
+              - subject: МДК 02.02 Основы строительного производства
+                teacher: Хухарева Н.Е.
+                room: ДОТ
+                weekType: both
+                sourceRow: 230
+            source:
+              sheet: АР1-21 АР1-31 АР1-32 АР1-41
+              rowStart: 230
+              rowEnd: 231
+              rawGroupName: АР1-42
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+          - number: 5
+            variants:
+              - subject: МДК 02.02
+                teacher: Гасенина М.П.
+                room: ДОТ
+                weekType: both
+                rawSubject: МДК 02.02 Гасенина М.П.
+                rawTeacher: Гасенина М.П.
+                rawRoom: ДОТ
+                sourceRow: 34
+            source:
+              sheet: АР1-21 АР1-31 АР1-32 АР1-41
+              rowStart: 232
+              rowEnd: 233
+              rawGroupName: АР1-42
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a19
+                  date: 2026-12-02
+                  group: АР1-42
+                  lessonNumbers:
+                    - 5
+                    - 6
+                  type: replace
+                  original:
+                    raw: Ин.яз.МДК 02.02
+                  replacement:
+                    raw: МДК 02.02 Гасенина М.П.
+                    room: ДОТ
+                  source:
+                    shift: second
+                    row: 34
+                    rawGroupName: АР1-42
+                    rawLessonNumbers: 5,6
+                    rawOriginal: Ин.яз.МДК 02.02
+                    rawReplacement: МДК 02.02 Гасенина М.П.
+                    rawRoom: ДОТ
+                lessonNumber: 5
+                strategy: subject-word-mention
+          - number: 6
+            variants:
+              - subject: МДК 02.02
+                teacher: Гасенина М.П.
+                room: ДОТ
+                weekType: both
+                rawSubject: МДК 02.02 Гасенина М.П.
+                rawTeacher: Гасенина М.П.
+                rawRoom: ДОТ
+                sourceRow: 34
+            source:
+              sheet: АР1-21 АР1-31 АР1-32 АР1-41
+              rowStart: 234
+              rowEnd: 235
+              rawGroupName: АР1-42
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements:
+              - replacement: *a19
+                lessonNumber: 6
+                strategy: subject-module-code
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -8646,4 +8762,4 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-semanticHash: 6eb4268d31daed0cc5a2699806024be6e0c371341a176437f74374e145407d91
+semanticHash: 5c8517ddfda1daa0c21157408c65b237855ec542e7efed1ebdfce284c5aa81cf

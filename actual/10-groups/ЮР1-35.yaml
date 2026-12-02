@@ -4649,7 +4649,7 @@ dates:
         date: 2026-12-01
         day: Вторник
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -4659,11 +4659,15 @@ dates:
           shift: first
           etag: W/"6b0d71c4-5349"
           lastModified: Mon, 30 Nov 2026 12:53:24 GMT
+        finalizedBy:
+          date: 2026-12-02
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 2e4527982e43245aa71f83e4548c214831cf0bdb312104e8eb0fcae385a363c6
       second:
         date: 2026-12-01
         day: Вторник
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -4673,6 +4677,10 @@ dates:
           shift: second
           etag: W/"6b0d6684-2835"
           lastModified: Mon, 30 Nov 2026 12:05:24 GMT
+        finalizedBy:
+          date: 2026-12-02
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 165b62b106b44142669af711c2d27fa4299bbe9c4f1e74f217e6e7881fe01891
     groups:
       ЮР1-35:
         group: ЮР1-35
@@ -4783,6 +4791,57 @@ dates:
                 lessonNumber: 4
                 strategy: subject-module-code
         unresolvedReplacements: []
+        frozenBase:
+          scheduleVersion: 0f4abf67a6bed9a0f3d953a58525057b40fbb1b8a97ce4c50686b2f5decc58df
+          dataRevision: d7a396b4c1e668e9940d28e0447eb7c08979c46b
+          lessons:
+            - number: 2
+              variants:
+                - subject: МДК.01.02 Трудовое право
+                  teacher: Грак А.М.
+                  room: Ф104
+                  weekType: both
+                  sourceRow: 101
+              source:
+                sheet: "ЮР1-31 ЮР1-33  ЮР1-35 "
+                rowStart: 101
+                rowEnd: 102
+                rawGroupName: ЮР1-35 / ЮР1-36
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+              status: scheduled
+              replacements: []
+            - number: 3
+              variants:
+                - subject: МДК 03.02 Правовые основы социальной работы с отдельными категориями
+                    граждан
+                  teacher: Грак А.М.
+                  room: Ф107
+                  weekType: both
+                  sourceRow: 103
+              source:
+                sheet: "ЮР1-31 ЮР1-33  ЮР1-35 "
+                rowStart: 103
+                rowEnd: 104
+                rawGroupName: ЮР1-35 / ЮР1-36
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+              status: scheduled
+              replacements: []
+            - number: 4
+              variants:
+                - subject: МДК 03.01 Право социального обеспечения
+                  teacher: Малышева Н.А.
+                  room: Ф401
+                  weekType: denominator
+                  rawSubject: "МДК 03.01 Право социального обеспечения "
+                  sourceRow: 106
+              source:
+                sheet: "ЮР1-31 ЮР1-33  ЮР1-35 "
+                rowStart: 105
+                rowEnd: 106
+                rawGroupName: ЮР1-35 / ЮР1-36
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+              status: scheduled
+              replacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -4832,4 +4891,4 @@ diagnostics:
         - out.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 667b97adc02bc0e8c642391bdc45e31490eb6bff88b54f16cf06d3fc774a3de9
+semanticHash: 21f393d72652abe6a8870b7944ac9539e62698cd79b97b27a26fc535cd0b46d4

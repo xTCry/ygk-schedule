@@ -3270,7 +3270,7 @@ dates:
         day: Вторник
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3339,9 +3339,77 @@ dates:
               rawReplacement: МДК 02.02 Павлова А.В.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-02
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 165b62b106b44142669af711c2d27fa4299bbe9c4f1e74f217e6e7881fe01891
     replacements:
       - *a89
       - *a90
       - *a91
+  2026-12-02:
+    date: 2026-12-02
+    day: Среда
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-02
+        day: Среда
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 165b62b106b44142669af711c2d27fa4299bbe9c4f1e74f217e6e7881fe01891
+          fetchedAt: 2026-12-02T06:48:35.005Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0ec9ac-2739"
+          lastModified: Tue, 01 Dec 2026 13:20:44 GMT
+        replacements:
+          - &a92
+            date: 2026-12-02
+            group: РК1-31
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: ОФГ
+            replacement:
+              raw: МДК 04.01 Анисимова С.А.Пономаренко В.С.
+              room: Б309Б305
+            source:
+              shift: second
+              row: 41
+              rawGroupName: РК1-31
+              rawLessonNumbers: "4"
+              rawOriginal: ОФГ
+              rawReplacement: МДК 04.01 Анисимова С.А.Пономаренко В.С.
+              rawRoom: Б309Б305
+          - &a93
+            date: 2026-12-02
+            group: РК1-31
+            lessonNumbers:
+              - 5
+              - 6
+            type: replace
+            original:
+              raw: МДК 02.01 МДК 04.03
+            replacement:
+              raw: МДК 02.02 Павлова А.В.
+              room: А202
+            source:
+              shift: second
+              row: 42
+              rawGroupName: РК1-31
+              rawLessonNumbers: 5,6
+              rawOriginal: МДК 02.01 МДК 04.03
+              rawReplacement: МДК 02.02 Павлова А.В.
+              rawRoom: А202
+        diagnostics: []
+    replacements:
+      - *a92
+      - *a93
 diagnostics: []
-semanticHash: 6f65d23a97b56d28855816c15dc0440d454552ef56fe169668e7e4a93e3899f6
+semanticHash: 227753edf3b974d0ece65b5667567c2589a69dcf7f26812ced90a25115b1b5f1

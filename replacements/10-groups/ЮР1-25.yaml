@@ -3087,7 +3087,7 @@ dates:
         day: Вторник
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3155,9 +3155,75 @@ dates:
               rawReplacement: МДК 03.01 Ребрищева Л.П.
               rawRoom: Ф201
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-02
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 165b62b106b44142669af711c2d27fa4299bbe9c4f1e74f217e6e7881fe01891
     replacements:
       - *a89
       - *a90
       - *a91
+  2026-12-02:
+    date: 2026-12-02
+    day: Среда
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-02
+        day: Среда
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 165b62b106b44142669af711c2d27fa4299bbe9c4f1e74f217e6e7881fe01891
+          fetchedAt: 2026-12-02T06:48:35.005Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b0ec9ac-2739"
+          lastModified: Tue, 01 Dec 2026 13:20:44 GMT
+        replacements:
+          - &a92
+            date: 2026-12-02
+            group: ЮР1-25
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: Доп.проф. Зеленцова Л.В.
+              room: Ф306
+            source:
+              shift: second
+              row: 6
+              rawGroupName: ЮР1-25
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: Доп.проф. Зеленцова Л.В.
+              rawRoom: Ф306
+          - &a93
+            date: 2026-12-02
+            group: ЮР1-25
+            lessonNumbers:
+              - 5
+            type: replace
+            original:
+              raw: История России
+            replacement:
+              raw: Физкультура Калачик Н.И.
+              room: Сп.зал
+            source:
+              shift: second
+              row: 7
+              rawGroupName: ЮР1-25
+              rawLessonNumbers: "5"
+              rawOriginal: История России
+              rawReplacement: Физкультура Калачик Н.И.
+              rawRoom: Сп.зал
+        diagnostics: []
+    replacements:
+      - *a92
+      - *a93
 diagnostics: []
-semanticHash: 0f8ab86fbb3cbe58e6dd983d20d11cfa60ab5b7aac16517191e0285f60abf6b8
+semanticHash: 6a3b3b5e558c0494eee6dc2d42fda95d17276e7153a21ce0fc8ef27d053c08b4
