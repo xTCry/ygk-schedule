@@ -3903,7 +3903,7 @@ dates:
         day: Среда
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3954,8 +3954,74 @@ dates:
               rawReplacement: 1,2 п/гр.МДК 04.03 Пономаренко В.С.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-03
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 34a63ba1d0936e01d53bc8479ac7a276ef7a5c33ac2583af6a7307834006ac9e
     replacements:
       - *a106
       - *a107
+  2026-12-03:
+    date: 2026-12-03
+    day: Четверг
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-03
+        day: Четверг
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 34a63ba1d0936e01d53bc8479ac7a276ef7a5c33ac2583af6a7307834006ac9e
+          fetchedAt: 2026-12-02T14:03:52.634Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1021d7-22d5"
+          lastModified: Wed, 02 Dec 2026 13:49:11 GMT
+        replacements:
+          - &a108
+            date: 2026-12-03
+            group: РК1-33
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: МДК 04.01 Анисимова С.А.Рудина М.И.
+              room: Б305Б302
+            source:
+              shift: second
+              row: 29
+              rawGroupName: РК1-33
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: МДК 04.01 Анисимова С.А.Рудина М.И.
+              rawRoom: Б305Б302
+          - &a109
+            date: 2026-12-03
+            group: РК1-33
+            lessonNumbers:
+              - 5
+            type: replace
+            original:
+              raw: УП 02 МДК 02.01
+            replacement:
+              raw: УП 02 п/гр.2 Павлова А.В. МДК 02.01 п/гр.1 Кожешкурт А.В.
+              room: Б305Б502
+            source:
+              shift: second
+              row: 30
+              rawGroupName: РК1-33
+              rawLessonNumbers: "5"
+              rawOriginal: УП 02 МДК 02.01
+              rawReplacement: УП 02 п/гр.2 Павлова А.В. МДК 02.01 п/гр.1 Кожешкурт А.В.
+              rawRoom: Б305Б502
+        diagnostics: []
+    replacements:
+      - *a108
+      - *a109
 diagnostics: []
-semanticHash: 31b84d81e950f970d7b0b8c9059aee1503def562ea74960ebfb82aa5aa7eeebc
+semanticHash: b1dc2ee6fab22e6a1dcb1930ab5f9ac079241f09d0f1698c7eed55ddf4fbe9dc

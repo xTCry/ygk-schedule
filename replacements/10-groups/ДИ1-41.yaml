@@ -3785,6 +3785,69 @@ dates:
           sourceSha256: 165b62b106b44142669af711c2d27fa4299bbe9c4f1e74f217e6e7881fe01891
     replacements:
       - *a113
+  2026-12-03:
+    date: 2026-12-03
+    day: Четверг
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-03
+        day: Четверг
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 34a63ba1d0936e01d53bc8479ac7a276ef7a5c33ac2583af6a7307834006ac9e
+          fetchedAt: 2026-12-02T14:03:52.634Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1021d7-22d5"
+          lastModified: Wed, 02 Dec 2026 13:49:11 GMT
+        replacements:
+          - &a114
+            date: 2026-12-03
+            group: ДИ1-41
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: МДК 01.01
+            replacement:
+              raw: МДК 02.01 Ремизова А.И.Голубева Т.С.
+              room: ДОТ
+            source:
+              shift: second
+              row: 24
+              rawGroupName: ДИ1-41
+              rawLessonNumbers: "2"
+              rawOriginal: МДК 01.01
+              rawReplacement: МДК 02.01 Ремизова А.И.Голубева Т.С.
+              rawRoom: ДОТ
+          - &a115
+            date: 2026-12-03
+            group: ДИ1-41
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: МДК 01.02
+            replacement:
+              raw: МДК 04.01 Малашкевич Д.А.
+              room: ДОТ
+            source:
+              shift: second
+              row: 25
+              rawGroupName: ДИ1-41
+              rawLessonNumbers: "3"
+              rawOriginal: МДК 01.02
+              rawReplacement: МДК 04.01 Малашкевич Д.А.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a114
+      - *a115
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3815,4 +3878,4 @@ diagnostics:
       date: 2026-09-24
       shift: second
       sourceSha256: c010be2f64b020fa9d32f1d921acb38625c8a539e424db58d6c571c9d5322602
-semanticHash: 9351f3fe3c3b1c70dcf728fc04861e6bfa02aed6a340ee2cd5dde4edf4bb716a
+semanticHash: fccb996a2eab6f77ff247e7f097b7984fcb2965218c2a3e091974f0a05aeb781
