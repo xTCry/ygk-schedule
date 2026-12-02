@@ -5419,7 +5419,131 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/ort.xlsx
               status: scheduled
               replacements: []
+  2026-12-03:
+    date: 2026-12-03
+    day: Четверг
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-03
+        day: Четверг
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 733d6103dc0e0663dba280dcee670ad4597ae7137cd573a883e3ab32dccff208
+          fetchedAt: 2026-12-02T12:34:09.956Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ffc2c-5966"
+          lastModified: Wed, 02 Dec 2026 11:08:28 GMT
+    groups:
+      13 ДОУ:
+        group: 13 ДОУ
+        date: 2026-12-03
+        day: Четверг
+        lessons:
+          - number: 2
+            variants:
+              - subject: Иностранный язык в профессиональной деятельности
+                teacher: Вакансия
+                room: к.биб
+                weekType: denominator
+                sourceRow: 188
+            source:
+              sheet: 3 курс
+              rowStart: 187
+              rowEnd: 188
+              rawGroupName: 13 ДОУ
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/ort.xlsx
+            status: scheduled
+            replacements: []
+          - number: 3
+            variants:
+              - subject: Основы бережливого производства
+                teacher: Царькова Н.А.
+                room: к.25
+                weekType: both
+                sourceRow: 189
+            source:
+              sheet: 3 курс
+              rowStart: 189
+              rowEnd: 190
+              rawGroupName: 13 ДОУ
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/ort.xlsx
+            status: scheduled
+            replacements: []
+          - number: 4
+            variants:
+              - subject: Физическая культура
+                teacher: Шпынов Ю.Г.
+                room: сп.зал
+                weekType: both
+                sourceRow: 191
+            source:
+              sheet: 3 курс
+              rowStart: 191
+              rowEnd: 192
+              rawGroupName: 13 ДОУ
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/ort.xlsx
+            status: scheduled
+            replacements: []
+        unresolvedReplacements:
+          - replacement:
+              date: 2026-12-03
+              group: 13 ДОУ
+              lessonNumbers:
+                - 3
+              type: replace
+              original:
+                raw: ОБД
+              replacement:
+                raw: Экон.организации Матвеичева О.В.
+                room: к.38
+              source:
+                shift: first
+                row: 85
+                rawGroupName: 13 ДОУ
+                rawLessonNumbers: "3"
+                rawOriginal: ОБД
+                rawReplacement: Экон.организации Матвеичева О.В.
+                rawRoom: к.38
+            lessonNumber: 3
+            reason: original-not-matched
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «ОБД». По замене: «Экон.организации Матвеичева
+                О.В.». Аудитория: «к.38»."
+              room: к.38
 diagnostics:
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Исходная дисциплина из замены не совпала с парой базового расписания
+    fingerprint: 06454c451cd3ce80aa1b7ffeb47af1bc1b5c88d70ced23da00cb7f3b1d2f7ab0
+    sheet: "Замены: Первая смена"
+    row: 85
+    normalizedGroup: 13 ДОУ
+    rawValue: Экон.организации Матвеичева О.В.
+    context:
+      date: 2026-12-03
+      shift: first
+      sourceSha256: 733d6103dc0e0663dba280dcee670ad4597ae7137cd573a883e3ab32dccff208
+      lessonNumber: 3
+      type: replace
+      reason: original-not-matched
+      baseGroup: 13 ДОУ
+      baseSourceFiles:
+        - ort.xlsx
+      requestedSubject: ОБД
+      candidates:
+        - subject: Основы бережливого производства
+          teacher: Царькова Н.А.
+          room: к.25
+          sourceRow: 189
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
     severity: error
@@ -5582,4 +5706,4 @@ diagnostics:
           sourceRow: 196
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 7174264765a3c9f87bc61e9eca24179004aef4ffa6ebc604eb7f22178328d8b7
+semanticHash: 159bce81b60ab0cb7b1e7117af2cbbfec4729711d13205f49d1953698f520add

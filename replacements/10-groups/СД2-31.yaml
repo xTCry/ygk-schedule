@@ -1705,7 +1705,7 @@ dates:
         day: Среда
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1736,8 +1736,76 @@ dates:
               rawReplacement: ОПД Сафронова Л.Н.
               rawRoom: Б402
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-03
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 733d6103dc0e0663dba280dcee670ad4597ae7137cd573a883e3ab32dccff208
     replacements:
       - *a43
+  2026-12-03:
+    date: 2026-12-03
+    day: Четверг
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-03
+        day: Четверг
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 733d6103dc0e0663dba280dcee670ad4597ae7137cd573a883e3ab32dccff208
+          fetchedAt: 2026-12-02T12:34:09.956Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ffc2c-5966"
+          lastModified: Wed, 02 Dec 2026 11:08:28 GMT
+        replacements:
+          - &a44
+            date: 2026-12-03
+            group: СД2-31
+            lessonNumbers:
+              - 0
+              - 1
+            type: replace
+            original:
+              raw: МДК 01.02 п/гр.2
+            replacement:
+              raw: МДК 03.01 Т.1.3. Серых Л.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 4
+              rawGroupName: СД2-31
+              rawLessonNumbers: 0,1
+              rawOriginal: МДК 01.02 п/гр.2
+              rawReplacement: МДК 03.01 Т.1.3. Серых Л.В.
+              rawRoom: ДОТ
+          - &a45
+            date: 2026-12-03
+            group: СД2-31
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: МДК 01.02 п/гр.1
+            replacement:
+              raw: Физкультура Червякова А.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 5
+              rawGroupName: СД2-31
+              rawLessonNumbers: "2"
+              rawOriginal: МДК 01.02 п/гр.1
+              rawReplacement: Физкультура Червякова А.В.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a44
+      - *a45
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -1768,4 +1836,4 @@ diagnostics:
       date: 2026-09-28
       shift: first
       sourceSha256: d7c285a2ac984e80bb095454160508f2224089ef27597a00f65cf5d29188abaf
-semanticHash: 4b1e6b7af0bcbbcf502775409ccf92e65a2ee044f0b6bfcbd7c83fa0bf42d342
+semanticHash: 11e6f74127074f1120c0a3d439c7c50f146e78e1885e62ad910282e2cad5f5b5

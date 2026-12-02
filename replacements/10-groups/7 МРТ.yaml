@@ -1291,7 +1291,7 @@ dates:
         day: Среда
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1321,7 +1321,75 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-03
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 733d6103dc0e0663dba280dcee670ad4597ae7137cd573a883e3ab32dccff208
     replacements:
       - *a31
+  2026-12-03:
+    date: 2026-12-03
+    day: Четверг
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-03
+        day: Четверг
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 733d6103dc0e0663dba280dcee670ad4597ae7137cd573a883e3ab32dccff208
+          fetchedAt: 2026-12-02T12:34:09.956Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b0ffc2c-5966"
+          lastModified: Wed, 02 Dec 2026 11:08:28 GMT
+        replacements:
+          - &a32
+            date: 2026-12-03
+            group: 7 МРТ
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: МДК 03.01
+            replacement:
+              raw: МДК 03.02 Седова Н.А.
+              room: ДОТ
+            source:
+              shift: first
+              row: 83
+              rawGroupName: 7 МРТ
+              rawLessonNumbers: "1"
+              rawOriginal: МДК 03.01
+              rawReplacement: МДК 03.02 Седова Н.А.
+              rawRoom: ДОТ
+          - &a33
+            date: 2026-12-03
+            group: 7 МРТ
+            lessonNumbers:
+              - 2
+              - 3
+              - 4
+            type: replace
+            original: null
+            replacement:
+              raw: по расписанию
+              room: ДОТ
+            source:
+              shift: first
+              row: 84
+              rawGroupName: 7 МРТ
+              rawLessonNumbers: 2-4
+              rawOriginal: ""
+              rawReplacement: по расписанию
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a32
+      - *a33
 diagnostics: []
-semanticHash: 89b0bebf1e4912032e13ead4758ab73a227a8854cf1111df0ba984f09cbcb5ff
+semanticHash: 20b9b345f54380bf388a1446d9385ee92a0625486823c398db0b43434e7b4f94
