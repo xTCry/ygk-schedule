@@ -6565,6 +6565,141 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
               status: scheduled
               replacements: []
+  2026-12-04:
+    date: 2026-12-04
+    day: Пятница
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-04
+        day: Пятница
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: c3486333cc1dfb5ef9b59f572064f5df927a4b54f6960ee87291a70adbffbe46
+          fetchedAt: 2026-12-03T13:21:47.592Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b115df9-63cb"
+          lastModified: Thu, 03 Dec 2026 12:18:01 GMT
+    groups:
+      ЭК1-31:
+        group: ЭК1-31
+        date: 2026-12-04
+        day: Пятница
+        lessons:
+          - number: 1
+            variants:
+              - subject: МДК 04.02
+                teacher: Бежина М.И.
+                room: Ф107
+                weekType: both
+                rawSubject: МДК 04.02 Бежина М.И.
+                rawTeacher: Бежина М.И.
+                rawRoom: Ф107
+                sourceRow: 69
+            source:
+              sheet: " ЭК1-21 ЭК1-31"
+              rowStart: 80
+              rowEnd: 81
+              rawGroupName: ЭК1-31/ ЭК1-32
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a12
+                  date: 2026-12-04
+                  group: ЭК1-31
+                  lessonNumbers:
+                    - 1
+                    - 2
+                  type: replace
+                  original:
+                    raw: МДК 01.01
+                  replacement:
+                    raw: МДК 04.02 Бежина М.И.
+                    room: Ф107
+                  source:
+                    shift: first
+                    row: 69
+                    rawGroupName: ЭК1-31
+                    rawLessonNumbers: 1,2
+                    rawOriginal: МДК 01.01
+                    rawReplacement: МДК 04.02 Бежина М.И.
+                    rawRoom: Ф107
+                lessonNumber: 1
+                strategy: subject-module-code
+          - number: 2
+            variants:
+              - subject: МДК 04.02
+                teacher: Бежина М.И.
+                room: Ф107
+                weekType: both
+                rawSubject: МДК 04.02 Бежина М.И.
+                rawTeacher: Бежина М.И.
+                rawRoom: Ф107
+                sourceRow: 69
+            source:
+              sheet: " ЭК1-21 ЭК1-31"
+              rowStart: 82
+              rowEnd: 83
+              rawGroupName: ЭК1-31/ ЭК1-32
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+            status: scheduled
+            replacements:
+              - replacement: *a12
+                lessonNumber: 2
+                strategy: subject-module-code
+          - number: 3
+            variants:
+              - subject: Физическая культура
+                teacher: Калачик Н.И.
+                room: Сп.площ.
+                weekType: both
+                sourceRow: 84
+            source:
+              sheet: " ЭК1-21 ЭК1-31"
+              rowStart: 84
+              rowEnd: 85
+              rawGroupName: ЭК1-31/ ЭК1-32
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+            status: scheduled
+            replacements: []
+          - number: 4
+            variants:
+              - subject: Доп.проф.
+                teacher: Пугачева С.В.
+                room: Ф205
+                weekType: both
+                rawSubject: Доп.проф. Пугачева С.В.
+                rawTeacher: Пугачева С.В.
+                rawRoom: Ф205
+                sourceRow: 70
+            source: null
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-04
+                  group: ЭК1-31
+                  lessonNumbers:
+                    - 4
+                  type: add
+                  original: null
+                  replacement:
+                    raw: Доп.проф. Пугачева С.В.
+                    room: Ф205
+                  source:
+                    shift: first
+                    row: 70
+                    rawGroupName: ЭК1-31
+                    rawLessonNumbers: "4"
+                    rawOriginal: ""
+                    rawReplacement: Доп.проф. Пугачева С.В.
+                    rawRoom: Ф205
+                lessonNumber: 4
+                strategy: add
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -6639,7 +6774,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: ЭК1-31
-      baseSourceFiles: &a12
+      baseSourceFiles: &a13
         - out.xlsx
       requestedSubject: УП 04
       requestedSubgroups:
@@ -6696,7 +6831,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: ЭК1-31
-      baseSourceFiles: *a12
+      baseSourceFiles: *a13
       requestedSubject: УП 04
       requestedSubgroups:
         - "1"
@@ -6756,4 +6891,4 @@ diagnostics:
           sourceRow: 77
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: c2b82944379890a681b9b501e2ff47cb67c636e1b683d4117ac7e3dab1ae5598
+semanticHash: 468ab67b17c9f570e713f4730f6870fa7dfacdf25c0373323cdf625143e48965

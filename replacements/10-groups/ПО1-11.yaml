@@ -2294,7 +2294,7 @@ dates:
         day: Четверг
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2362,9 +2362,55 @@ dates:
               rawReplacement: Физкультура Куликова А.А.
               rawRoom: Сп.зал
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-04
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: c3486333cc1dfb5ef9b59f572064f5df927a4b54f6960ee87291a70adbffbe46
     replacements:
       - *a60
       - *a61
       - *a62
+  2026-12-04:
+    date: 2026-12-04
+    day: Пятница
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-04
+        day: Пятница
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: c3486333cc1dfb5ef9b59f572064f5df927a4b54f6960ee87291a70adbffbe46
+          fetchedAt: 2026-12-03T13:21:47.592Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b115df9-63cb"
+          lastModified: Thu, 03 Dec 2026 12:18:01 GMT
+        replacements:
+          - &a63
+            date: 2026-12-04
+            group: ПО1-11
+            lessonNumbers:
+              - 0
+            type: cancel
+            original:
+              raw: Физика
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 32
+              rawGroupName: ПО1-11
+              rawLessonNumbers: "0"
+              rawOriginal: Физика
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a63
 diagnostics: []
-semanticHash: ca6ec618caafa829192719e3cfaeaf1e368302d200283f901894d1b11e7b24e6
+semanticHash: c08007b962a7085ea14e2533ce2938ec40399cda05c9d6d01036fc1daad1af2d

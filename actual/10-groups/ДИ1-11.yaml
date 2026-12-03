@@ -5932,6 +5932,139 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
               status: scheduled
               replacements: []
+  2026-12-04:
+    date: 2026-12-04
+    day: Пятница
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-04
+        day: Пятница
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: c3486333cc1dfb5ef9b59f572064f5df927a4b54f6960ee87291a70adbffbe46
+          fetchedAt: 2026-12-03T13:21:47.592Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b115df9-63cb"
+          lastModified: Thu, 03 Dec 2026 12:18:01 GMT
+    groups:
+      ДИ1-11:
+        group: ДИ1-11
+        date: 2026-12-04
+        day: Пятница
+        lessons:
+          - number: 1
+            variants: []
+            source:
+              sheet: 1 курс
+              rowStart: 138
+              rowEnd: 139
+              rawGroupName: ДИ1-11/ДИ1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: cancelled
+            replacements:
+              - replacement: &a9
+                  date: 2026-12-04
+                  group: ДИ1-11
+                  lessonNumbers:
+                    - 1
+                    - 2
+                  type: cancel
+                  original:
+                    raw: Физкультура История
+                  replacement:
+                    raw: снято
+                  source:
+                    shift: first
+                    row: 34
+                    rawGroupName: ДИ1-11
+                    rawLessonNumbers: 1,2
+                    rawOriginal: Физкультура История
+                    rawReplacement: снято
+                    rawRoom: ""
+                lessonNumber: 1
+                strategy: subject-word-mention
+          - number: 2
+            variants: []
+            source:
+              sheet: 1 курс
+              rowStart: 140
+              rowEnd: 141
+              rawGroupName: ДИ1-11/ДИ1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: cancelled
+            replacements:
+              - replacement: *a9
+                lessonNumber: 2
+                strategy: subject-word-mention
+          - number: 3
+            variants:
+              - subject: Русский язык
+                teacher: Баранова С.Г.
+                room: М101,М208
+                weekType: both
+                rawSubject: Русский язык Баранова С.Г.
+                rawTeacher: Баранова С.Г.
+                rawRoom: М101,М208
+                sourceRow: 35
+            source:
+              sheet: 1 курс
+              rowStart: 142
+              rowEnd: 143
+              rawGroupName: ДИ1-11/ДИ1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a10
+                  date: 2026-12-04
+                  group: ДИ1-11
+                  lessonNumbers:
+                    - 3
+                    - 4
+                  type: replace
+                  original:
+                    raw: ОПД...
+                  replacement:
+                    raw: Русский язык Баранова С.Г.
+                    room: М101,М208
+                  source:
+                    shift: first
+                    row: 35
+                    rawGroupName: ДИ1-11
+                    rawLessonNumbers: 3,4
+                    rawOriginal: ОПД...
+                    rawReplacement: Русский язык Баранова С.Г.
+                    rawRoom: М101,М208
+                lessonNumber: 3
+                strategy: subject-word-mention
+          - number: 4
+            variants:
+              - subject: Физическая культура
+                teacher: Чупрова П.А.
+                room: Спорт.зал
+                weekType: both
+                sourceRow: 144
+            source:
+              sheet: 1 курс
+              rowStart: 144
+              rowEnd: 145
+              rawGroupName: ДИ1-11/ДИ1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+        unresolvedReplacements:
+          - replacement: *a10
+            lessonNumber: 4
+            reason: original-not-matched
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «ОПД...». По замене: «Русский язык Баранова С.Г.».
+                Аудитория: «М101,М208»."
+              room: М101,М208
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -5951,7 +6084,7 @@ diagnostics:
       type: replace
       reason: lesson-not-scheduled-for-week
       baseGroup: ДИ1-11
-      baseSourceFiles: &a9
+      baseSourceFiles: &a11
         - oar.xlsx
       replacementWeekType: numerator
       availableWeekTypes:
@@ -5962,6 +6095,33 @@ diagnostics:
           teacher: Чупрова П.А.
           room: Спорт.зал
           sourceRow: 139
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Исходная дисциплина из замены не совпала с парой базового расписания
+    fingerprint: bc5574ab348bfbc9680a759e971836d225eadc4a14d653073e82fd0735f59b90
+    sheet: "Замены: Первая смена"
+    row: 35
+    normalizedGroup: ДИ1-11
+    rawValue: Русский язык Баранова С.Г.
+    context:
+      date: 2026-12-04
+      shift: first
+      sourceSha256: c3486333cc1dfb5ef9b59f572064f5df927a4b54f6960ee87291a70adbffbe46
+      lessonNumber: 4
+      type: replace
+      reason: original-not-matched
+      baseGroup: ДИ1-11
+      baseSourceFiles:
+        - oar.xlsx
+      requestedSubject: ОПД...
+      candidates:
+        - subject: Физическая культура
+          teacher: Чупрова П.А.
+          room: Спорт.зал
+          sourceRow: 144
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
   - provider: ygk
@@ -5981,7 +6141,7 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: ДИ1-11
-      baseSourceFiles: *a9
+      baseSourceFiles: *a11
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
   - provider: ygk
@@ -6011,4 +6171,4 @@ diagnostics:
           sourceRow: 129
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 9c464e6be3da2df88ba2678065063217e2af6fa6197af5783f0d41757ae8a7fc
+semanticHash: c5bcd21d75988d51224f8a4d75b8c8418a4ae76019ea375a55408f747fedb4fb

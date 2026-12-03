@@ -1089,7 +1089,7 @@ dates:
         day: Четверг
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1138,9 +1138,56 @@ dates:
               rawReplacement: п/гр.1 Шалопьева Е.Н.
               rawRoom: Б202
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-04
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: c3486333cc1dfb5ef9b59f572064f5df927a4b54f6960ee87291a70adbffbe46
     replacements:
       - *a29
       - *a30
+  2026-12-04:
+    date: 2026-12-04
+    day: Пятница
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-04
+        day: Пятница
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: c3486333cc1dfb5ef9b59f572064f5df927a4b54f6960ee87291a70adbffbe46
+          fetchedAt: 2026-12-03T13:21:47.592Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b115df9-63cb"
+          lastModified: Thu, 03 Dec 2026 12:18:01 GMT
+        replacements:
+          - &a31
+            date: 2026-12-04
+            group: СТ1-43
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: Экон.отрасли
+            replacement:
+              raw: МДК 03.01 Т.1.2. Малашкевич Д.А.
+              room: Б402
+            source:
+              shift: first
+              row: 5
+              rawGroupName: СТ1-43
+              rawLessonNumbers: "4"
+              rawOriginal: Экон.отрасли
+              rawReplacement: МДК 03.01 Т.1.2. Малашкевич Д.А.
+              rawRoom: Б402
+        diagnostics: []
+    replacements:
+      - *a31
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -1171,4 +1218,4 @@ diagnostics:
       date: 2026-09-23
       shift: first
       sourceSha256: e651dcf513b1b449e3816673d75b904788c94ef5c0313fafaf367d44f9bb372b
-semanticHash: ef2978adc28d2eec7b450a078deb7efe9487f63bbd75dab79c437109ccd2fc73
+semanticHash: 12913916526eaf733204e0603f02ff2023a3acef0f4b498db47413e69fad43c0
