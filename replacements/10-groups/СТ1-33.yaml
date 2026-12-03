@@ -2553,7 +2553,7 @@ dates:
         day: Четверг
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2584,7 +2584,53 @@ dates:
               rawReplacement: п/гр.1 Ткачев М.С.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-04
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 9979c390320933f325caff24c2cb2c7018776f4919ca5f78d02bd2a160ab37d4
     replacements:
       - *a69
+  2026-12-04:
+    date: 2026-12-04
+    day: Пятница
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-04
+        day: Пятница
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 9979c390320933f325caff24c2cb2c7018776f4919ca5f78d02bd2a160ab37d4
+          fetchedAt: 2026-12-03T16:42:45.384Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b11775e-26d4"
+          lastModified: Thu, 03 Dec 2026 14:06:22 GMT
+        replacements:
+          - &a70
+            date: 2026-12-04
+            group: СТ1-33
+            lessonNumbers:
+              - 3
+            type: cancel
+            original:
+              raw: Осн.электрот.
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 12
+              rawGroupName: СТ1-33
+              rawLessonNumbers: "3"
+              rawOriginal: Осн.электрот.
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a70
 diagnostics: []
-semanticHash: f787cf5319e8e50e1f29af271e6d245176a89c0eab06ae85ef5995ad39deb68c
+semanticHash: ca825ff004c9a2f99ed025f37a35bac46c7795cbf3ded0edd0a41a5f4306d2a1

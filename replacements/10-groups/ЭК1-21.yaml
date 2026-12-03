@@ -1977,7 +1977,7 @@ dates:
         day: Четверг
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2027,8 +2027,73 @@ dates:
               rawReplacement: по расписанию
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-04
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 9979c390320933f325caff24c2cb2c7018776f4919ca5f78d02bd2a160ab37d4
     replacements:
       - *a53
       - *a54
+  2026-12-04:
+    date: 2026-12-04
+    day: Пятница
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-04
+        day: Пятница
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 9979c390320933f325caff24c2cb2c7018776f4919ca5f78d02bd2a160ab37d4
+          fetchedAt: 2026-12-03T16:42:45.384Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b11775e-26d4"
+          lastModified: Thu, 03 Dec 2026 14:06:22 GMT
+        replacements:
+          - &a55
+            date: 2026-12-04
+            group: ЭК1-21
+            lessonNumbers:
+              - 2
+            type: cancel
+            original:
+              raw: История России
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 8
+              rawGroupName: ЭК1-21
+              rawLessonNumbers: "2"
+              rawOriginal: История России
+              rawReplacement: снято
+              rawRoom: ""
+          - &a56
+            date: 2026-12-04
+            group: ЭК1-21
+            lessonNumbers:
+              - 5
+            type: add
+            original: null
+            replacement:
+              raw: Доп.проф. Пугачева С.В.
+              room: Ф205
+            source:
+              shift: second
+              row: 5
+              rawGroupName: ЭК1-21
+              rawLessonNumbers: "5"
+              rawOriginal: ""
+              rawReplacement: Доп.проф. Пугачева С.В.
+              rawRoom: Ф205
+        diagnostics: []
+    replacements:
+      - *a55
+      - *a56
 diagnostics: []
-semanticHash: 51abea04d4361f70b2f8c4c808acc9642a21a7544f40e6b0a2c5b589e25e9cfb
+semanticHash: 10e5b8fd5b6ec7ef0b69bc04a95467928ca3bfb90bd00042d0c8b67fb76a2e90

@@ -2429,6 +2429,68 @@ dates:
           sourceSha256: 34a63ba1d0936e01d53bc8479ac7a276ef7a5c33ac2583af6a7307834006ac9e
     replacements:
       - *a59
+  2026-12-04:
+    date: 2026-12-04
+    day: Пятница
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-04
+        day: Пятница
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 9979c390320933f325caff24c2cb2c7018776f4919ca5f78d02bd2a160ab37d4
+          fetchedAt: 2026-12-03T16:42:45.384Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b11775e-26d4"
+          lastModified: Thu, 03 Dec 2026 14:06:22 GMT
+        replacements:
+          - &a60
+            date: 2026-12-04
+            group: РК1-41
+            lessonNumbers:
+              - 4
+            type: cancel
+            original:
+              raw: МДК 03.02
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 39
+              rawGroupName: РК1-41
+              rawLessonNumbers: "4"
+              rawOriginal: МДК 03.02
+              rawReplacement: снято
+              rawRoom: ""
+          - &a61
+            date: 2026-12-04
+            group: РК1-41
+            lessonNumbers:
+              - 6
+            type: replace
+            original:
+              raw: МДК 01.01
+            replacement:
+              raw: МДК 03.02 Бобкова Е.А.
+              room: Б110
+            source:
+              shift: second
+              row: 40
+              rawGroupName: РК1-41
+              rawLessonNumbers: "6"
+              rawOriginal: МДК 01.01
+              rawReplacement: МДК 03.02 Бобкова Е.А.
+              rawRoom: Б110
+        diagnostics: []
+    replacements:
+      - *a60
+      - *a61
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -2459,4 +2521,4 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-semanticHash: b9746e72229fb3eec927ec517d3a71844a20606ecb65306e8c6b6efd15f242e8
+semanticHash: 7c42acb600e7898cba904b7008d837507102ead8fac12230ca23109551ca32c3

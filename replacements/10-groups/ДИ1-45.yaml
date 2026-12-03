@@ -2177,7 +2177,7 @@ dates:
         day: Четверг
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2208,8 +2208,74 @@ dates:
               rawReplacement: Эф.поведение Малашкевич Д.А.
               rawRoom: Б507
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-04
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 9979c390320933f325caff24c2cb2c7018776f4919ca5f78d02bd2a160ab37d4
     replacements:
       - *a53
+  2026-12-04:
+    date: 2026-12-04
+    day: Пятница
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-04
+        day: Пятница
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 9979c390320933f325caff24c2cb2c7018776f4919ca5f78d02bd2a160ab37d4
+          fetchedAt: 2026-12-03T16:42:45.384Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b11775e-26d4"
+          lastModified: Thu, 03 Dec 2026 14:06:22 GMT
+        replacements:
+          - &a54
+            date: 2026-12-04
+            group: ДИ1-45
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: МДК 01.02 Пономаренко В.С.
+              room: Б403
+            source:
+              shift: second
+              row: 37
+              rawGroupName: ДИ1-45
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: МДК 01.02 Пономаренко В.С.
+              rawRoom: Б403
+          - &a55
+            date: 2026-12-04
+            group: ДИ1-45
+            lessonNumbers:
+              - 5
+              - 6
+            type: cancel
+            original:
+              raw: Физкультура МДК 01.02
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 38
+              rawGroupName: ДИ1-45
+              rawLessonNumbers: 5,6
+              rawOriginal: Физкультура МДК 01.02
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a54
+      - *a55
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -2240,4 +2306,4 @@ diagnostics:
       date: 2026-09-25
       shift: second
       sourceSha256: 9e74f25192488022d0e36efd9da130eb35f2fc43277c5635834f26156a0de44a
-semanticHash: 98e9bc0e05c458be91ed4be084f59e9f1a2e31b46174284ec2b1b47833985d2a
+semanticHash: 75212728e55ea80adc0d973cfc51081829bd1883997e1e0fee473dd1ef7d2bed
