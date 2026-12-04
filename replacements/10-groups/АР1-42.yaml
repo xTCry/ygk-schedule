@@ -2740,7 +2740,7 @@ dates:
         day: Пятница
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2771,8 +2771,55 @@ dates:
               rawReplacement: Гасенина М.П.
               rawRoom: Б402
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-05
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
     replacements:
       - *a69
+  2026-12-05:
+    date: 2026-12-05
+    day: Суббота
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
+          fetchedAt: 2026-12-04T17:53:45.255Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b12b817-2400"
+          lastModified: Fri, 04 Dec 2026 12:54:47 GMT
+        replacements:
+          - &a70
+            date: 2026-12-05
+            group: АР1-42
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: Рисунок
+            replacement:
+              raw: МДК 02.02 Гасенина М.П.
+              room: Б110
+            source:
+              shift: second
+              row: 25
+              rawGroupName: АР1-42
+              rawLessonNumbers: "4"
+              rawOriginal: Рисунок
+              rawReplacement: МДК 02.02 Гасенина М.П.
+              rawRoom: Б110
+        diagnostics: []
+    replacements:
+      - *a70
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -2803,4 +2850,4 @@ diagnostics:
       date: 2026-09-21
       shift: second
       sourceSha256: 00b920491dafb9e694e89d8c0fb73c67d502fdb0a16cace4006b21219f372027
-semanticHash: 988cefdbf708d581809196850e36b245c556f52a0df20ac0eabee778e67daf6e
+semanticHash: 8401348159fda8b722abd4071194f920be3c3b7edddd43904e617ce57c1d47df

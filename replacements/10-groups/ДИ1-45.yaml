@@ -2224,7 +2224,7 @@ dates:
         day: Пятница
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2273,9 +2273,58 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-05
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
     replacements:
       - *a54
       - *a55
+  2026-12-05:
+    date: 2026-12-05
+    day: Суббота
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
+          fetchedAt: 2026-12-04T17:53:45.255Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b12b817-2400"
+          lastModified: Fri, 04 Dec 2026 12:54:47 GMT
+        replacements:
+          - &a56
+            date: 2026-12-05
+            group: ДИ1-45
+            lessonNumbers:
+              - 2
+              - 3
+              - 4
+            type: replace
+            original:
+              raw: МДК 01.02...
+            replacement:
+              raw: 1,2 п/гр. МДК 01.02 Пономаренко В.С.
+              room: ДОТ
+            source:
+              shift: second
+              row: 36
+              rawGroupName: ДИ1-45
+              rawLessonNumbers: 2-4
+              rawOriginal: МДК 01.02...
+              rawReplacement: 1,2 п/гр. МДК 01.02 Пономаренко В.С.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a56
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -2306,4 +2355,4 @@ diagnostics:
       date: 2026-09-25
       shift: second
       sourceSha256: 9e74f25192488022d0e36efd9da130eb35f2fc43277c5635834f26156a0de44a
-semanticHash: 75212728e55ea80adc0d973cfc51081829bd1883997e1e0fee473dd1ef7d2bed
+semanticHash: 90f7461a466789c14ad381aac53304ee5b9648ce982eca0c57416c16d4b14972

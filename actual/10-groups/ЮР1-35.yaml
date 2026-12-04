@@ -5043,7 +5043,7 @@ dates:
         date: 2026-12-04
         day: Пятница
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -5053,11 +5053,15 @@ dates:
           shift: first
           etag: W/"6b115df9-63cb"
           lastModified: Thu, 03 Dec 2026 12:18:01 GMT
+        finalizedBy:
+          date: 2026-12-05
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
       second:
         date: 2026-12-04
         day: Пятница
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -5067,6 +5071,10 @@ dates:
           shift: second
           etag: W/"6b11775e-26d4"
           lastModified: Thu, 03 Dec 2026 14:06:22 GMT
+        finalizedBy:
+          date: 2026-12-05
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
     groups:
       ЮР1-35:
         group: ЮР1-35
@@ -5175,6 +5183,58 @@ dates:
             event:
               summary: Необработанная замена
               description: "По расписанию: «Эф.пов.ОПД». По замене: «снято»."
+        frozenBase:
+          scheduleVersion: 0f4abf67a6bed9a0f3d953a58525057b40fbb1b8a97ce4c50686b2f5decc58df
+          dataRevision: d7a396b4c1e668e9940d28e0447eb7c08979c46b
+          lessons:
+            - number: 1
+              variants:
+                - subject: Физическая культура
+                  teacher: Калачик Н.И.
+                  room: Сп.площ.
+                  weekType: both
+                  rawSubject: "Физическая культура "
+                  rawTeacher: "Калачик Н.И. "
+                  sourceRow: 124
+              source:
+                sheet: "ЮР1-31 ЮР1-33  ЮР1-35 "
+                rowStart: 124
+                rowEnd: 125
+                rawGroupName: ЮР1-35 / ЮР1-36
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+              status: scheduled
+              replacements: []
+            - number: 2
+              variants:
+                - subject: Эффективное поведение на рынке труда
+                  teacher: Девятаева Н.Ф.
+                  room: Ф204
+                  weekType: denominator
+                  sourceRow: 127
+              source:
+                sheet: "ЮР1-31 ЮР1-33  ЮР1-35 "
+                rowStart: 126
+                rowEnd: 127
+                rawGroupName: ЮР1-35 / ЮР1-36
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+              status: scheduled
+              replacements: []
+            - number: 3
+              variants:
+                - subject: Основы бережливого производства
+                  teacher: Мартынова С.В.
+                  room: Ф104
+                  weekType: both
+                  rawTeacher: "Мартынова С.В. "
+                  sourceRow: 128
+              source:
+                sheet: "ЮР1-31 ЮР1-33  ЮР1-35 "
+                rowStart: 128
+                rowEnd: 129
+                rawGroupName: ЮР1-35 / ЮР1-36
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+              status: scheduled
+              replacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -5272,4 +5332,4 @@ diagnostics:
         - out.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: e95fc034886dd0260b58c14b019d36f833ae3d922988c41273f49b1ba57af3e1
+semanticHash: a195365a94eab8a35548ab095d2d220ad7571359ed8f5ca22395f23ebe52ba95

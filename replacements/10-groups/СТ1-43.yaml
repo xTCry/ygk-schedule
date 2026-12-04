@@ -1155,7 +1155,7 @@ dates:
         day: Пятница
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1186,8 +1186,76 @@ dates:
               rawReplacement: МДК 03.01 Т.1.2. Малашкевич Д.А.
               rawRoom: Б402
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-05
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
     replacements:
       - *a31
+  2026-12-05:
+    date: 2026-12-05
+    day: Суббота
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
+          fetchedAt: 2026-12-04T17:53:45.257Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1289bc-4247"
+          lastModified: Fri, 04 Dec 2026 09:37:00 GMT
+        replacements:
+          - &a32
+            date: 2026-12-05
+            group: СТ1-43
+            lessonNumbers:
+              - 2
+              - 3
+            type: replace
+            original:
+              raw: ...МДК 01.02
+            replacement:
+              raw: МДК 01.02 п/гр.1 Шалопьева Е.Н.
+              room: Б202
+            source:
+              shift: first
+              row: 11
+              rawGroupName: СТ1-43
+              rawLessonNumbers: 2,3
+              rawOriginal: ...МДК 01.02
+              rawReplacement: МДК 01.02 п/гр.1 Шалопьева Е.Н.
+              rawRoom: Б202
+          - &a33
+            date: 2026-12-05
+            group: СТ1-43
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: МДК 03.01
+            replacement:
+              raw: МДК 01.02 п/гр.2 Шалопьева Е.Н.
+              room: Б202
+            source:
+              shift: first
+              row: 12
+              rawGroupName: СТ1-43
+              rawLessonNumbers: "4"
+              rawOriginal: МДК 03.01
+              rawReplacement: МДК 01.02 п/гр.2 Шалопьева Е.Н.
+              rawRoom: Б202
+        diagnostics: []
+    replacements:
+      - *a32
+      - *a33
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -1218,4 +1286,4 @@ diagnostics:
       date: 2026-09-23
       shift: first
       sourceSha256: e651dcf513b1b449e3816673d75b904788c94ef5c0313fafaf367d44f9bb372b
-semanticHash: 12913916526eaf733204e0603f02ff2023a3acef0f4b498db47413e69fad43c0
+semanticHash: aff91a184ccdfd9a13f3d13964cd8f24135a42f34cd6f9b988b210125475f354

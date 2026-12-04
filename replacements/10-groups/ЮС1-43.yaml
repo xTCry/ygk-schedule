@@ -1092,7 +1092,7 @@ dates:
         day: Пятница
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1122,8 +1122,76 @@ dates:
               rawReplacement: Экон.организации Сафронова Л.Н.
               rawRoom: Ф302
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-05
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
     replacements:
       - *a27
+  2026-12-05:
+    date: 2026-12-05
+    day: Суббота
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
+          fetchedAt: 2026-12-04T17:53:45.257Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1289bc-4247"
+          lastModified: Fri, 04 Dec 2026 09:37:00 GMT
+        replacements:
+          - &a28
+            date: 2026-12-05
+            group: ЮС1-43
+            lessonNumbers:
+              - 0
+              - 1
+            type: replace
+            original:
+              raw: Осн.экол.пр.
+            replacement:
+              raw: Петрова Е.В.
+              room: Ф404
+            source:
+              shift: first
+              row: 63
+              rawGroupName: ЮС1-43
+              rawLessonNumbers: 0,1
+              rawOriginal: Осн.экол.пр.
+              rawReplacement: Петрова Е.В.
+              rawRoom: Ф404
+          - &a29
+            date: 2026-12-05
+            group: ЮС1-43
+            lessonNumbers:
+              - 2
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: Экон.организации Сафронова Л.Н.
+              room: Ф302
+            source:
+              shift: first
+              row: 64
+              rawGroupName: ЮС1-43
+              rawLessonNumbers: 2,3
+              rawOriginal: ""
+              rawReplacement: Экон.организации Сафронова Л.Н.
+              rawRoom: Ф302
+        diagnostics: []
+    replacements:
+      - *a28
+      - *a29
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -1154,4 +1222,4 @@ diagnostics:
       date: 2026-09-21
       shift: first
       sourceSha256: 9501d92f936238d12738509c70f0599d0dca421e5ef14732a7e6fd49080bf103
-semanticHash: 02101e71b998009add1d25c439f3f2f11b87a259deed14906b442f3a08386493
+semanticHash: 7662da3daed6179af720cf56fa898a548a824d3ba8f145af2da0f7063c17c903

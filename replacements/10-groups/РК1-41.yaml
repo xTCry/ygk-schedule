@@ -2439,7 +2439,7 @@ dates:
         day: Пятница
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2488,9 +2488,75 @@ dates:
               rawReplacement: МДК 03.02 Бобкова Е.А.
               rawRoom: Б110
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-05
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
     replacements:
       - *a60
       - *a61
+  2026-12-05:
+    date: 2026-12-05
+    day: Суббота
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
+          fetchedAt: 2026-12-04T17:53:45.255Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b12b817-2400"
+          lastModified: Fri, 04 Dec 2026 12:54:47 GMT
+        replacements:
+          - &a62
+            date: 2026-12-05
+            group: РК1-41
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: Рисунок
+            replacement:
+              raw: Живопись Багдасарьян В.В.Багдасарьян О.Н.
+              room: Б207Б208
+            source:
+              shift: second
+              row: 33
+              rawGroupName: РК1-41
+              rawLessonNumbers: "2"
+              rawOriginal: Рисунок
+              rawReplacement: Живопись Багдасарьян В.В.Багдасарьян О.Н.
+              rawRoom: Б207Б208
+          - &a63
+            date: 2026-12-05
+            group: РК1-41
+            lessonNumbers:
+              - 5
+            type: add
+            original: null
+            replacement:
+              raw: МДК 03.02 Бобкова Е.А.
+              room: Б507
+            source:
+              shift: second
+              row: 32
+              rawGroupName: РК1-41
+              rawLessonNumbers: "5"
+              rawOriginal: ""
+              rawReplacement: МДК 03.02 Бобкова Е.А.
+              rawRoom: Б507
+        diagnostics: []
+    replacements:
+      - *a62
+      - *a63
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -2521,4 +2587,4 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-semanticHash: 7c42acb600e7898cba904b7008d837507102ead8fac12230ca23109551ca32c3
+semanticHash: fb0ad2192641c092e4d640f4358d983fb9f7e989c452593bca53f00164322849

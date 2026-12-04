@@ -7414,6 +7414,81 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
               status: scheduled
               replacements: []
+  2026-12-05:
+    date: 2026-12-05
+    day: Суббота
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
+          fetchedAt: 2026-12-04T17:53:45.257Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1289bc-4247"
+          lastModified: Fri, 04 Dec 2026 09:37:00 GMT
+      second:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
+          fetchedAt: 2026-12-04T17:53:45.255Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b12b817-2400"
+          lastModified: Fri, 04 Dec 2026 12:54:47 GMT
+    groups:
+      ДИ1-13:
+        group: ДИ1-13
+        date: 2026-12-05
+        day: Суббота
+        lessons: []
+        unresolvedReplacements:
+          - replacement: &a8
+              date: 2026-12-05
+              group: ДИ1-13
+              lessonNumbers:
+                - 0
+                - 1
+              type: replace
+              original:
+                raw: История Обществ.
+              replacement:
+                raw: Литература, Рус.яз. Баранова С.Г.
+                room: А201
+              source:
+                shift: first
+                row: 47
+                rawGroupName: ДИ1-13
+                rawLessonNumbers: 0,1
+                rawOriginal: История Обществ.
+                rawReplacement: Литература, Рус.яз. Баранова С.Г.
+                rawRoom: А201
+            lessonNumber: 0
+            reason: day-not-found
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «История Обществ.». По замене: «Литература, Рус.яз.
+                Баранова С.Г.». Аудитория: «А201»."
+              room: А201
+          - replacement: *a8
+            lessonNumber: 1
+            reason: day-not-found
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «История Обществ.». По замене: «Литература, Рус.яз.
+                Баранова С.Г.». Аудитория: «А201»."
+              room: А201
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -7432,7 +7507,7 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: ДИ1-13
-      baseSourceFiles: &a8
+      baseSourceFiles: &a9
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
@@ -7501,7 +7576,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: ДИ1-13
-      baseSourceFiles: *a8
+      baseSourceFiles: *a9
       requestedSubject: Физика Математика
       candidates:
         - subject: Обществознание
@@ -7531,4 +7606,45 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 7bfac6375e7736c9491182459ae4fc3b9c65eb8d4b8dfdb8aabb94f9c988f570
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: День замены отсутствует в базовом расписании группы
+    fingerprint: 7ec07be308e31a036d959bd760f5010dedc5ecc981478d206e6bf9d526bf5916
+    sheet: "Замены: Первая смена"
+    row: 47
+    normalizedGroup: ДИ1-13
+    rawValue: Литература, Рус.яз. Баранова С.Г.
+    context:
+      date: 2026-12-05
+      shift: first
+      sourceSha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
+      lessonNumber: 0
+      type: replace
+      reason: day-not-found
+      baseGroup: ДИ1-13
+      baseSourceFiles: &a10
+        - oar.xlsx
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: День замены отсутствует в базовом расписании группы
+    fingerprint: fc8c4a17fdc42b1dc72dc11eda5cd151a79c236220fc1f3e707b5ceafcc56f8b
+    sheet: "Замены: Первая смена"
+    row: 47
+    normalizedGroup: ДИ1-13
+    rawValue: Литература, Рус.яз. Баранова С.Г.
+    context:
+      date: 2026-12-05
+      shift: first
+      sourceSha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
+      lessonNumber: 1
+      type: replace
+      reason: day-not-found
+      baseGroup: ДИ1-13
+      baseSourceFiles: *a10
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+semanticHash: 544023aa9e0c52796bedab0086321ecfca3056fd03e258ff9660ed19ae2d4364

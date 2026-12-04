@@ -4511,7 +4511,7 @@ dates:
         day: Пятница
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -4542,7 +4542,74 @@ dates:
               rawReplacement: История Шевцова В.М.
               rawRoom: Ф301
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-05
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
     replacements:
       - *a139
+  2026-12-05:
+    date: 2026-12-05
+    day: Суббота
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
+          fetchedAt: 2026-12-04T17:53:45.257Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1289bc-4247"
+          lastModified: Fri, 04 Dec 2026 09:37:00 GMT
+        replacements:
+          - &a140
+            date: 2026-12-05
+            group: ЮР1-13
+            lessonNumbers:
+              - 0
+              - 1
+            type: replace
+            original:
+              raw: Физкультура Обществ.
+            replacement:
+              raw: История Шевцова В.М.
+              room: Ф201
+            source:
+              shift: first
+              row: 75
+              rawGroupName: ЮР1-13
+              rawLessonNumbers: 0,1
+              rawOriginal: Физкультура Обществ.
+              rawReplacement: История Шевцова В.М.
+              rawRoom: Ф201
+          - &a141
+            date: 2026-12-05
+            group: ЮР1-13
+            lessonNumbers:
+              - 2
+            type: cancel
+            original:
+              raw: ОБиЗР
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 76
+              rawGroupName: ЮР1-13
+              rawLessonNumbers: "2"
+              rawOriginal: ОБиЗР
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a140
+      - *a141
 diagnostics: []
-semanticHash: 86c831aeb47d8f8f7b648096235e2ff1a85ab534fa5c56fc24147946e10e5ee8
+semanticHash: d9313a5a0c92f651bd18909bdb1b66ad4216b319f42b6c87a46e632070a3efa1

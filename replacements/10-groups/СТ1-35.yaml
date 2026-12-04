@@ -4988,7 +4988,7 @@ dates:
         day: Пятница
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -5076,10 +5076,59 @@ dates:
               rawReplacement: п/гр.2 Гасенина М.П.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-05
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
     replacements:
       - *a151
       - *a152
       - *a153
       - *a154
+  2026-12-05:
+    date: 2026-12-05
+    day: Суббота
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
+          fetchedAt: 2026-12-04T17:53:45.255Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b12b817-2400"
+          lastModified: Fri, 04 Dec 2026 12:54:47 GMT
+        replacements:
+          - &a155
+            date: 2026-12-05
+            group: СТ1-35
+            lessonNumbers:
+              - 3
+              - 4
+              - 5
+            type: replace
+            original:
+              raw: МДК 01.01 Т.1.2./т, п/гр.2
+            replacement:
+              raw: п/гр.1 Хухарева Н.Е.
+              room: Б409
+            source:
+              shift: second
+              row: 16
+              rawGroupName: СТ1-35
+              rawLessonNumbers: 3-5
+              rawOriginal: МДК 01.01 Т.1.2./т, п/гр.2
+              rawReplacement: п/гр.1 Хухарева Н.Е.
+              rawRoom: Б409
+        diagnostics: []
+    replacements:
+      - *a155
 diagnostics: []
-semanticHash: dc5d69c609f2b654749eb5d67ff614f033c3bf30b063362f9b1faaca88c4e264
+semanticHash: 1ec563d035a542e21c90929e3c82c790ecc71f1462ef7566282dc1927e0a2672

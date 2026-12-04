@@ -3714,6 +3714,125 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
               status: scheduled
               replacements: []
+  2026-12-05:
+    date: 2026-12-05
+    day: Суббота
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
+          fetchedAt: 2026-12-04T17:53:45.257Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1289bc-4247"
+          lastModified: Fri, 04 Dec 2026 09:37:00 GMT
+      second:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
+          fetchedAt: 2026-12-04T17:53:45.255Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b12b817-2400"
+          lastModified: Fri, 04 Dec 2026 12:54:47 GMT
+    groups:
+      СТ1-41:
+        group: СТ1-41
+        date: 2026-12-05
+        day: Суббота
+        lessons:
+          - number: 3
+            variants:
+              - subject: МДК.03.01Т.1.2. Менеджмент организации
+                teacher: Девятаева Н.Ф.
+                room: В102
+                weekType: denominator
+                sourceRow: 44
+            source:
+              sheet: СТ 4 курс
+              rowStart: 43
+              rowEnd: 44
+              rawGroupName: СТ1-41/СТ1-42
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements: []
+          - number: 4
+            variants:
+              - subject: МДК01.02 Проект производства работ
+                teacher: Топчиян Е.А.
+                room: Б401
+                weekType: both
+                sourceRow: 45
+            source:
+              sheet: СТ 4 курс
+              rowStart: 45
+              rowEnd: 46
+              rawGroupName: СТ1-41/СТ1-42
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements: []
+          - number: 5
+            variants:
+              - subject: МДК 01.01 Т.1.3.
+                teacher: Голованова Н.М.
+                room: Б504
+                weekType: both
+                subgroup: "1"
+                rawSubject: МДК 01.01 Т.1.3. Голованова Н.М.
+                rawTeacher: Голованова Н.М.
+                rawRoom: Б504
+                sourceRow: 13
+            source:
+              sheet: СТ 4 курс
+              rowStart: 47
+              rowEnd: 48
+              rawGroupName: СТ1-41/СТ1-42
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a1
+                  date: 2026-12-05
+                  group: СТ1-41
+                  lessonNumbers:
+                    - 4
+                    - 5
+                  type: replace
+                  original:
+                    raw: МДК 01.02/т,п/гр.1
+                  replacement:
+                    raw: МДК 01.01 Т.1.3. Голованова Н.М.
+                    room: Б504
+                  source:
+                    shift: first
+                    row: 13
+                    rawGroupName: СТ1-41
+                    rawLessonNumbers: 4,5
+                    rawOriginal: МДК 01.02/т,п/гр.1
+                    rawReplacement: МДК 01.01 Т.1.3. Голованова Н.М.
+                    rawRoom: Б504
+                lessonNumber: 5
+                strategy: subject-module-code
+        unresolvedReplacements:
+          - replacement: *a1
+            lessonNumber: 4
+            reason: subgroup-not-matched
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «МДК 01.02/т,п/гр.1». По замене: «МДК 01.01 Т.1.3.
+                Голованова Н.М.». Аудитория: «Б504»."
+              room: Б504
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3744,4 +3863,33 @@ diagnostics:
       date: 2026-09-28
       shift: first
       sourceSha256: d7c285a2ac984e80bb095454160508f2224089ef27597a00f65cf5d29188abaf
-semanticHash: 960f70ef2e5d7e14e394f98136512df74a057c9bd53d5f49ec2474dcc9743552
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Подгруппа из замены не проводится в базовом расписании в эту неделю
+    fingerprint: b24f7a37d41acbcf4ece237b0dcc0c2c98f4500079da670aabc4d13856573cdd
+    sheet: "Замены: Первая смена"
+    row: 13
+    normalizedGroup: СТ1-41
+    rawValue: МДК 01.01 Т.1.3. Голованова Н.М.
+    context:
+      date: 2026-12-05
+      shift: first
+      sourceSha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
+      lessonNumber: 4
+      type: replace
+      reason: subgroup-not-matched
+      baseGroup: СТ1-41
+      baseSourceFiles:
+        - so.xlsx
+      requestedSubject: МДК 01.02/т
+      requestedSubgroups:
+        - "1"
+      candidates:
+        - subject: МДК01.02 Проект производства работ
+          teacher: Топчиян Е.А.
+          room: Б401
+          sourceRow: 45
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+semanticHash: 85a8ca62e440561f70a82b71fd5509f368696029d2c2b5d3229c0c7b29dc07f4

@@ -3306,7 +3306,7 @@ dates:
         day: Пятница
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3337,7 +3337,75 @@ dates:
               rawReplacement: Рус.яз.и культ.речи Тихонов А.А.
               rawRoom: Ф404
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-05
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
     replacements:
       - *a96
+  2026-12-05:
+    date: 2026-12-05
+    day: Суббота
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
+          fetchedAt: 2026-12-04T17:53:45.255Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b12b817-2400"
+          lastModified: Fri, 04 Dec 2026 12:54:47 GMT
+        replacements:
+          - &a97
+            date: 2026-12-05
+            group: ЮР1-25
+            lessonNumbers:
+              - 2
+              - 3
+            type: cancel
+            original:
+              raw: МДК 03.01
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 8
+              rawGroupName: ЮР1-25
+              rawLessonNumbers: 2,3
+              rawOriginal: МДК 03.01
+              rawReplacement: снято
+              rawRoom: ""
+          - &a98
+            date: 2026-12-05
+            group: ЮР1-25
+            lessonNumbers:
+              - 4
+              - 5
+            type: replace
+            original:
+              raw: Ин.язык п/гр.2
+            replacement:
+              raw: 1,2 п/гр. Петлюк Е.В.
+              room: Ф107
+            source:
+              shift: second
+              row: 9
+              rawGroupName: ЮР1-25
+              rawLessonNumbers: 4,5
+              rawOriginal: Ин.язык п/гр.2
+              rawReplacement: 1,2 п/гр. Петлюк Е.В.
+              rawRoom: Ф107
+        diagnostics: []
+    replacements:
+      - *a97
+      - *a98
 diagnostics: []
-semanticHash: c782d28c1e10925d8003cafc749bf3a62ee12b51f73b492923f313f72f4a22b4
+semanticHash: 94393316cce0dd55c77f803033c13e8c5a1ea1602d7424b9fa0ecda41f559e98

@@ -2919,7 +2919,7 @@ dates:
         day: Пятница
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2988,9 +2988,75 @@ dates:
               rawReplacement: МДК 01.01 Т.1.3.п/гр.1 Голованова Н.М.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-05
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
     replacements:
       - *a77
       - *a78
       - *a79
+  2026-12-05:
+    date: 2026-12-05
+    day: Суббота
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
+          fetchedAt: 2026-12-04T17:53:45.255Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b12b817-2400"
+          lastModified: Fri, 04 Dec 2026 12:54:47 GMT
+        replacements:
+          - &a80
+            date: 2026-12-05
+            group: СТ1-31
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: Инф.технол.п/гр.2
+            replacement:
+              raw: МДК 01.01 Т.1.3. Голованова Н.М.
+              room: Б504
+            source:
+              shift: second
+              row: 10
+              rawGroupName: СТ1-31
+              rawLessonNumbers: "3"
+              rawOriginal: Инф.технол.п/гр.2
+              rawReplacement: МДК 01.01 Т.1.3. Голованова Н.М.
+              rawRoom: Б504
+          - &a81
+            date: 2026-12-05
+            group: СТ1-31
+            lessonNumbers:
+              - 5
+            type: cancel
+            original:
+              raw: МДК 01.01 Т.1.2.п/гр.1
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 11
+              rawGroupName: СТ1-31
+              rawLessonNumbers: "5"
+              rawOriginal: МДК 01.01 Т.1.2.п/гр.1
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a80
+      - *a81
 diagnostics: []
-semanticHash: 1e32e5320e8bc183e2d1e4f7f843b5df86e9daaf9b03840114774f1e569ff3e0
+semanticHash: 1947708151e7033181f3b943866ef2999d76398818d5e50a114577702c80b4b2

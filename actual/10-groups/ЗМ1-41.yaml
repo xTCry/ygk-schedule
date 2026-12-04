@@ -9335,6 +9335,148 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
               status: scheduled
               replacements: []
+  2026-12-05:
+    date: 2026-12-05
+    day: Суббота
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
+          fetchedAt: 2026-12-04T17:53:45.257Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1289bc-4247"
+          lastModified: Fri, 04 Dec 2026 09:37:00 GMT
+      second:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
+          fetchedAt: 2026-12-04T17:53:45.255Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b12b817-2400"
+          lastModified: Fri, 04 Dec 2026 12:54:47 GMT
+    groups:
+      ЗМ1-41:
+        group: ЗМ1-41
+        date: 2026-12-05
+        day: Суббота
+        lessons:
+          - number: 3
+            variants:
+              - subject: МДК 04.01
+                teacher: Акиничева М.А.
+                room: А201
+                weekType: both
+                rawSubject: МДК 04.01 Акиничева М.А.
+                rawTeacher: Акиничева М.А.
+                rawRoom: А201
+                sourceRow: 55
+            source: null
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-05
+                  group: ЗМ1-41
+                  lessonNumbers:
+                    - 3
+                  type: add
+                  original: null
+                  replacement:
+                    raw: МДК 04.01 Акиничева М.А.
+                    room: А201
+                  source:
+                    shift: first
+                    row: 55
+                    rawGroupName: ЗМ1-41
+                    rawLessonNumbers: "3"
+                    rawOriginal: ""
+                    rawReplacement: МДК 04.01 Акиничева М.А.
+                    rawRoom: А201
+                lessonNumber: 3
+                strategy: add
+          - number: 4
+            variants:
+              - subject: Иностранный язык в профессиональной деятельности
+                teacher: Ткаченко Г.А.
+                room: Б401
+                weekType: both
+                rawSubject: 1,2 п/гр. Ткаченко Г.А.
+                rawTeacher: Ткаченко Г.А.
+                rawRoom: Б401
+                sourceRow: 53
+            source:
+              sheet: ЗМ1-41 ЗМ1-43
+              rowStart: 43
+              rowEnd: 44
+              rawGroupName: ЗМ1-41/ЗМ1-42
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-05
+                  group: ЗМ1-41
+                  lessonNumbers:
+                    - 4
+                  type: replace
+                  original:
+                    raw: Ин.язык
+                  replacement:
+                    raw: 1,2 п/гр. Ткаченко Г.А.
+                    room: Б401
+                  source:
+                    shift: first
+                    row: 53
+                    rawGroupName: ЗМ1-41
+                    rawLessonNumbers: "4"
+                    rawOriginal: Ин.язык
+                    rawReplacement: 1,2 п/гр. Ткаченко Г.А.
+                    rawRoom: Б401
+                lessonNumber: 4
+                strategy: subject-abbreviation
+          - number: 5
+            variants: []
+            source:
+              sheet: ЗМ1-41 ЗМ1-43
+              rowStart: 45
+              rowEnd: 46
+              rawGroupName: ЗМ1-41/ЗМ1-42
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: cancelled
+            replacements:
+              - replacement:
+                  date: 2026-12-05
+                  group: ЗМ1-41
+                  lessonNumbers:
+                    - 5
+                  type: cancel
+                  original:
+                    raw: МДК 03.01
+                  replacement:
+                    raw: снято
+                  source:
+                    shift: first
+                    row: 54
+                    rawGroupName: ЗМ1-41
+                    rawLessonNumbers: "5"
+                    rawOriginal: МДК 03.01
+                    rawReplacement: снято
+                    rawRoom: ""
+                lessonNumber: 5
+                strategy: subject-module-code
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -9441,4 +9583,4 @@ diagnostics:
       date: 2026-09-25
       shift: first
       sourceSha256: 9de4232229dd55a601b1918f1030d6d80842ae4b201f3cb9b7b333ab1955b12f
-semanticHash: 46d786a16fdd6c00265a64087283a2e01cf8be0502b1288d2c03fb3eb138cc03
+semanticHash: 9acb0097eb3ddd080717bc893ce35e8373498ba96dd31f6cadaa6f1a5bc5ff39

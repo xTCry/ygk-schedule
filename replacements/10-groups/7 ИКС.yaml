@@ -4360,7 +4360,7 @@ dates:
         day: Пятница
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -4427,9 +4427,58 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-05
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
     replacements:
       - *a130
       - *a131
       - *a132
+  2026-12-05:
+    date: 2026-12-05
+    day: Суббота
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-05
+        day: Суббота
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
+          fetchedAt: 2026-12-04T17:53:45.257Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1289bc-4247"
+          lastModified: Fri, 04 Dec 2026 09:37:00 GMT
+        replacements:
+          - &a133
+            date: 2026-12-05
+            group: 7 ИКС
+            lessonNumbers:
+              - 0
+              - 1
+              - 2
+            type: replace
+            original:
+              raw: МДК 06.01
+            replacement:
+              raw: УП 06 Богачев Е.В.
+              room: к.43
+            source:
+              shift: first
+              row: 2
+              rawGroupName: 7 ИКС
+              rawLessonNumbers: 0-2
+              rawOriginal: МДК 06.01
+              rawReplacement: УП 06 Богачев Е.В.
+              rawRoom: к.43
+        diagnostics: []
+    replacements:
+      - *a133
 diagnostics: []
-semanticHash: 85ada7c1597b2db3df4caf94743bc665feb4ac096d65fca1117e665f12177c8f
+semanticHash: fab5bfcc27abbf8c49bafc2e63566fb5582c42a0ba708495624e2919c5177a63
