@@ -10569,7 +10569,7 @@ dates:
         date: 2026-12-05
         day: Суббота
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -10579,11 +10579,15 @@ dates:
           shift: first
           etag: W/"6b1289bc-4247"
           lastModified: Fri, 04 Dec 2026 09:37:00 GMT
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
       second:
         date: 2026-12-05
         day: Суббота
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -10593,6 +10597,10 @@ dates:
           shift: second
           etag: W/"6b12b817-2400"
           lastModified: Fri, 04 Dec 2026 12:54:47 GMT
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
     groups:
       ЮР1-17:
         group: ЮР1-17
@@ -10686,6 +10694,41 @@ dates:
                 lessonNumber: 2
                 strategy: ellipsis-continuation
         unresolvedReplacements: []
+        frozenBase:
+          scheduleVersion: 0f4abf67a6bed9a0f3d953a58525057b40fbb1b8a97ce4c50686b2f5decc58df
+          dataRevision: d7a396b4c1e668e9940d28e0447eb7c08979c46b
+          lessons:
+            - number: 0
+              variants:
+                - subject: Основы безопасности и защиты Родины
+                  teacher: Корсаков С.В.
+                  room: Ф301
+                  weekType: both
+                  sourceRow: 205
+              source:
+                sheet: ЮР 1-11 ЮР1-13 ЮР1-15 ЮР1-17
+                rowStart: 205
+                rowEnd: 206
+                rawGroupName: ЮР 1-17 / ЮР1-18
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+              status: scheduled
+              replacements: []
+            - number: 1
+              variants:
+                - subject: Информатика
+                  teacher: Нестерова А.В.
+                  room: Ф306
+                  weekType: denominator
+                  rawSubject: "Информатика "
+                  sourceRow: 208
+              source:
+                sheet: ЮР 1-11 ЮР1-13 ЮР1-15 ЮР1-17
+                rowStart: 207
+                rowEnd: 208
+                rawGroupName: ЮР 1-17 / ЮР1-18
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+              status: scheduled
+              replacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -10954,4 +10997,4 @@ diagnostics:
           sourceRow: 207
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 24b9ab99a3eeb0be474aba650789f4109fa88ec2b3da5a63b5b0fa1cc449a8e9
+semanticHash: 791c82c89a62b84a86dbe822300532b8fb240688630f09b3e1b8fc0992f73f17

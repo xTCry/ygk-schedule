@@ -3006,7 +3006,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3055,8 +3055,102 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
     replacements:
       - *a80
       - *a81
-diagnostics: []
-semanticHash: 1947708151e7033181f3b943866ef2999d76398818d5e50a114577702c80b4b2
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
+          fetchedAt: 2026-12-05T17:55:22.228Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1409f1-1f8a"
+          lastModified: Sat, 05 Dec 2026 12:56:17 GMT
+        replacements:
+          - &a82
+            date: 2026-12-07
+            group: СТ1-31
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: ИТ п/гр.1, Осн.фил.
+            replacement:
+              raw: МДК 02.01 Топчиян Е.А.
+              room: лекторий,Б401
+            source:
+              shift: second
+              row: 9
+              rawGroupName: СТ1-31
+              rawLessonNumbers: 12.25,4
+              rawOriginal: ИТ п/гр.1, Осн.фил.
+              rawReplacement: МДК 02.01 Топчиян Е.А.
+              rawRoom: лекторий,Б401
+          - &a83
+            date: 2026-12-07
+            group: СТ1-31
+            lessonNumbers:
+              - 5
+              - 6
+            type: replace
+            original:
+              raw: МДК 01.01 МДК 02.01
+            replacement:
+              raw: МДК 02.01 Т.1.4. Андреева Ю.Р.
+              room: Б402
+            source:
+              shift: second
+              row: 10
+              rawGroupName: СТ1-31
+              rawLessonNumbers: 5,6
+              rawOriginal: МДК 01.01 МДК 02.01
+              rawReplacement: МДК 02.01 Т.1.4. Андреева Ю.Р.
+              rawRoom: Б402
+        diagnostics:
+          - provider: ygk
+            code: INVALID_REPLACEMENT_LESSON_NUMBER
+            severity: warning
+            message: Не удалось разобрать номер пары или диапазон из таблицы замен
+            fingerprint: 72ea6561352f4b8a969108999213b9cc8d834057ee2906c119b1741abe12c1c4
+            sheet: "Замены: Вторая смена"
+            row: 9
+            normalizedGroup: СТ1-31
+            rawValue: "12.25"
+            sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+            sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    replacements:
+      - *a82
+      - *a83
+diagnostics:
+  - provider: ygk
+    code: INVALID_REPLACEMENT_LESSON_NUMBER
+    severity: warning
+    message: Не удалось разобрать номер пары или диапазон из таблицы замен
+    fingerprint: 72ea6561352f4b8a969108999213b9cc8d834057ee2906c119b1741abe12c1c4
+    sheet: "Замены: Вторая смена"
+    row: 9
+    normalizedGroup: СТ1-31
+    rawValue: "12.25"
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    context:
+      date: 2026-12-07
+      shift: second
+      sourceSha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
+semanticHash: 64fd24a1493e6850c25f50ee3343c732095f3070862cdf4c80608ae22933de11

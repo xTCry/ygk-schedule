@@ -3390,7 +3390,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3459,9 +3459,76 @@ dates:
               rawReplacement: Грехова Е.И.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
     replacements:
       - *a88
       - *a89
       - *a90
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+        replacements:
+          - &a91
+            date: 2026-12-07
+            group: ИБ1-21
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: ОБП
+            replacement:
+              raw: Физкультура Куликова А.А.
+              room: Сп.зал
+            source:
+              shift: first
+              row: 21
+              rawGroupName: ИБ1-21
+              rawLessonNumbers: "1"
+              rawOriginal: ОБП
+              rawReplacement: Физкультура Куликова А.А.
+              rawRoom: Сп.зал
+          - &a92
+            date: 2026-12-07
+            group: ИБ1-21
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: ОИБ
+            replacement:
+              raw: ОПД Тимощук М.В.
+              room: It-кв.
+            source:
+              shift: first
+              row: 22
+              rawGroupName: ИБ1-21
+              rawLessonNumbers: "2"
+              rawOriginal: ОИБ
+              rawReplacement: ОПД Тимощук М.В.
+              rawRoom: It-кв.
+        diagnostics: []
+    replacements:
+      - *a91
+      - *a92
 diagnostics: []
-semanticHash: ca36e11796743052af0ae453d995d38a767ebdfef095f5b823d048cd4651ed93
+semanticHash: ce44564e5a55b828df5bcb0459abca6f8202bdfcef43b930462c7711e4609f0a

@@ -3424,7 +3424,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3473,8 +3473,75 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
     replacements:
       - *a103
       - *a104
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+        replacements:
+          - &a105
+            date: 2026-12-07
+            group: СТ1-19
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: ОШИ
+            replacement:
+              raw: Разговоры о важном Грязева А.В.
+              room: Б409
+            source:
+              shift: first
+              row: 28
+              rawGroupName: СТ1-19
+              rawLessonNumbers: "1"
+              rawOriginal: ОШИ
+              rawReplacement: Разговоры о важном Грязева А.В.
+              rawRoom: Б409
+          - &a106
+            date: 2026-12-07
+            group: СТ1-19
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: Разговоры о важном
+            replacement:
+              raw: ОБиЗР Корсаков С.В.
+              room: Б503
+            source:
+              shift: first
+              row: 29
+              rawGroupName: СТ1-19
+              rawLessonNumbers: "4"
+              rawOriginal: Разговоры о важном
+              rawReplacement: ОБиЗР Корсаков С.В.
+              rawRoom: Б503
+        diagnostics: []
+    replacements:
+      - *a105
+      - *a106
 diagnostics: []
-semanticHash: dec2335602649f6f8c17d660f1f05b471bbe8444b4b0689f8baaa5459f73bf08
+semanticHash: f05abe080101187df0f696db9fbe143cc8414c7ab1a7aa08e68f7e2f5ad22a1b

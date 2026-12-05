@@ -2552,7 +2552,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2640,10 +2640,57 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
     replacements:
       - *a66
       - *a67
       - *a68
       - *a69
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+        replacements:
+          - &a70
+            date: 2026-12-07
+            group: СТ1-27
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: Тех.механика/т
+            replacement:
+              raw: п/гр.2 Кощеев В.В.
+              room: М207
+            source:
+              shift: first
+              row: 7
+              rawGroupName: СТ1-27
+              rawLessonNumbers: "4"
+              rawOriginal: Тех.механика/т
+              rawReplacement: п/гр.2 Кощеев В.В.
+              rawRoom: М207
+        diagnostics: []
+    replacements:
+      - *a70
 diagnostics: []
-semanticHash: fa10429c4a6a9485b7dcd279c1699efff927f6d6a60e1a9fe401e695be6a0e84
+semanticHash: 000100a73b782338a370a5bb44cb66776dec745ec97e0222c3402b6ff894ebe0

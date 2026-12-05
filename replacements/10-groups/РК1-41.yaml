@@ -2505,7 +2505,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2554,9 +2554,57 @@ dates:
               rawReplacement: МДК 03.02 Бобкова Е.А.
               rawRoom: Б507
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
     replacements:
       - *a62
       - *a63
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
+          fetchedAt: 2026-12-05T17:55:22.228Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1409f1-1f8a"
+          lastModified: Sat, 05 Dec 2026 12:56:17 GMT
+        replacements:
+          - &a64
+            date: 2026-12-07
+            group: РК1-41
+            lessonNumbers:
+              - 3
+              - 4
+            type: replace
+            original:
+              raw: УП 01.03
+            replacement:
+              raw: 1,2 п/гр. Пономаренко В.С.
+              room: ДОТ
+            source:
+              shift: second
+              row: 29
+              rawGroupName: РК1-41
+              rawLessonNumbers: 3,4
+              rawOriginal: УП 01.03
+              rawReplacement: 1,2 п/гр. Пономаренко В.С.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a64
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -2587,4 +2635,4 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-semanticHash: fb0ad2192641c092e4d640f4358d983fb9f7e989c452593bca53f00164322849
+semanticHash: 603c8d930e9f3d37345da84e296f0d5b49e6d8cc7594558b2648b50babbc041e

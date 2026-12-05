@@ -4445,7 +4445,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -4478,7 +4478,74 @@ dates:
               rawReplacement: УП 06 Богачев Е.В.
               rawRoom: к.43
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
     replacements:
       - *a133
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+        replacements:
+          - &a134
+            date: 2026-12-07
+            group: 7 ИКС
+            lessonNumbers:
+              - 0
+              - 3
+            type: cancel
+            original:
+              raw: МДК 01.01 УП 06
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 106
+              rawGroupName: 7 ИКС
+              rawLessonNumbers: 0,3
+              rawOriginal: МДК 01.01 УП 06
+              rawReplacement: снято
+              rawRoom: ""
+          - &a135
+            date: 2026-12-07
+            group: 7 ИКС
+            lessonNumbers:
+              - 1
+              - 2
+            type: add
+            original: null
+            replacement:
+              raw: МДК 01.01 Седова Н.А.
+              room: к.29
+            source:
+              shift: first
+              row: 107
+              rawGroupName: 7 ИКС
+              rawLessonNumbers: 1,2
+              rawOriginal: ""
+              rawReplacement: МДК 01.01 Седова Н.А.
+              rawRoom: к.29
+        diagnostics: []
+    replacements:
+      - *a134
+      - *a135
 diagnostics: []
-semanticHash: fab5bfcc27abbf8c49bafc2e63566fb5582c42a0ba708495624e2919c5177a63
+semanticHash: 62552bf7267ac1b3345009afc5ebf52fa5e3ea6c075aa42fd0ea578bd5f9ac0f

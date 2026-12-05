@@ -3133,7 +3133,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3164,7 +3164,53 @@ dates:
               rawReplacement: МДК 02.02 Амерханова К.А.
               rawRoom: А202
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
     replacements:
       - *a81
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
+          fetchedAt: 2026-12-05T17:55:22.228Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1409f1-1f8a"
+          lastModified: Sat, 05 Dec 2026 12:56:17 GMT
+        replacements:
+          - &a82
+            date: 2026-12-07
+            group: ДИ1-31
+            lessonNumbers:
+              - 6
+            type: cancel
+            original:
+              raw: МДК 01.02
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 26
+              rawGroupName: ДИ1-31
+              rawLessonNumbers: "6"
+              rawOriginal: МДК 01.02
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a82
 diagnostics: []
-semanticHash: 3798425c46f899b6bcc54ede68eca987da54a42d511c34f55abfc3f3eeaeca15
+semanticHash: 0b82c4d39633f3625a4c150b698fe2e8ef09fd5e01bede15dbca717a4d63600b

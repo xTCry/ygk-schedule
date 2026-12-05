@@ -3088,7 +3088,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3140,9 +3140,95 @@ dates:
               rawReplacement: 1,2 п/гр.УП 03 Васильченко М.О.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
     replacements:
       - *a93
       - *a94
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
+          fetchedAt: 2026-12-05T17:55:22.228Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1409f1-1f8a"
+          lastModified: Sat, 05 Dec 2026 12:56:17 GMT
+        replacements:
+          - &a95
+            date: 2026-12-07
+            group: ИС1-43
+            lessonNumbers:
+              - 2
+            type: add
+            original: null
+            replacement:
+              raw: МДК 05.03 Васильченко М.О.
+              room: лекторий
+            source:
+              shift: second
+              row: 20
+              rawGroupName: ИС1-43
+              rawLessonNumbers: "2"
+              rawOriginal: ""
+              rawReplacement: МДК 05.03 Васильченко М.О.
+              rawRoom: лекторий
+          - &a96
+            date: 2026-12-07
+            group: ИС1-43
+            lessonNumbers:
+              - 3
+              - 4
+            type: replace
+            original:
+              raw: ...МДК 03.02
+            replacement:
+              raw: МДК 05.03 Васильченко М.О.Королева П.Д.
+              room: Б302,Б301
+            source:
+              shift: second
+              row: 21
+              rawGroupName: ИС1-43
+              rawLessonNumbers: 3,4
+              rawOriginal: ...МДК 03.02
+              rawReplacement: МДК 05.03 Васильченко М.О.Королева П.Д.
+              rawRoom: Б302,Б301
+          - &a97
+            date: 2026-12-07
+            group: ИС1-43
+            lessonNumbers:
+              - 6
+            type: cancel
+            original:
+              raw: УП 05
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 22
+              rawGroupName: ИС1-43
+              rawLessonNumbers: "6"
+              rawOriginal: УП 05
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a95
+      - *a96
+      - *a97
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3173,4 +3259,4 @@ diagnostics:
       date: 2026-09-25
       shift: second
       sourceSha256: 9e74f25192488022d0e36efd9da130eb35f2fc43277c5635834f26156a0de44a
-semanticHash: 72f82ff7998f86a77e7625d9e4135c48c835aba6680c93e0489b82e6b647511a
+semanticHash: a1305f6b5d218a728530ba32b884c29d4a928ae9f15a869c6ae6d67e7c38e346

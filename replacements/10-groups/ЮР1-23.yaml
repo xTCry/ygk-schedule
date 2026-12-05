@@ -3429,7 +3429,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3460,7 +3460,74 @@ dates:
               rawReplacement: Рус.яз.и культ.речи Тихонов А.А.
               rawRoom: Ф405
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
     replacements:
       - *a98
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
+          fetchedAt: 2026-12-05T17:55:22.228Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1409f1-1f8a"
+          lastModified: Sat, 05 Dec 2026 12:56:17 GMT
+        replacements:
+          - &a99
+            date: 2026-12-07
+            group: ЮР1-23
+            lessonNumbers:
+              - 2
+              - 3
+            type: cancel
+            original:
+              raw: Конст.пр.МДК 03.01
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 6
+              rawGroupName: ЮР1-23
+              rawLessonNumbers: 2,3
+              rawOriginal: Конст.пр.МДК 03.01
+              rawReplacement: снято
+              rawRoom: ""
+          - &a100
+            date: 2026-12-07
+            group: ЮР1-23
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: Адм.право
+            replacement:
+              raw: Рус.яз.и культ.речи Тихонов А.А.
+              room: Ф401
+            source:
+              shift: second
+              row: 7
+              rawGroupName: ЮР1-23
+              rawLessonNumbers: "4"
+              rawOriginal: Адм.право
+              rawReplacement: Рус.яз.и культ.речи Тихонов А.А.
+              rawRoom: Ф401
+        diagnostics: []
+    replacements:
+      - *a99
+      - *a100
 diagnostics: []
-semanticHash: 65c53f26e2329e5fe75471730cc1d3063761e4b2dae0b053a348816e86619ab7
+semanticHash: 3e0025ad9e1896d1f8a76550032060b165872fbc89efa118c45a6aa7a47cccea

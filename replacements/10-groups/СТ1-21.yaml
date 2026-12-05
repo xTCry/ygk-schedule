@@ -1679,7 +1679,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1710,7 +1710,74 @@ dates:
               rawReplacement: Инф.технол. Сердцева О.Д.
               rawRoom: Б406
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
     replacements:
       - *a43
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+        replacements:
+          - &a44
+            date: 2026-12-07
+            group: СТ1-21
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: МДК 05.01
+            replacement:
+              raw: МДК 05.01 п/гр.2 Топчиян Е.А. Ин.язык п/гр.1 Девлитянс О.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 9
+              rawGroupName: СТ1-21
+              rawLessonNumbers: "1"
+              rawOriginal: МДК 05.01
+              rawReplacement: МДК 05.01 п/гр.2 Топчиян Е.А. Ин.язык п/гр.1 Девлитянс О.В.
+              rawRoom: ДОТ
+          - &a45
+            date: 2026-12-07
+            group: СТ1-21
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: Тех.механика п/гр.1
+            replacement:
+              raw: /теория Кощеев В.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 8
+              rawGroupName: СТ1-21
+              rawLessonNumbers: "3"
+              rawOriginal: Тех.механика п/гр.1
+              rawReplacement: /теория Кощеев В.В.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a44
+      - *a45
 diagnostics: []
-semanticHash: 2af8542be9d5d6117b0761f2621c32a6dfcde0e44e365825afd92c393a8ad437
+semanticHash: b1d1d98992dba71c31e0c5757091a63e5fa85ada8931c88b29b6828d906984ca

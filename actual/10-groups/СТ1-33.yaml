@@ -9298,7 +9298,7 @@ dates:
         date: 2026-12-05
         day: Суббота
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -9308,11 +9308,15 @@ dates:
           shift: first
           etag: W/"6b1289bc-4247"
           lastModified: Fri, 04 Dec 2026 09:37:00 GMT
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
       second:
         date: 2026-12-05
         day: Суббота
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -9322,6 +9326,10 @@ dates:
           shift: second
           etag: W/"6b12b817-2400"
           lastModified: Fri, 04 Dec 2026 12:54:47 GMT
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
     groups:
       СТ1-33:
         group: СТ1-33
@@ -9407,6 +9415,164 @@ dates:
               description: "По расписанию: «...МДК 01.01 Т.1.2.». По замене: «Осн.философии
                 Утешев В.В.». Аудитория: «А202,Б502»."
               room: А202,Б502
+        frozenBase:
+          scheduleVersion: 0f4abf67a6bed9a0f3d953a58525057b40fbb1b8a97ce4c50686b2f5decc58df
+          dataRevision: d7a396b4c1e668e9940d28e0447eb7c08979c46b
+          lessons:
+            - number: 4
+              variants:
+                - subject: МДК.01.01Проектирование зданий и сооружений Т.1.2.Архитектура зданий
+                  teacher: Секацкая Н. А.
+                  room: Б502
+                  weekType: both
+                  sourceRow: 98
+              source:
+                sheet: CТ 3 курс
+                rowStart: 98
+                rowEnd: 99
+                rawGroupName: СТ1-33/СТ1-34/СТ1-37
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+              status: scheduled
+              replacements: []
+            - number: 5
+              variants:
+                - subject: Физическая культура
+                  teacher: Герман О.Г.
+                  room: Сп.зал
+                  weekType: both
+                  sourceRow: 100
+              source:
+                sheet: CТ 3 курс
+                rowStart: 100
+                rowEnd: 101
+                rawGroupName: СТ1-33/СТ1-34/СТ1-37
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+              status: scheduled
+              replacements: []
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+      second:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
+          fetchedAt: 2026-12-05T17:55:22.228Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1409f1-1f8a"
+          lastModified: Sat, 05 Dec 2026 12:56:17 GMT
+    groups:
+      СТ1-33:
+        group: СТ1-33
+        date: 2026-12-07
+        day: Понедельник
+        lessons:
+          - number: 3
+            variants:
+              - subject: Осн.философии
+                teacher: Утешев В.В.
+                room: ДОТ
+                weekType: both
+                subgroup: "1"
+                rawSubject: Осн.философии Утешев В.В.
+                rawTeacher: Утешев В.В.
+                rawRoom: ДОТ
+                sourceRow: 11
+            source:
+              sheet: CТ 3 курс
+              rowStart: 57
+              rowEnd: 58
+              rawGroupName: СТ1-33/СТ1-34/СТ1-37
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a8
+                  date: 2026-12-07
+                  group: СТ1-33
+                  lessonNumbers:
+                    - 3
+                    - 4
+                    - 5
+                  type: replace
+                  original:
+                    raw: МДК 01.01 Осн.фил.
+                  replacement:
+                    raw: Осн.философии Утешев В.В.
+                    room: ДОТ
+                  source:
+                    shift: second
+                    row: 11
+                    rawGroupName: СТ1-33
+                    rawLessonNumbers: 3-5
+                    rawOriginal: МДК 01.01 Осн.фил.
+                    rawReplacement: Осн.философии Утешев В.В.
+                    rawRoom: ДОТ
+                lessonNumber: 3
+                strategy: subject-module-code
+          - number: 4
+            variants:
+              - subject: Осн.философии
+                teacher: Утешев В.В.
+                room: ДОТ
+                weekType: both
+                rawSubject: Осн.философии Утешев В.В.
+                rawTeacher: Утешев В.В.
+                rawRoom: ДОТ
+                sourceRow: 11
+            source:
+              sheet: CТ 3 курс
+              rowStart: 59
+              rowEnd: 60
+              rawGroupName: СТ1-33/СТ1-34/СТ1-37
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements:
+              - replacement: *a8
+                lessonNumber: 4
+                strategy: subject-module-code
+          - number: 5
+            variants:
+              - subject: Осн.философии
+                teacher: Утешев В.В.
+                room: ДОТ
+                weekType: both
+                rawSubject: Осн.философии Утешев В.В.
+                rawTeacher: Утешев В.В.
+                rawRoom: ДОТ
+                sourceRow: 11
+            source:
+              sheet: CТ 3 курс
+              rowStart: 61
+              rowEnd: 62
+              rawGroupName: СТ1-33/СТ1-34/СТ1-37
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements:
+              - replacement: *a8
+                lessonNumber: 5
+                strategy: subject-word-mention
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -9583,4 +9749,4 @@ diagnostics:
           sourceRow: 57
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-semanticHash: 626e26ac54531b16a1e511a116af9c21943cb9b4a6daf1a1a2b46f3de13e4cfe
+semanticHash: e66a4570ad8faa7524a9c4d62febb8fbc8de551a56013a353d22e1cf4a6bf04a

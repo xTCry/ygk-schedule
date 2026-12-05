@@ -2362,7 +2362,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2393,7 +2393,73 @@ dates:
               rawReplacement: 1,2 п/гр. Загородних Е.С.
               rawRoom: Б501
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
     replacements:
       - *a61
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+        replacements:
+          - &a62
+            date: 2026-12-07
+            group: СА1-11
+            lessonNumbers:
+              - 0
+            type: replace
+            original:
+              raw: Разговоры
+            replacement:
+              raw: История Свободина Н.В.
+              room: Б508
+            source:
+              shift: first
+              row: 112
+              rawGroupName: СА1-11
+              rawLessonNumbers: "0"
+              rawOriginal: Разговоры
+              rawReplacement: История Свободина Н.В.
+              rawRoom: Б508
+          - &a63
+            date: 2026-12-07
+            group: СА1-11
+            lessonNumbers:
+              - 2
+            type: cancel
+            original:
+              raw: Обществ.
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 34
+              rawGroupName: СА1-11
+              rawLessonNumbers: "2"
+              rawOriginal: Обществ.
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a62
+      - *a63
 diagnostics: []
-semanticHash: 4160fecc128248828b82a56eb0ab9be58f95bae5a0dd7c6e1b6c751a27506ba1
+semanticHash: d46f3f796788868ba4d445655cd8344a2bf275895b7ef345c690165662d91468

@@ -5574,7 +5574,164 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
               status: scheduled
               replacements: []
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+      second:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
+          fetchedAt: 2026-12-05T17:55:22.228Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1409f1-1f8a"
+          lastModified: Sat, 05 Dec 2026 12:56:17 GMT
+    groups:
+      СТ1-45:
+        group: СТ1-45
+        date: 2026-12-07
+        day: Понедельник
+        lessons:
+          - number: 4
+            variants:
+              - subject: МДК 01.01 Т.1.3.
+                teacher: Ткачев М.С.
+                room: лекторий,Б504
+                weekType: both
+                rawSubject: МДК 01.01 Т.1.3. Ткачев М.С.
+                rawTeacher: Ткачев М.С.
+                rawRoom: лекторий,Б504
+                sourceRow: 14
+            source:
+              sheet: СТ 4 курс
+              rowStart: 102
+              rowEnd: 103
+              rawGroupName: СТ1-45/СТ1-46
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-07
+                  group: СТ1-45
+                  lessonNumbers:
+                    - 4
+                  type: replace
+                  original:
+                    raw: ...МДК 01.01, 01.02
+                  replacement:
+                    raw: МДК 01.01 Т.1.3. Ткачев М.С.
+                    room: лекторий,Б504
+                  source:
+                    shift: first
+                    row: 14
+                    rawGroupName: СТ1-45
+                    rawLessonNumbers: 12.25,4
+                    rawOriginal: ...МДК 01.01, 01.02
+                    rawReplacement: МДК 01.01 Т.1.3. Ткачев М.С.
+                    rawRoom: лекторий,Б504
+                lessonNumber: 4
+                strategy: subject-module-code
+          - number: 5
+            variants:
+              - subject: МДК 01.01 Т.1.3.
+                teacher: Ткачев М.С.
+                room: Б504
+                weekType: both
+                subgroup: "1"
+                rawSubject: МДК 01.01 Т.1.3.п/гр.1 Ткачев М.С.
+                rawTeacher: Ткачев М.С.
+                rawRoom: Б504
+                sourceRow: 13
+            source:
+              sheet: СТ 4 курс
+              rowStart: 104
+              rowEnd: 105
+              rawGroupName: СТ1-45/СТ1-46
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a8
+                  date: 2026-12-07
+                  group: СТ1-45
+                  lessonNumbers:
+                    - 5
+                    - 6
+                  type: replace
+                  original:
+                    raw: МДК 01.01, 01.02
+                  replacement:
+                    raw: МДК 01.01 Т.1.3.п/гр.1 Ткачев М.С.
+                    room: Б504
+                  source:
+                    shift: first
+                    row: 13
+                    rawGroupName: СТ1-45
+                    rawLessonNumbers: 5,6
+                    rawOriginal: МДК 01.01, 01.02
+                    rawReplacement: МДК 01.01 Т.1.3.п/гр.1 Ткачев М.С.
+                    rawRoom: Б504
+                lessonNumber: 5
+                strategy: subject-module-code
+          - number: 6
+            variants:
+              - subject: МДК 01.01 Т.1.3.
+                teacher: Ткачев М.С.
+                room: Б504
+                weekType: both
+                subgroup: "1"
+                rawSubject: МДК 01.01 Т.1.3.п/гр.1 Ткачев М.С.
+                rawTeacher: Ткачев М.С.
+                rawRoom: Б504
+                sourceRow: 13
+            source:
+              sheet: СТ 4 курс
+              rowStart: 106
+              rowEnd: 107
+              rawGroupName: СТ1-45/СТ1-46
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements:
+              - replacement: *a8
+                lessonNumber: 6
+                strategy: subject-module-code
+        unresolvedReplacements: []
 diagnostics:
+  - provider: ygk
+    code: INVALID_REPLACEMENT_LESSON_NUMBER
+    severity: warning
+    message: Не удалось разобрать номер пары или диапазон из таблицы замен
+    fingerprint: 24747b4bd5b097bf1d04621465c4857ca355907690e5c41d3e759050316e1229
+    sheet: "Замены: Первая смена"
+    row: 14
+    normalizedGroup: СТ1-45
+    rawValue: "12.25"
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    context:
+      date: 2026-12-07
+      shift: first
+      sourceSha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
     severity: error
@@ -5632,4 +5789,4 @@ diagnostics:
       date: 2026-09-25
       shift: first
       sourceSha256: 9de4232229dd55a601b1918f1030d6d80842ae4b201f3cb9b7b333ab1955b12f
-semanticHash: baae06803b5664c89c7c88ca3c4198fd19afc2643048ab50b445330fa01e5a0a
+semanticHash: 3af68d82295b4b19290a2a653926579659957632f4af63aae4e0eccd6722b012

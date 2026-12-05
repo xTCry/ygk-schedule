@@ -7423,7 +7423,7 @@ dates:
         date: 2026-12-05
         day: Суббота
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -7433,11 +7433,15 @@ dates:
           shift: first
           etag: W/"6b1289bc-4247"
           lastModified: Fri, 04 Dec 2026 09:37:00 GMT
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
       second:
         date: 2026-12-05
         day: Суббота
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -7447,6 +7451,10 @@ dates:
           shift: second
           etag: W/"6b12b817-2400"
           lastModified: Fri, 04 Dec 2026 12:54:47 GMT
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
     groups:
       ДИ1-13:
         group: ДИ1-13
@@ -7489,6 +7497,132 @@ dates:
               description: "По расписанию: «История Обществ.». По замене: «Литература, Рус.яз.
                 Баранова С.Г.». Аудитория: «А201»."
               room: А201
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+      second:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
+          fetchedAt: 2026-12-05T17:55:22.228Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1409f1-1f8a"
+          lastModified: Sat, 05 Dec 2026 12:56:17 GMT
+    groups:
+      ДИ1-13:
+        group: ДИ1-13
+        date: 2026-12-07
+        day: Понедельник
+        lessons:
+          - number: 0
+            variants:
+              - subject: Физика
+                teacher: Галочкина Н.Н.
+                room: М102
+                weekType: both
+                rawSubject: Физика Галочкина Н.Н.
+                rawTeacher: Галочкина Н.Н.
+                rawRoom: М102
+                sourceRow: 43
+            source:
+              sheet: 1 курс
+              rowStart: 158
+              rowEnd: 159
+              rawGroupName: ДИ1-13/ДИ1-14
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-07
+                  group: ДИ1-13
+                  lessonNumbers:
+                    - 0
+                  type: replace
+                  original:
+                    raw: ОБиЗР
+                  replacement:
+                    raw: Физика Галочкина Н.Н.
+                    room: М102
+                  source:
+                    shift: first
+                    row: 43
+                    rawGroupName: ДИ1-13
+                    rawLessonNumbers: "0"
+                    rawOriginal: ОБиЗР
+                    rawReplacement: Физика Галочкина Н.Н.
+                    rawRoom: М102
+                lessonNumber: 0
+                strategy: subject-word-mention
+          - number: 1
+            variants:
+              - subject: Основы профессиональной деятельности
+                teacher: Сосновских А.Л.
+                room: Б204
+                weekType: both
+                sourceRow: 160
+            source:
+              sheet: 1 курс
+              rowStart: 160
+              rowEnd: 161
+              rawGroupName: ДИ1-13/ДИ1-14
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+          - number: 2
+            variants:
+              - subject: Иностранный язык
+                teacher: |-
+                  Темофеева Е.Н.
+                  Мишуринская Е.Ю.
+                room: Акт.зал
+                weekType: both
+                sourceRow: 162
+            source:
+              sheet: 1 курс
+              rowStart: 162
+              rowEnd: 163
+              rawGroupName: ДИ1-13/ДИ1-14
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+          - number: 3
+            variants:
+              - subject: Разгворы о важном
+                teacher: Соломенникова Ф.Я.
+                room: В105
+                weekType: both
+                sourceRow: 164
+            source:
+              sheet: 1 курс
+              rowStart: 164
+              rowEnd: 165
+              rawGroupName: ДИ1-13/ДИ1-14
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -7647,4 +7781,4 @@ diagnostics:
       baseSourceFiles: *a10
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 544023aa9e0c52796bedab0086321ecfca3056fd03e258ff9660ed19ae2d4364
+semanticHash: ee58ad8fc81fcf8faf32c9bc6c0bae8c563786f6b64034adeb4a7e2ee675fe38

@@ -1640,5 +1640,67 @@ dates:
           sourceSha256: f4cd89e33fb4940bcc91b6610e247a447c44bc0cdc4b3b32cf72ed36a5b32457
     replacements:
       - *a43
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+        replacements:
+          - &a44
+            date: 2026-12-07
+            group: ЗМ1-23
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: Осн.геод.
+            replacement:
+              raw: Осн.геол. Сивачева М.С.
+              room: Б301
+            source:
+              shift: first
+              row: 64
+              rawGroupName: ЗМ1-23
+              rawLessonNumbers: "1"
+              rawOriginal: Осн.геод.
+              rawReplacement: Осн.геол. Сивачева М.С.
+              rawRoom: Б301
+          - &a45
+            date: 2026-12-07
+            group: ЗМ1-23
+            lessonNumbers:
+              - 2
+            type: cancel
+            original:
+              raw: Инф.технол.
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 65
+              rawGroupName: ЗМ1-23
+              rawLessonNumbers: "2"
+              rawOriginal: Инф.технол.
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a44
+      - *a45
 diagnostics: []
-semanticHash: 123772ebf115dcccc816ece9ab9c6f93742e50a16668aaf7bcecf83008927c3b
+semanticHash: 651844032b840e336fc2b5a84c9a0af15ed884844c1f0b0b2b7a6d3863598b7b

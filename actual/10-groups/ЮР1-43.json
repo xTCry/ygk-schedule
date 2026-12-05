@@ -94,9 +94,220 @@
           ]
         }
       }
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "day": "Понедельник",
+      "weekType": "numerator",
+      "shifts": {
+        "first": {
+          "date": "2026-12-07",
+          "day": "Понедельник",
+          "weekType": "numerator",
+          "status": "mutable",
+          "source": {
+            "id": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+            "fileName": "rasp_first.html",
+            "sha256": "1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f",
+            "fetchedAt": "2026-12-05T17:55:22.230Z",
+            "url": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+            "shift": "first",
+            "etag": "W/\"6b14057c-5f20\"",
+            "lastModified": "Sat, 05 Dec 2026 12:37:16 GMT"
+          }
+        },
+        "second": {
+          "date": "2026-12-07",
+          "day": "Понедельник",
+          "weekType": "numerator",
+          "status": "mutable",
+          "source": {
+            "id": "https://menu.sttec.yar.ru/timetable/rasp_second.html",
+            "fileName": "rasp_second.html",
+            "sha256": "eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e",
+            "fetchedAt": "2026-12-05T17:55:22.228Z",
+            "url": "https://menu.sttec.yar.ru/timetable/rasp_second.html",
+            "shift": "second",
+            "etag": "W/\"6b1409f1-1f8a\"",
+            "lastModified": "Sat, 05 Dec 2026 12:56:17 GMT"
+          }
+        }
+      },
+      "groups": {
+        "ЮР1-43": {
+          "group": "ЮР1-43",
+          "date": "2026-12-07",
+          "day": "Понедельник",
+          "lessons": [],
+          "unresolvedReplacements": [
+            {
+              "replacement": {
+                "date": "2026-12-07",
+                "group": "ЮР1-43",
+                "lessonNumbers": [
+                  0,
+                  1
+                ],
+                "type": "replace",
+                "original": {
+                  "raw": "...Физкультура"
+                },
+                "replacement": {
+                  "raw": "Экон.организации Сафронова Л.Н.",
+                  "room": "Ф302"
+                },
+                "source": {
+                  "shift": "first",
+                  "row": 73,
+                  "rawGroupName": "ЮР1-43",
+                  "rawLessonNumbers": "0,1",
+                  "rawOriginal": "...Физкультура",
+                  "rawReplacement": "Экон.организации Сафронова Л.Н.",
+                  "rawRoom": "Ф302"
+                }
+              },
+              "lessonNumber": 0,
+              "reason": "group-not-found",
+              "event": {
+                "summary": "Необработанная замена",
+                "description": "По расписанию: «...Физкультура». По замене: «Экон.организации Сафронова Л.Н.». Аудитория: «Ф302».",
+                "room": "Ф302"
+              }
+            },
+            {
+              "replacement": {
+                "date": "2026-12-07",
+                "group": "ЮР1-43",
+                "lessonNumbers": [
+                  0,
+                  1
+                ],
+                "type": "replace",
+                "original": {
+                  "raw": "...Физкультура"
+                },
+                "replacement": {
+                  "raw": "Экон.организации Сафронова Л.Н.",
+                  "room": "Ф302"
+                },
+                "source": {
+                  "shift": "first",
+                  "row": 73,
+                  "rawGroupName": "ЮР1-43",
+                  "rawLessonNumbers": "0,1",
+                  "rawOriginal": "...Физкультура",
+                  "rawReplacement": "Экон.организации Сафронова Л.Н.",
+                  "rawRoom": "Ф302"
+                }
+              },
+              "lessonNumber": 1,
+              "reason": "group-not-found",
+              "event": {
+                "summary": "Необработанная замена",
+                "description": "По расписанию: «...Физкультура». По замене: «Экон.организации Сафронова Л.Н.». Аудитория: «Ф302».",
+                "room": "Ф302"
+              }
+            },
+            {
+              "replacement": {
+                "date": "2026-12-07",
+                "group": "ЮР1-43",
+                "lessonNumbers": [
+                  3
+                ],
+                "type": "replace",
+                "original": null,
+                "replacement": {
+                  "raw": "по расписанию",
+                  "room": "лекторий"
+                },
+                "source": {
+                  "shift": "first",
+                  "row": 74,
+                  "rawGroupName": "ЮР1-43",
+                  "rawLessonNumbers": "3",
+                  "rawOriginal": "",
+                  "rawReplacement": "по расписанию",
+                  "rawRoom": "лекторий"
+                }
+              },
+              "lessonNumber": 3,
+              "reason": "group-not-found",
+              "event": {
+                "summary": "Необработанная замена",
+                "description": "По замене: «по расписанию». Аудитория: «лекторий».",
+                "room": "лекторий"
+              }
+            }
+          ]
+        }
+      }
     }
   },
   "diagnostics": [
+    {
+      "provider": "ygk",
+      "code": "UNRESOLVED_REPLACEMENT",
+      "severity": "error",
+      "message": "Группа из замены не найдена в базовом расписании",
+      "fingerprint": "8b3d53f15b1f1d0ebed0c3db4b01bc02d801e39e91f02d64c151a60b18795506",
+      "sheet": "Замены: Первая смена",
+      "row": 74,
+      "normalizedGroup": "ЮР1-43",
+      "rawValue": "по расписанию",
+      "context": {
+        "date": "2026-12-07",
+        "shift": "first",
+        "sourceSha256": "1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f",
+        "lessonNumber": 3,
+        "type": "replace",
+        "reason": "group-not-found"
+      },
+      "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+      "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_first.html"
+    },
+    {
+      "provider": "ygk",
+      "code": "UNRESOLVED_REPLACEMENT",
+      "severity": "error",
+      "message": "Группа из замены не найдена в базовом расписании",
+      "fingerprint": "cb68906656b2da0fb4943bace6b5ca4355334d3730a4c6222226673895c6b588",
+      "sheet": "Замены: Первая смена",
+      "row": 73,
+      "normalizedGroup": "ЮР1-43",
+      "rawValue": "Экон.организации Сафронова Л.Н.",
+      "context": {
+        "date": "2026-12-07",
+        "shift": "first",
+        "sourceSha256": "1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f",
+        "lessonNumber": 1,
+        "type": "replace",
+        "reason": "group-not-found"
+      },
+      "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+      "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_first.html"
+    },
+    {
+      "provider": "ygk",
+      "code": "UNRESOLVED_REPLACEMENT",
+      "severity": "error",
+      "message": "Группа из замены не найдена в базовом расписании",
+      "fingerprint": "ce7722fca60e4cdcad975ffe4f1be74a66135522cda2c4e6b4731a44411b44b2",
+      "sheet": "Замены: Первая смена",
+      "row": 73,
+      "normalizedGroup": "ЮР1-43",
+      "rawValue": "Экон.организации Сафронова Л.Н.",
+      "context": {
+        "date": "2026-12-07",
+        "shift": "first",
+        "sourceSha256": "1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f",
+        "lessonNumber": 0,
+        "type": "replace",
+        "reason": "group-not-found"
+      },
+      "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+      "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_first.html"
+    },
     {
       "provider": "ygk",
       "code": "UNRESOLVED_REPLACEMENT",
@@ -119,5 +330,5 @@
       "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_first.html"
     }
   ],
-  "semanticHash": "75a878c2fb7fed9c2723cb260bd58355da3c8fb6dbf512905de1666d62387016"
+  "semanticHash": "c7df836b56c7a63a7d211b9b5d1778afbeb66b1f886dab99c66d911481a2d24a"
 }

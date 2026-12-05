@@ -3425,7 +3425,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3493,10 +3493,77 @@ dates:
               rawReplacement: Дискр.математика Холманова В.М.
               rawRoom: М102
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
     replacements:
       - *a98
       - *a99
       - *a100
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+        replacements:
+          - &a101
+            date: 2026-12-07
+            group: ИС1-23
+            lessonNumbers:
+              - 1
+              - 2
+            type: cancel
+            original:
+              raw: Псих.общ.МДК 02.01
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 17
+              rawGroupName: ИС1-23
+              rawLessonNumbers: 1,2
+              rawOriginal: Псих.общ.МДК 02.01
+              rawReplacement: снято
+              rawRoom: ""
+          - &a102
+            date: 2026-12-07
+            group: ИС1-23
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: Инф.технол.
+            replacement:
+              raw: Комиссарова О.В.Лужина А.С.
+              room: Б310Б204
+            source:
+              shift: first
+              row: 18
+              rawGroupName: ИС1-23
+              rawLessonNumbers: "4"
+              rawOriginal: Инф.технол.
+              rawReplacement: Комиссарова О.В.Лужина А.С.
+              rawRoom: Б310Б204
+        diagnostics: []
+    replacements:
+      - *a101
+      - *a102
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3558,4 +3625,4 @@ diagnostics:
       date: 2026-11-21
       shift: first
       sourceSha256: dc986ad12f73fb8764d622ee5c2863a43e92d3af797c981be9a88d82325c9cc1
-semanticHash: 1c5138c4747938c2c57998e59ff23d3fa7ed296e3516459aba78f1dfa387da80
+semanticHash: 5643b78d2f8964868bbf3533206f0864b740159a476447ae8cb80f1930241bb2

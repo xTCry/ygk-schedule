@@ -6361,7 +6361,7 @@ dates:
               sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
             status: cancelled
             replacements:
-              - replacement:
+              - replacement: &a8
                   date: 2026-11-16
                   group: ПО1-15
                   lessonNumbers:
@@ -8641,6 +8641,152 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
               status: scheduled
               replacements: []
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+      second:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
+          fetchedAt: 2026-12-05T17:55:22.228Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1409f1-1f8a"
+          lastModified: Sat, 05 Dec 2026 12:56:17 GMT
+    groups:
+      ПО1-15:
+        group: ПО1-15
+        date: 2026-12-07
+        day: Понедельник
+        lessons:
+          - number: 0
+            variants: []
+            source:
+              sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+              rowStart: 101
+              rowEnd: 102
+              rawGroupName: ПО1-15/ПО-16
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: cancelled
+            replacements:
+              - replacement: *a8
+                lessonNumber: 0
+                strategy: subject-word-mention
+          - number: 1
+            variants:
+              - subject: Разговоры о важном
+                teacher: Рядовкина Е.Н.
+                room: Б507
+                weekType: both
+                rawSubject: Разговоры о важном Рядовкина Е.Н.
+                rawTeacher: Рядовкина Е.Н.
+                rawRoom: Б507
+                sourceRow: 36
+            source:
+              sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+              rowStart: 103
+              rowEnd: 104
+              rawGroupName: ПО1-15/ПО-16
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-07
+                  group: ПО1-15
+                  lessonNumbers:
+                    - 1
+                  type: replace
+                  original:
+                    raw: ОПД
+                  replacement:
+                    raw: Разговоры о важном Рядовкина Е.Н.
+                    room: Б507
+                  source:
+                    shift: first
+                    row: 36
+                    rawGroupName: ПО1-15
+                    rawLessonNumbers: "1"
+                    rawOriginal: ОПД
+                    rawReplacement: Разговоры о важном Рядовкина Е.Н.
+                    rawRoom: Б507
+                lessonNumber: 1
+                strategy: subject-word-mention
+          - number: 2
+            variants:
+              - subject: Обществ.
+                teacher: Залевская Е.Н.
+                room: А203
+                weekType: both
+                rawSubject: Обществ. Залевская Е.Н.
+                rawTeacher: Залевская Е.Н.
+                rawRoom: А203
+                sourceRow: 37
+            source:
+              sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+              rowStart: 105
+              rowEnd: 106
+              rawGroupName: ПО1-15/ПО-16
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-07
+                  group: ПО1-15
+                  lessonNumbers:
+                    - 2
+                  type: replace
+                  original:
+                    raw: Физкультура
+                  replacement:
+                    raw: Обществ. Залевская Е.Н.
+                    room: А203
+                  source:
+                    shift: first
+                    row: 37
+                    rawGroupName: ПО1-15
+                    rawLessonNumbers: "2"
+                    rawOriginal: Физкультура
+                    rawReplacement: Обществ. Залевская Е.Н.
+                    rawRoom: А203
+                lessonNumber: 2
+                strategy: subject-word-mention
+          - number: 3
+            variants:
+              - subject: Математика
+                teacher: Цеглярская О.А.
+                room: Б202
+                weekType: both
+                sourceRow: 107
+            source:
+              sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+              rowStart: 107
+              rowEnd: 108
+              rawGroupName: ПО1-15/ПО-16
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: scheduled
+            replacements: []
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -8711,4 +8857,4 @@ diagnostics:
           sourceRow: 132
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 68bb2a2dc63d2f416248a44962ca5f73ec6685214ac4bc4878ebbb07c8b2cfe1
+semanticHash: 9c968c1b9ab43a05601a34fa8d7dd5a1205f81c238fbd70d63d94eca4ffac0db

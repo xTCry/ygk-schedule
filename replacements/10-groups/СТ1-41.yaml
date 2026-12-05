@@ -1158,7 +1158,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1190,8 +1190,56 @@ dates:
               rawReplacement: МДК 01.01 Т.1.3. Голованова Н.М.
               rawRoom: Б504
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
     replacements:
       - *a31
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+        replacements:
+          - &a32
+            date: 2026-12-07
+            group: СТ1-41
+            lessonNumbers:
+              - 2
+              - 3
+            type: replace
+            original:
+              raw: ...МДК 01.01 Т.1.3.
+            replacement:
+              raw: МДК 01.01 Т.1.3. Голованова Н.М.
+              room: Б202,Б504
+            source:
+              shift: first
+              row: 3
+              rawGroupName: СТ1-41
+              rawLessonNumbers: 2,3
+              rawOriginal: ...МДК 01.01 Т.1.3.
+              rawReplacement: МДК 01.01 Т.1.3. Голованова Н.М.
+              rawRoom: Б202,Б504
+        diagnostics: []
+    replacements:
+      - *a32
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -1222,4 +1270,4 @@ diagnostics:
       date: 2026-09-28
       shift: first
       sourceSha256: d7c285a2ac984e80bb095454160508f2224089ef27597a00f65cf5d29188abaf
-semanticHash: 75546e19d0cf64b59da7583663d6577c04e683fc28c37650dfecdf9a08d8c624
+semanticHash: 33a4757061972ebcc08c3e8363e5fc3f029bfbbd301bfecfa850f3045f67f363

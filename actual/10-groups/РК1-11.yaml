@@ -8738,6 +8738,117 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
               status: scheduled
               replacements: []
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+      second:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
+          fetchedAt: 2026-12-05T17:55:22.228Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1409f1-1f8a"
+          lastModified: Sat, 05 Dec 2026 12:56:17 GMT
+    groups:
+      РК1-11:
+        group: РК1-11
+        date: 2026-12-07
+        day: Понедельник
+        lessons:
+          - number: 0
+            variants:
+              - subject: Разговоры о важном
+                teacher: Пономаренко В.С.
+                room: А203
+                weekType: both
+                sourceRow: 206
+            source:
+              sheet: 1 курс
+              rowStart: 206
+              rowEnd: 207
+              rawGroupName: РК1-11
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+          - number: 2
+            variants:
+              - subject: Математика
+                teacher: Пухова Ю.Г.
+                room: М208
+                weekType: both
+                sourceRow: 210
+            source:
+              sheet: 1 курс
+              rowStart: 210
+              rowEnd: 211
+              rawGroupName: РК1-11
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+          - number: 3
+            variants:
+              - subject: Русский язык
+                teacher: Новикова М.А.
+                room: Б409
+                weekType: both
+                sourceRow: 212
+            source:
+              sheet: 1 курс
+              rowStart: 212
+              rowEnd: 213
+              rawGroupName: РК1-11
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+        unresolvedReplacements:
+          - replacement:
+              date: 2026-12-07
+              group: РК1-11
+              lessonNumbers:
+                - 1
+              type: replace
+              original:
+                raw: Информ.
+              replacement:
+                raw: История Булычева Л.А.
+                room: ДОТ
+              source:
+                shift: first
+                row: 30
+                rawGroupName: РК1-11
+                rawLessonNumbers: "1"
+                rawOriginal: Информ.
+                rawReplacement: История Булычева Л.А.
+                rawRoom: ДОТ
+            lessonNumber: 1
+            reason: lesson-not-scheduled-for-week
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «Информ.». По замене: «История Булычева Л.А.».
+                Аудитория: «ДОТ»."
+              room: ДОТ
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -8869,4 +8980,35 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 95a598580485b3d8bb73b6a8b862b097a7d17e05529e7d319491557cf72c281b
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Пара из замены есть в базовом расписании, но не проводится в указанную
+      неделю
+    fingerprint: a8f0161514f6aaf828c1f3dc8d77982b83c8399b86eff8a436a35ff2487ed94c
+    sheet: "Замены: Первая смена"
+    row: 30
+    normalizedGroup: РК1-11
+    rawValue: История Булычева Л.А.
+    context:
+      date: 2026-12-07
+      shift: first
+      sourceSha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+      lessonNumber: 1
+      type: replace
+      reason: lesson-not-scheduled-for-week
+      baseGroup: РК1-11
+      baseSourceFiles:
+        - oar.xlsx
+      replacementWeekType: numerator
+      availableWeekTypes:
+        - denominator
+      requestedSubject: Информ.
+      candidates:
+        - subject: Информатика
+          teacher: Садилова К.А.
+          room: Б310
+          sourceRow: 209
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+semanticHash: 10e0113cd63977764404aa5389fc7f0c4f14fc5b2514d9df69c1d1abfa65b371

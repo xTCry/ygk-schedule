@@ -2426,7 +2426,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2457,7 +2457,73 @@ dates:
               rawReplacement: Биология Козырева Д.А.
               rawRoom: Б110
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-07
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
     replacements:
       - *a64
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+        replacements:
+          - &a65
+            date: 2026-12-07
+            group: ПО1-11
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: Инд.проект
+            replacement:
+              raw: Обществ. Залевская Е.Н.
+              room: В102
+            source:
+              shift: first
+              row: 32
+              rawGroupName: ПО1-11
+              rawLessonNumbers: "1"
+              rawOriginal: Инд.проект
+              rawReplacement: Обществ. Залевская Е.Н.
+              rawRoom: В102
+          - &a66
+            date: 2026-12-07
+            group: ПО1-11
+            lessonNumbers:
+              - 3
+            type: cancel
+            original:
+              raw: Литература
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 33
+              rawGroupName: ПО1-11
+              rawLessonNumbers: "3"
+              rawOriginal: Литература
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a65
+      - *a66
 diagnostics: []
-semanticHash: 552984a78253d089fb9de462bd4242b1c68b95f70e3a712fa59328c9127788a0
+semanticHash: 897583f884367b8251c337a5c3b174c5785fd80f15227217de5783fffcfd3918

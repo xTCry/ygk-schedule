@@ -8872,6 +8872,146 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/ort.xlsx
               status: scheduled
               replacements: []
+  2026-12-07:
+    date: 2026-12-07
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+          fetchedAt: 2026-12-05T17:55:22.230Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b14057c-5f20"
+          lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+      second:
+        date: 2026-12-07
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
+          fetchedAt: 2026-12-05T17:55:22.228Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1409f1-1f8a"
+          lastModified: Sat, 05 Dec 2026 12:56:17 GMT
+    groups:
+      35 ЭМЕХ:
+        group: 35 ЭМЕХ
+        date: 2026-12-07
+        day: Понедельник
+        lessons:
+          - number: 1
+            variants:
+              - subject: УП.02 Учебная практика
+                teacher: Бархатов Ю.Л.
+                room: сл.м.
+                weekType: both
+                rawSubject: Бархатов Ю.Л.
+                rawTeacher: Бархатов Ю.Л.
+                rawRoom: сл.м.
+                sourceRow: 87
+            source:
+              sheet: 3 курс
+              rowStart: 109
+              rowEnd: 110
+              rawGroupName: 35 ЭМЕХ
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/ort.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a38
+                  date: 2026-12-07
+                  group: 35 ЭМЕХ
+                  lessonNumbers:
+                    - 0
+                    - 1
+                    - 2
+                  type: replace
+                  original:
+                    raw: УП 02
+                  replacement:
+                    raw: Бархатов Ю.Л.
+                    room: сл.м.
+                  source:
+                    shift: first
+                    row: 87
+                    rawGroupName: 35 ЭМЕХ
+                    rawLessonNumbers: 0-2
+                    rawOriginal: УП 02
+                    rawReplacement: Бархатов Ю.Л.
+                    rawRoom: сл.м.
+                lessonNumber: 1
+                strategy: subject-module-code
+          - number: 2
+            variants:
+              - subject: УП.02 Учебная практика
+                teacher: Бархатов Ю.Л.
+                room: сл.м.
+                weekType: both
+                rawSubject: Бархатов Ю.Л.
+                rawTeacher: Бархатов Ю.Л.
+                rawRoom: сл.м.
+                sourceRow: 87
+            source:
+              sheet: 3 курс
+              rowStart: 111
+              rowEnd: 112
+              rawGroupName: 35 ЭМЕХ
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/ort.xlsx
+            status: scheduled
+            replacements:
+              - replacement: *a38
+                lessonNumber: 2
+                strategy: subject-module-code
+          - number: 3
+            variants:
+              - subject: УП.02 Учебная практика
+                teacher: Вакансия
+                room: к.35
+                weekType: both
+                sourceRow: 113
+            source:
+              sheet: 3 курс
+              rowStart: 113
+              rowEnd: 114
+              rawGroupName: 35 ЭМЕХ
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/ort.xlsx
+            status: scheduled
+            replacements: []
+          - number: 4
+            variants:
+              - subject: Обществознание
+                teacher: Вагушева Е.А.
+                room: к.23
+                weekType: both
+                sourceRow: 115
+            source:
+              sheet: 3 курс
+              rowStart: 115
+              rowEnd: 116
+              rawGroupName: 35 ЭМЕХ
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/ort.xlsx
+            status: scheduled
+            replacements: []
+        unresolvedReplacements:
+          - replacement: *a38
+            lessonNumber: 0
+            reason: lesson-not-found
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «УП 02». По замене: «Бархатов Ю.Л.». Аудитория:
+                «сл.м.»."
+              room: сл.м.
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -8983,4 +9123,25 @@ diagnostics:
         - ort.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 78432cf9a187ef04d287a2a7ae484ad5a12634f932ecd789f48e3cb0cc1ea2ed
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Пара из замены отсутствует в базовом расписании
+    fingerprint: 94da2c8cb856146d2b4c33fe8b09bd9520eb025a2781a7b193a33c0ffa1fffcc
+    sheet: "Замены: Первая смена"
+    row: 87
+    normalizedGroup: 35 ЭМЕХ
+    rawValue: Бархатов Ю.Л.
+    context:
+      date: 2026-12-07
+      shift: first
+      sourceSha256: 1e33621018269b48f85b10839b3a644725aff3fc28b0c2e77d7cf7fdec4b4f2f
+      lessonNumber: 0
+      type: replace
+      reason: lesson-not-found
+      baseGroup: 35 ЭМЕХ
+      baseSourceFiles:
+        - ort.xlsx
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+semanticHash: 0246a2cc5f0d3411086c468cff210a902268b365e2a03c231113ca3bd5390190
