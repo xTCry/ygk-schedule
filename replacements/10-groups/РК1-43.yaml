@@ -1324,7 +1324,7 @@ dates:
         day: Понедельник
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -1356,8 +1356,75 @@ dates:
               rawReplacement: УП 01.03 Выблова Т.В.
               rawRoom: Б301,Б309
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-08
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 52afd2564242754d525082493cd019053f7a554da1fe3b3f4ef5e75bac274e52
     replacements:
       - *a32
+  2026-12-08:
+    date: 2026-12-08
+    day: Вторник
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-08
+        day: Вторник
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 52afd2564242754d525082493cd019053f7a554da1fe3b3f4ef5e75bac274e52
+          fetchedAt: 2026-12-07T22:44:38.698Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b16bca7-26f2"
+          lastModified: Mon, 07 Dec 2026 14:03:19 GMT
+        replacements:
+          - &a33
+            date: 2026-12-08
+            group: РК1-43
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: МДК 03.02
+            replacement:
+              raw: Бобкова Е.А.
+              room: ДОТ
+            source:
+              shift: second
+              row: 7
+              rawGroupName: РК1-43
+              rawLessonNumbers: "3"
+              rawOriginal: МДК 03.02
+              rawReplacement: Бобкова Е.А.
+              rawRoom: ДОТ
+          - &a34
+            date: 2026-12-08
+            group: РК1-43
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: Осн.философии
+            replacement:
+              raw: УП 01.03 Выблова Т.В.
+              room: ДОТ
+            source:
+              shift: second
+              row: 8
+              rawGroupName: РК1-43
+              rawLessonNumbers: "4"
+              rawOriginal: Осн.философии
+              rawReplacement: УП 01.03 Выблова Т.В.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a33
+      - *a34
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -1388,4 +1455,4 @@ diagnostics:
       date: 2026-09-23
       shift: second
       sourceSha256: de5024a8471bcc89243463615c019b8cbbdabecab5607001203f66bb38ddc4b4
-semanticHash: 719275afdffbff22a311987fed5581dbc4319297f8bf13a95aa78296ef262689
+semanticHash: c32f60b963c290f3bd6f920b3846ba6513f23cd2c6b97f076d1a28fcbc80c0b0

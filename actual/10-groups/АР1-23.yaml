@@ -6356,7 +6356,7 @@ dates:
               sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
             status: cancelled
             replacements:
-              - replacement:
+              - replacement: &a11
                   date: 2026-11-24
                   group: АР1-23
                   lessonNumbers:
@@ -8201,6 +8201,115 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
               status: scheduled
               replacements: []
+  2026-12-08:
+    date: 2026-12-08
+    day: Вторник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-08
+        day: Вторник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1862f652a38f8120a4a2e3478928e80191b385c4eb271c6573c5c4f6c8677dc1
+          fetchedAt: 2026-12-07T22:44:38.697Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1689b7-5f8b"
+          lastModified: Mon, 07 Dec 2026 10:25:59 GMT
+      second:
+        date: 2026-12-08
+        day: Вторник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 52afd2564242754d525082493cd019053f7a554da1fe3b3f4ef5e75bac274e52
+          fetchedAt: 2026-12-07T22:44:38.698Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b16bca7-26f2"
+          lastModified: Mon, 07 Dec 2026 14:03:19 GMT
+    groups:
+      АР1-23:
+        group: АР1-23
+        date: 2026-12-08
+        day: Вторник
+        lessons:
+          - number: 2
+            variants: []
+            source:
+              sheet: АР1-21 АР1-31 АР1-32 АР1-41
+              rowStart: 66
+              rowEnd: 67
+              rawGroupName: АР1-23/1-24
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: cancelled
+            replacements:
+              - replacement: *a11
+                lessonNumber: 2
+                strategy: subject-word-mention
+          - number: 3
+            variants:
+              - subject: МДК 02.01 /теор
+                teacher: Иванов Ю.А.
+                room: Б507
+                weekType: both
+                rawSubject: МДК 02.01 /теор Иванов Ю.А.
+                rawTeacher: Иванов Ю.А.
+                rawRoom: Б507
+                sourceRow: 25
+            source:
+              sheet: АР1-21 АР1-31 АР1-32 АР1-41
+              rowStart: 68
+              rowEnd: 69
+              rawGroupName: АР1-23/1-24
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a12
+                  date: 2026-12-08
+                  group: АР1-23
+                  lessonNumbers:
+                    - 3
+                    - 4
+                  type: replace
+                  original:
+                    raw: Рисунок и живоп, ...
+                  replacement:
+                    raw: МДК 02.01 /теор Иванов Ю.А.
+                    room: Б507
+                  source:
+                    shift: first
+                    row: 25
+                    rawGroupName: АР1-23
+                    rawLessonNumbers: 3,4
+                    rawOriginal: Рисунок и живоп, ...
+                    rawReplacement: МДК 02.01 /теор Иванов Ю.А.
+                    rawRoom: Б507
+                lessonNumber: 3
+                strategy: subject-word-mention
+          - number: 4
+            variants:
+              - subject: МДК 02.01 /теор
+                teacher: Иванов Ю.А.
+                room: Б507
+                weekType: both
+                rawSubject: МДК 02.01 /теор Иванов Ю.А.
+                rawTeacher: Иванов Ю.А.
+                rawRoom: Б507
+                sourceRow: 25
+            source: null
+            status: scheduled
+            replacements:
+              - replacement: *a12
+                lessonNumber: 4
+                strategy: ellipsis-continuation
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -8439,4 +8548,4 @@ diagnostics:
           sourceRow: 90
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: cd7c7e7ecea33b64613ee63260f95e72c2bdc290752939ab988502a87ba38909
+semanticHash: 8cc53ab36112b4dce74712b2d412cf6de6f7a3efb93c8e187d95369c7941165a

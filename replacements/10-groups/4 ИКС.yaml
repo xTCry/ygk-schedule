@@ -3905,7 +3905,7 @@ dates:
         day: Понедельник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3956,8 +3956,55 @@ dates:
               rawReplacement: Псих.общ. Царькова Н.А.
               rawRoom: к.25
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-08
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1862f652a38f8120a4a2e3478928e80191b385c4eb271c6573c5c4f6c8677dc1
     replacements:
       - *a101
       - *a102
+  2026-12-08:
+    date: 2026-12-08
+    day: Вторник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-08
+        day: Вторник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1862f652a38f8120a4a2e3478928e80191b385c4eb271c6573c5c4f6c8677dc1
+          fetchedAt: 2026-12-07T22:44:38.697Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1689b7-5f8b"
+          lastModified: Mon, 07 Dec 2026 10:25:59 GMT
+        replacements:
+          - &a103
+            date: 2026-12-08
+            group: 4 ИКС
+            lessonNumbers:
+              - 2
+              - 3
+            type: cancel
+            original:
+              raw: УП 04
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 100
+              rawGroupName: 4 ИКС
+              rawLessonNumbers: 2,3
+              rawOriginal: УП 04
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a103
 diagnostics: []
-semanticHash: f2d1cac221dcb863919a54949a1415a90297239802f88c410c69d09f0899826e
+semanticHash: b63c17cd088e091e9502c37d7d9f2ff41856a19dd4c4af5006e38411187eaad9

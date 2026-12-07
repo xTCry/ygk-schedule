@@ -6988,7 +6988,7 @@ dates:
         date: 2026-12-07
         day: Понедельник
         weekType: numerator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -6998,11 +6998,15 @@ dates:
           shift: first
           etag: W/"6b14057c-5f20"
           lastModified: Sat, 05 Dec 2026 12:37:16 GMT
+        finalizedBy:
+          date: 2026-12-08
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1862f652a38f8120a4a2e3478928e80191b385c4eb271c6573c5c4f6c8677dc1
       second:
         date: 2026-12-07
         day: Понедельник
         weekType: numerator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -7012,6 +7016,10 @@ dates:
           shift: second
           etag: W/"6b1409f1-1f8a"
           lastModified: Sat, 05 Dec 2026 12:56:17 GMT
+        finalizedBy:
+          date: 2026-12-08
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 52afd2564242754d525082493cd019053f7a554da1fe3b3f4ef5e75bac274e52
     groups:
       АР1-11:
         group: АР1-11
@@ -7090,6 +7098,230 @@ dates:
                 lessonNumber: 2
                 strategy: exact-subject
         unresolvedReplacements: []
+        frozenBase:
+          scheduleVersion: 0f4abf67a6bed9a0f3d953a58525057b40fbb1b8a97ce4c50686b2f5decc58df
+          dataRevision: d7a396b4c1e668e9940d28e0447eb7c08979c46b
+          lessons:
+            - number: 0
+              variants:
+                - subject: Разговоры о важном
+                  teacher: Баранова С.Г.
+                  room: А201
+                  weekType: both
+                  sourceRow: 4
+              source:
+                sheet: 1 курс
+                rowStart: 4
+                rowEnd: 5
+                rawGroupName: АР1-11/АР1-12
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+              status: scheduled
+              replacements: []
+            - number: 1
+              variants:
+                - subject: Физика л/р
+                  teacher: |-
+                    Галочкина Н.Н.
+                    Овсова К.С.
+                  room: М101
+                  weekType: numerator
+                  sourceRow: 6
+              source:
+                sheet: 1 курс
+                rowStart: 6
+                rowEnd: 7
+                rawGroupName: АР1-11/АР1-12
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+              status: scheduled
+              replacements: []
+            - number: 2
+              variants:
+                - subject: Физика
+                  teacher: Галочкина Н.Н.
+                  room: М207
+                  weekType: both
+                  rawSubject: "Физика "
+                  sourceRow: 8
+              source:
+                sheet: 1 курс
+                rowStart: 8
+                rowEnd: 9
+                rawGroupName: АР1-11/АР1-12
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+              status: scheduled
+              replacements: []
+  2026-12-08:
+    date: 2026-12-08
+    day: Вторник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-08
+        day: Вторник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1862f652a38f8120a4a2e3478928e80191b385c4eb271c6573c5c4f6c8677dc1
+          fetchedAt: 2026-12-07T22:44:38.697Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1689b7-5f8b"
+          lastModified: Mon, 07 Dec 2026 10:25:59 GMT
+      second:
+        date: 2026-12-08
+        day: Вторник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 52afd2564242754d525082493cd019053f7a554da1fe3b3f4ef5e75bac274e52
+          fetchedAt: 2026-12-07T22:44:38.698Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b16bca7-26f2"
+          lastModified: Mon, 07 Dec 2026 14:03:19 GMT
+    groups:
+      АР1-11:
+        group: АР1-11
+        date: 2026-12-08
+        day: Вторник
+        lessons:
+          - number: 0
+            variants: []
+            source:
+              sheet: 1 курс
+              rowStart: 13
+              rowEnd: 14
+              rawGroupName: АР1-11/АР1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: cancelled
+            replacements:
+              - replacement:
+                  date: 2026-12-08
+                  group: АР1-11
+                  lessonNumbers:
+                    - 0
+                  type: cancel
+                  original:
+                    raw: География
+                  replacement:
+                    raw: Снято
+                  source:
+                    shift: first
+                    row: 31
+                    rawGroupName: АР1-11
+                    rawLessonNumbers: "0"
+                    rawOriginal: География
+                    rawReplacement: Снято
+                    rawRoom: ""
+                lessonNumber: 0
+                strategy: exact-subject
+          - number: 1
+            variants:
+              - subject: Математика
+                teacher: Климова А.А.
+                room: Б503
+                weekType: both
+                sourceRow: 15
+            source:
+              sheet: 1 курс
+              rowStart: 15
+              rowEnd: 16
+              rawGroupName: АР1-11/АР1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+          - number: 2
+            variants:
+              - subject: Литература
+                teacher: Баранова С.Г.
+                room: А201
+                weekType: both
+                rawSubject: Литература Баранова С.Г.
+                rawTeacher: Баранова С.Г.
+                rawRoom: А201
+                sourceRow: 33
+            source:
+              sheet: 1 курс
+              rowStart: 17
+              rowEnd: 18
+              rawGroupName: АР1-11/АР1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-08
+                  group: АР1-11
+                  lessonNumbers:
+                    - 2
+                  type: replace
+                  original:
+                    raw: Инд.проект
+                  replacement:
+                    raw: Литература Баранова С.Г.
+                    room: А201
+                  source:
+                    shift: first
+                    row: 33
+                    rawGroupName: АР1-11
+                    rawLessonNumbers: "2"
+                    rawOriginal: Инд.проект
+                    rawReplacement: Литература Баранова С.Г.
+                    rawRoom: А201
+                lessonNumber: 2
+                strategy: subject-abbreviation
+          - number: 3
+            variants:
+              - subject: Физическая культура
+                teacher: Дворниченко Г.В.
+                room: Спорт.зал
+                weekType: numerator
+                sourceRow: 19
+            source:
+              sheet: 1 курс
+              rowStart: 19
+              rowEnd: 20
+              rawGroupName: АР1-11/АР1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+          - number: 4
+            variants:
+              - subject: Русский язык
+                teacher: Баранова С.Г.
+                room: Б501
+                weekType: both
+                rawSubject: Русский язык Баранова С.Г.
+                rawTeacher: Баранова С.Г.
+                rawRoom: Б501
+                sourceRow: 32
+            source: null
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-08
+                  group: АР1-11
+                  lessonNumbers:
+                    - 4
+                  type: add
+                  original: null
+                  replacement:
+                    raw: Русский язык Баранова С.Г.
+                    room: Б501
+                  source:
+                    shift: first
+                    row: 32
+                    rawGroupName: АР1-11
+                    rawLessonNumbers: "4"
+                    rawOriginal: ""
+                    rawReplacement: Русский язык Баранова С.Г.
+                    rawRoom: Б501
+                lessonNumber: 4
+                strategy: add
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -7118,4 +7350,4 @@ diagnostics:
           sourceRow: 31
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: f359944a87eec8dc632146de12ff03595a4c0f744eca5090bd279ee3c3d5e573
+semanticHash: 6d9d35c31c6e66a5369694f147e5582b4aa4078b8f8c6e951e94b9144e521625

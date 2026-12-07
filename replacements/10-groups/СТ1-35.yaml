@@ -5144,7 +5144,7 @@ dates:
         day: Понедельник
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -5213,9 +5213,78 @@ dates:
               rawReplacement: свнято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-08
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 52afd2564242754d525082493cd019053f7a554da1fe3b3f4ef5e75bac274e52
     replacements:
       - *a156
       - *a157
       - *a158
+  2026-12-08:
+    date: 2026-12-08
+    day: Вторник
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-08
+        day: Вторник
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 52afd2564242754d525082493cd019053f7a554da1fe3b3f4ef5e75bac274e52
+          fetchedAt: 2026-12-07T22:44:38.698Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b16bca7-26f2"
+          lastModified: Mon, 07 Dec 2026 14:03:19 GMT
+        replacements:
+          - &a159
+            date: 2026-12-08
+            group: СТ1-35
+            lessonNumbers:
+              - 2
+              - 3
+            type: replace
+            original:
+              raw: ... МДК 02.01
+            replacement:
+              raw: МДК 02.01 п/гр 2 Лапин И.В
+              room: Геокв.
+            source:
+              shift: second
+              row: 36
+              rawGroupName: СТ1-35
+              rawLessonNumbers: 2,3
+              rawOriginal: ... МДК 02.01
+              rawReplacement: МДК 02.01 п/гр 2 Лапин И.В
+              rawRoom: Геокв.
+          - &a160
+            date: 2026-12-08
+            group: СТ1-35
+            lessonNumbers:
+              - 4
+              - 5
+            type: replace
+            original:
+              raw: Ин.язык МДК 01.01
+            replacement:
+              raw: МДК 01.01 п/гр 1 Хухарева Н.Е
+              room: Б409
+            source:
+              shift: second
+              row: 37
+              rawGroupName: СТ1-35
+              rawLessonNumbers: 4,5
+              rawOriginal: Ин.язык МДК 01.01
+              rawReplacement: МДК 01.01 п/гр 1 Хухарева Н.Е
+              rawRoom: Б409
+        diagnostics: []
+    replacements:
+      - *a159
+      - *a160
 diagnostics: []
-semanticHash: 6e563b4dda05c357e0e981ae5892c73066436337e5598961b936c88af21f4afd
+semanticHash: a288fce877d821e83c16ef961dbc26fb0c000d80a9fbd02361d3d8b35977e7ca

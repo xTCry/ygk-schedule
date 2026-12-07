@@ -2383,7 +2383,7 @@ dates:
         day: Понедельник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2416,7 +2416,76 @@ dates:
               rawReplacement: Бархатов Ю.Л.
               rawRoom: сл.м.
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-08
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1862f652a38f8120a4a2e3478928e80191b385c4eb271c6573c5c4f6c8677dc1
     replacements:
       - *a59
+  2026-12-08:
+    date: 2026-12-08
+    day: Вторник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-08
+        day: Вторник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1862f652a38f8120a4a2e3478928e80191b385c4eb271c6573c5c4f6c8677dc1
+          fetchedAt: 2026-12-07T22:44:38.697Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1689b7-5f8b"
+          lastModified: Mon, 07 Dec 2026 10:25:59 GMT
+        replacements:
+          - &a60
+            date: 2026-12-08
+            group: 35 ЭМЕХ
+            lessonNumbers:
+              - 0
+              - 1
+              - 2
+            type: replace
+            original:
+              raw: .. УП 02
+            replacement:
+              raw: УП 02 Бархатов Ю.Л.
+              room: Сл.м
+            source:
+              shift: first
+              row: 83
+              rawGroupName: 35 ЭМЕХ
+              rawLessonNumbers: 0-2
+              rawOriginal: .. УП 02
+              rawReplacement: УП 02 Бархатов Ю.Л.
+              rawRoom: Сл.м
+          - &a61
+            date: 2026-12-08
+            group: 35 ЭМЕХ
+            lessonNumbers:
+              - 3
+              - 4
+            type: cancel
+            original:
+              raw: Обществ.МДК 02.02
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 84
+              rawGroupName: 35 ЭМЕХ
+              rawLessonNumbers: 3,4
+              rawOriginal: Обществ.МДК 02.02
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a60
+      - *a61
 diagnostics: []
-semanticHash: f61384823714097093eee798c520b60b0c81e8b3afce8bb02bf275f709ee2baf
+semanticHash: 28c09574e7e47516ef8508d21d6dc92fb0e9fe030d5d5af3462facacbb9e0122

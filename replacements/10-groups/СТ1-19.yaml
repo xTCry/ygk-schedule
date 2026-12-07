@@ -3490,7 +3490,7 @@ dates:
         day: Понедельник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3540,8 +3540,76 @@ dates:
               rawReplacement: ОБиЗР Корсаков С.В.
               rawRoom: Б503
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-08
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1862f652a38f8120a4a2e3478928e80191b385c4eb271c6573c5c4f6c8677dc1
     replacements:
       - *a105
       - *a106
+  2026-12-08:
+    date: 2026-12-08
+    day: Вторник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-08
+        day: Вторник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1862f652a38f8120a4a2e3478928e80191b385c4eb271c6573c5c4f6c8677dc1
+          fetchedAt: 2026-12-07T22:44:38.697Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1689b7-5f8b"
+          lastModified: Mon, 07 Dec 2026 10:25:59 GMT
+        replacements:
+          - &a107
+            date: 2026-12-08
+            group: СТ1-19
+            lessonNumbers:
+              - 0
+              - 1
+            type: replace
+            original: null
+            replacement:
+              raw: по расписанию
+              room: Б403
+            source:
+              shift: first
+              row: 48
+              rawGroupName: СТ1-19
+              rawLessonNumbers: 0,1
+              rawOriginal: ""
+              rawReplacement: по расписанию
+              rawRoom: Б403
+          - &a108
+            date: 2026-12-08
+            group: СТ1-19
+            lessonNumbers:
+              - 2
+              - 3
+            type: replace
+            original:
+              raw: ОБиЗР История
+            replacement:
+              raw: Биология Малявкина Н.А.
+              room: ДОТ
+            source:
+              shift: first
+              row: 47
+              rawGroupName: СТ1-19
+              rawLessonNumbers: 2,3
+              rawOriginal: ОБиЗР История
+              rawReplacement: Биология Малявкина Н.А.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a107
+      - *a108
 diagnostics: []
-semanticHash: f05abe080101187df0f696db9fbe143cc8414c7ab1a7aa08e68f7e2f5ad22a1b
+semanticHash: 4f872a138834cfeddebfae1fafa7a93575757bc26acfdd3524cbcb9f67cbf207

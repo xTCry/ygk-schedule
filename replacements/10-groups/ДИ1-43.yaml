@@ -3908,6 +3908,68 @@ dates:
           sourceSha256: e4080935763e7311c3ca0a55823d0365869f88f5178f50a11e37ff35ad4ec6fb
     replacements:
       - *a112
+  2026-12-08:
+    date: 2026-12-08
+    day: Вторник
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-08
+        day: Вторник
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 52afd2564242754d525082493cd019053f7a554da1fe3b3f4ef5e75bac274e52
+          fetchedAt: 2026-12-07T22:44:38.698Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b16bca7-26f2"
+          lastModified: Mon, 07 Dec 2026 14:03:19 GMT
+        replacements:
+          - &a113
+            date: 2026-12-08
+            group: ДИ1-43
+            lessonNumbers:
+              - 2
+            type: add
+            original: null
+            replacement:
+              raw: МДК 01.01 Ремизова А.И.Матвеичева К.А
+              room: ДОТ
+            source:
+              shift: second
+              row: 2
+              rawGroupName: ДИ1-43
+              rawLessonNumbers: "2"
+              rawOriginal: ""
+              rawReplacement: МДК 01.01 Ремизова А.И.Матвеичева К.А
+              rawRoom: ДОТ
+          - &a114
+            date: 2026-12-08
+            group: ДИ1-43
+            lessonNumbers:
+              - 5
+            type: replace
+            original:
+              raw: Физкультура
+            replacement:
+              raw: 1,2 п/гр.МДК 01.02 Выблова Т.В.
+              room: ДОТ
+            source:
+              shift: second
+              row: 3
+              rawGroupName: ДИ1-43
+              rawLessonNumbers: "5"
+              rawOriginal: Физкультура
+              rawReplacement: 1,2 п/гр.МДК 01.02 Выблова Т.В.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a113
+      - *a114
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -3938,4 +4000,4 @@ diagnostics:
       date: 2026-09-21
       shift: second
       sourceSha256: 00b920491dafb9e694e89d8c0fb73c67d502fdb0a16cace4006b21219f372027
-semanticHash: 962dfc8e0307b844b8f63b135156763811fa7c955c8ac85bcb40f06fe806c9f0
+semanticHash: 2c0468b7f567c7d64df9da0cd0a850a905c79f323c2641e6468b03a805c786af

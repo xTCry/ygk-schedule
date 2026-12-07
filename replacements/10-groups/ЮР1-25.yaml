@@ -3421,7 +3421,7 @@ dates:
         day: Понедельник
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3471,8 +3471,75 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-08
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 52afd2564242754d525082493cd019053f7a554da1fe3b3f4ef5e75bac274e52
     replacements:
       - *a99
       - *a100
+  2026-12-08:
+    date: 2026-12-08
+    day: Вторник
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-08
+        day: Вторник
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 52afd2564242754d525082493cd019053f7a554da1fe3b3f4ef5e75bac274e52
+          fetchedAt: 2026-12-07T22:44:38.698Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b16bca7-26f2"
+          lastModified: Mon, 07 Dec 2026 14:03:19 GMT
+        replacements:
+          - &a101
+            date: 2026-12-08
+            group: ЮР1-25
+            lessonNumbers:
+              - 2
+              - 3
+            type: replace
+            original:
+              raw: Конст.право Ад.право
+            replacement:
+              raw: 1,2 п/гр.Ин.язык Петлюк Е.В.
+              room: Ф401
+            source:
+              shift: second
+              row: 34
+              rawGroupName: ЮР1-25
+              rawLessonNumbers: 2,3
+              rawOriginal: Конст.право Ад.право
+              rawReplacement: 1,2 п/гр.Ин.язык Петлюк Е.В.
+              rawRoom: Ф401
+          - &a102
+            date: 2026-12-08
+            group: ЮР1-25
+            lessonNumbers:
+              - 5
+            type: add
+            original: null
+            replacement:
+              raw: МДК 03.01 Ребрищева Л.П.
+              room: Ф206
+            source:
+              shift: second
+              row: 33
+              rawGroupName: ЮР1-25
+              rawLessonNumbers: "5"
+              rawOriginal: ""
+              rawReplacement: МДК 03.01 Ребрищева Л.П.
+              rawRoom: Ф206
+        diagnostics: []
+    replacements:
+      - *a101
+      - *a102
 diagnostics: []
-semanticHash: d28c566fd3a04193c3c2ece8807b260e4e9f2032cc42557e15080cd2337e2ccb
+semanticHash: 17ad1c0c9bce802c3b93fcc251860b5f7614de8ebc724493491dc5e63831f91e

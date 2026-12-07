@@ -3065,7 +3065,7 @@ dates:
         day: Понедельник
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3113,9 +3113,57 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-08
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 52afd2564242754d525082493cd019053f7a554da1fe3b3f4ef5e75bac274e52
     replacements:
       - *a88
       - *a89
+  2026-12-08:
+    date: 2026-12-08
+    day: Вторник
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-08
+        day: Вторник
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 52afd2564242754d525082493cd019053f7a554da1fe3b3f4ef5e75bac274e52
+          fetchedAt: 2026-12-07T22:44:38.698Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b16bca7-26f2"
+          lastModified: Mon, 07 Dec 2026 14:03:19 GMT
+        replacements:
+          - &a90
+            date: 2026-12-08
+            group: СА1-41
+            lessonNumbers:
+              - 5
+              - 6
+            type: replace
+            original:
+              raw: Физкультура, ...
+            replacement:
+              raw: МДК 03.02 Груздев В.В.
+              room: Б302
+            source:
+              shift: second
+              row: 17
+              rawGroupName: СА1-41
+              rawLessonNumbers: 5,6
+              rawOriginal: Физкультура, ...
+              rawReplacement: МДК 03.02 Груздев В.В.
+              rawRoom: Б302
+        diagnostics: []
+    replacements:
+      - *a90
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3146,4 +3194,4 @@ diagnostics:
       date: 2026-09-23
       shift: second
       sourceSha256: de5024a8471bcc89243463615c019b8cbbdabecab5607001203f66bb38ddc4b4
-semanticHash: bb4a58b8329d5ef9badd2d5b3887e8712ebaa880be70ffab721db1a4bca77293
+semanticHash: f2d0aa71b0c6354a8519f9d208a02c7f70d9d171be3b732f1938d48c1cd08c5e

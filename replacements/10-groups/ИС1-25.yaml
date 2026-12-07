@@ -3600,7 +3600,7 @@ dates:
         day: Понедельник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3650,9 +3650,57 @@ dates:
               rawReplacement: 1,2 п/гр. Загородних Е.С.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-08
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1862f652a38f8120a4a2e3478928e80191b385c4eb271c6573c5c4f6c8677dc1
     replacements:
       - *a98
       - *a99
+  2026-12-08:
+    date: 2026-12-08
+    day: Вторник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-08
+        day: Вторник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1862f652a38f8120a4a2e3478928e80191b385c4eb271c6573c5c4f6c8677dc1
+          fetchedAt: 2026-12-07T22:44:38.697Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1689b7-5f8b"
+          lastModified: Mon, 07 Dec 2026 10:25:59 GMT
+        replacements:
+          - &a100
+            date: 2026-12-08
+            group: ИС1-25
+            lessonNumbers:
+              - 3
+              - 4
+            type: replace
+            original:
+              raw: Осн.фин.грам Осн.алгор.
+            replacement:
+              raw: Психол.общ. Зеленцова Л.В.
+              room: Б504,Б101
+            source:
+              shift: first
+              row: 8
+              rawGroupName: ИС1-25
+              rawLessonNumbers: 3,4
+              rawOriginal: Осн.фин.грам Осн.алгор.
+              rawReplacement: Психол.общ. Зеленцова Л.В.
+              rawRoom: Б504,Б101
+        diagnostics: []
+    replacements:
+      - *a100
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -3714,4 +3762,4 @@ diagnostics:
       date: 2026-12-01
       shift: first
       sourceSha256: 71eace4ffacccb44dbb647f78e2498165c9ae1276004adc76d9978965c7e10ae
-semanticHash: 0668ab6fbbafd8eab346d4e88505e1ca5efabc9250ee1561d1cadc9a7fa54a51
+semanticHash: 27e945d4fc45e1302db910d7c5720ba8456b89a6d524878c878d962bdff57cac
