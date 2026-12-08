@@ -1670,7 +1670,7 @@ dates:
         day: Вторник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1721,8 +1721,95 @@ dates:
               rawReplacement: МДК 01.03 Вечера Л.А.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-09
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 0628b6733aeb37fb67bdbdc5a8711e37964c2bc13ce5b5f7dc073ef4b9976b8d
     replacements:
       - *a48
       - *a49
+  2026-12-09:
+    date: 2026-12-09
+    day: Среда
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-09
+        day: Среда
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 0628b6733aeb37fb67bdbdc5a8711e37964c2bc13ce5b5f7dc073ef4b9976b8d
+          fetchedAt: 2026-12-08T21:18:42.062Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b17fbb0-54e3"
+          lastModified: Tue, 08 Dec 2026 12:44:32 GMT
+        replacements:
+          - &a50
+            date: 2026-12-09
+            group: ЮР1-31
+            lessonNumbers:
+              - 0
+            type: replace
+            original: null
+            replacement:
+              raw: по расписанию
+              room: Ф406
+            source:
+              shift: first
+              row: 63
+              rawGroupName: ЮР1-31
+              rawLessonNumbers: "0"
+              rawOriginal: ""
+              rawReplacement: по расписанию
+              rawRoom: Ф406
+          - &a51
+            date: 2026-12-09
+            group: ЮР1-31
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: Гражд.право
+            replacement:
+              raw: Вечера Л.А.
+              room: Ф406
+            source:
+              shift: first
+              row: 61
+              rawGroupName: ЮР1-31
+              rawLessonNumbers: "1"
+              rawOriginal: Гражд.право
+              rawReplacement: Вечера Л.А.
+              rawRoom: Ф406
+          - &a52
+            date: 2026-12-09
+            group: ЮР1-31
+            lessonNumbers:
+              - 2
+              - 3
+            type: replace
+            original:
+              raw: МДК 03.01, ...
+            replacement:
+              raw: МДК 03.01 Бобкова Е.А.
+              room: ДОТ
+            source:
+              shift: first
+              row: 62
+              rawGroupName: ЮР1-31
+              rawLessonNumbers: 2,3
+              rawOriginal: МДК 03.01, ...
+              rawReplacement: МДК 03.01 Бобкова Е.А.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a50
+      - *a51
+      - *a52
 diagnostics: []
-semanticHash: 2ae47ed297edc4f015db0fbf48eb26e33aab52c3c6cd0d210661e796823e214a
+semanticHash: 9d4fff3a4bc2efc700789ddee86b1094064c5e4ae7a84c4090c0993c09d2557e

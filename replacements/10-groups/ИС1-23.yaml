@@ -3578,7 +3578,7 @@ dates:
         day: Вторник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3610,8 +3610,93 @@ dates:
               rawReplacement: Арх.апп.сред. Груздев В.В
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-09
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 0628b6733aeb37fb67bdbdc5a8711e37964c2bc13ce5b5f7dc073ef4b9976b8d
     replacements:
       - *a103
+  2026-12-09:
+    date: 2026-12-09
+    day: Среда
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-09
+        day: Среда
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 0628b6733aeb37fb67bdbdc5a8711e37964c2bc13ce5b5f7dc073ef4b9976b8d
+          fetchedAt: 2026-12-08T21:18:42.062Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b17fbb0-54e3"
+          lastModified: Tue, 08 Dec 2026 12:44:32 GMT
+        replacements:
+          - &a104
+            date: 2026-12-09
+            group: ИС1-23
+            lessonNumbers:
+              - 0
+            type: cancel
+            original:
+              raw: МДК 06.01
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 3
+              rawGroupName: ИС1-23
+              rawLessonNumbers: "0"
+              rawOriginal: МДК 06.01
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a105
+            date: 2026-12-09
+            group: ИС1-23
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: ОС и среды
+            replacement:
+              raw: /пр. Гудкова А.Л.Кувшинова В.А
+              room: Б301
+            source:
+              shift: first
+              row: 4
+              rawGroupName: ИС1-23
+              rawLessonNumbers: "1"
+              rawOriginal: ОС и среды
+              rawReplacement: /пр. Гудкова А.Л.Кувшинова В.А
+              rawRoom: Б301
+          - &a106
+            date: 2026-12-09
+            group: ИС1-23
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: Доп.проф. Панасюк А.Д.
+              room: Б305
+            source:
+              shift: first
+              row: 5
+              rawGroupName: ИС1-23
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: Доп.проф. Панасюк А.Д.
+              rawRoom: Б305
+        diagnostics: []
+    replacements:
+      - *a104
+      - *a105
+      - *a106
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3673,4 +3758,4 @@ diagnostics:
       date: 2026-11-21
       shift: first
       sourceSha256: dc986ad12f73fb8764d622ee5c2863a43e92d3af797c981be9a88d82325c9cc1
-semanticHash: 3111a99bafe6915daf95c928bf802ee1bf8b5f10f5c1a1c11df6e5518b8ed502
+semanticHash: f346d635812c63aebcbafe28d213c558a4254cc4b139a9c64ca59ee8585ffcc4

@@ -1645,7 +1645,7 @@ dates:
         day: Вторник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1695,8 +1695,95 @@ dates:
               rawReplacement: Физкультура Шпынов Ю.Г.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-09
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 0628b6733aeb37fb67bdbdc5a8711e37964c2bc13ce5b5f7dc073ef4b9976b8d
     replacements:
       - *a47
       - *a48
+  2026-12-09:
+    date: 2026-12-09
+    day: Среда
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-09
+        day: Среда
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 0628b6733aeb37fb67bdbdc5a8711e37964c2bc13ce5b5f7dc073ef4b9976b8d
+          fetchedAt: 2026-12-08T21:18:42.062Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b17fbb0-54e3"
+          lastModified: Tue, 08 Dec 2026 12:44:32 GMT
+        replacements:
+          - &a49
+            date: 2026-12-09
+            group: 5 ИКС
+            lessonNumbers:
+              - 2
+              - 3
+            type: replace
+            original:
+              raw: Осн.берж.произ УП 03
+            replacement:
+              raw: Эф.поведение МДК04.01 Матвеичева О.В
+              room: к.38
+            source:
+              shift: first
+              row: 95
+              rawGroupName: 5 ИКС
+              rawLessonNumbers: 2,3
+              rawOriginal: Осн.берж.произ УП 03
+              rawReplacement: Эф.поведение МДК04.01 Матвеичева О.В
+              rawRoom: к.38
+          - &a50
+            date: 2026-12-09
+            group: 5 ИКС
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: УП 03
+            replacement:
+              raw: Физкультура Шпынов Ю.Г.
+              room: Сп.зал
+            source:
+              shift: first
+              row: 96
+              rawGroupName: 5 ИКС
+              rawLessonNumbers: "4"
+              rawOriginal: УП 03
+              rawReplacement: Физкультура Шпынов Ю.Г.
+              rawRoom: Сп.зал
+          - &a51
+            date: 2026-12-09
+            group: 5 ИКС
+            lessonNumbers:
+              - 5
+            type: cancel
+            original:
+              raw: МДК 03.01
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 97
+              rawGroupName: 5 ИКС
+              rawLessonNumbers: "5"
+              rawOriginal: МДК 03.01
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a49
+      - *a50
+      - *a51
 diagnostics: []
-semanticHash: c368f22f5ed934961af37c70196b5cff1fa936bc61bb13e09d4f13d37616bf9d
+semanticHash: 982585b4122054426af17244f82012c55b62d47c9a6acab06f8470eddebac391

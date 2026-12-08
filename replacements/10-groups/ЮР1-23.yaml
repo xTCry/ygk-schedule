@@ -3543,7 +3543,7 @@ dates:
         day: Вторник
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3610,9 +3610,94 @@ dates:
               rawReplacement: Снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-09
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 71ec1f331fab3da4015875dadd413037bbf1e216e62a39de1f1eb2d753675ecc
     replacements:
       - *a101
       - *a102
       - *a103
+  2026-12-09:
+    date: 2026-12-09
+    day: Среда
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-09
+        day: Среда
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 71ec1f331fab3da4015875dadd413037bbf1e216e62a39de1f1eb2d753675ecc
+          fetchedAt: 2026-12-08T21:18:42.069Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b17f6ed-2249"
+          lastModified: Tue, 08 Dec 2026 12:24:13 GMT
+        replacements:
+          - &a104
+            date: 2026-12-09
+            group: ЮР1-23
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: История Рос. Горбачёв В.Н.
+              room: Ф201
+            source:
+              shift: second
+              row: 6
+              rawGroupName: ЮР1-23
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: История Рос. Горбачёв В.Н.
+              rawRoom: Ф201
+          - &a105
+            date: 2026-12-09
+            group: ЮР1-23
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: МДК 03.01
+            replacement:
+              raw: Инф.технол. Хватова Е.Ю.
+              room: Ф305
+            source:
+              shift: second
+              row: 7
+              rawGroupName: ЮР1-23
+              rawLessonNumbers: "4"
+              rawOriginal: МДК 03.01
+              rawReplacement: Инф.технол. Хватова Е.Ю.
+              rawRoom: Ф305
+          - &a106
+            date: 2026-12-09
+            group: ЮР1-23
+            lessonNumbers:
+              - 5
+            type: cancel
+            original:
+              raw: Физкультура
+            replacement:
+              raw: Снято
+            source:
+              shift: second
+              row: 8
+              rawGroupName: ЮР1-23
+              rawLessonNumbers: "5"
+              rawOriginal: Физкультура
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a104
+      - *a105
+      - *a106
 diagnostics: []
-semanticHash: 82b3391598ebc4413685539615a700ae5fac42b2979b3555d603a79603e74b6b
+semanticHash: d79b30be8bbaa86e1bd57afed71ad27fde304922e2cbc7cfda841746fa340fd1

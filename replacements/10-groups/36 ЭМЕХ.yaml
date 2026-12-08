@@ -2582,7 +2582,7 @@ dates:
         day: Вторник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2633,8 +2633,75 @@ dates:
               rawReplacement: УП 01 Бархатов Ю.Л.
               rawRoom: Сл.м
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-09
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 0628b6733aeb37fb67bdbdc5a8711e37964c2bc13ce5b5f7dc073ef4b9976b8d
     replacements:
       - *a72
       - *a73
+  2026-12-09:
+    date: 2026-12-09
+    day: Среда
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-09
+        day: Среда
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 0628b6733aeb37fb67bdbdc5a8711e37964c2bc13ce5b5f7dc073ef4b9976b8d
+          fetchedAt: 2026-12-08T21:18:42.062Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b17fbb0-54e3"
+          lastModified: Tue, 08 Dec 2026 12:44:32 GMT
+        replacements:
+          - &a74
+            date: 2026-12-09
+            group: 36 ЭМЕХ
+            lessonNumbers:
+              - 0
+              - 1
+            type: cancel
+            original:
+              raw: Физика Матем
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 101
+              rawGroupName: 36 ЭМЕХ
+              rawLessonNumbers: 0,1
+              rawOriginal: Физика Матем
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a75
+            date: 2026-12-09
+            group: 36 ЭМЕХ
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: Математика
+            replacement:
+              raw: Информ. Ефимова А.С.
+              room: к.34
+            source:
+              shift: first
+              row: 100
+              rawGroupName: 36 ЭМЕХ
+              rawLessonNumbers: "2"
+              rawOriginal: Математика
+              rawReplacement: Информ. Ефимова А.С.
+              rawRoom: к.34
+        diagnostics: []
+    replacements:
+      - *a74
+      - *a75
 diagnostics: []
-semanticHash: efe8b97f17e04748e0ed4a6e546663ee41384185adb1674e906753fd4fe9938b
+semanticHash: d8b0bbd75420b9ae2bd1e5f29f8aa24196e48e816dee6d37060988a99d103801

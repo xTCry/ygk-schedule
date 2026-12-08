@@ -3130,7 +3130,7 @@ dates:
         day: Вторник
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3162,8 +3162,94 @@ dates:
               rawReplacement: МДК 03.02 Груздев В.В.
               rawRoom: Б302
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-09
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 71ec1f331fab3da4015875dadd413037bbf1e216e62a39de1f1eb2d753675ecc
     replacements:
       - *a90
+  2026-12-09:
+    date: 2026-12-09
+    day: Среда
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-09
+        day: Среда
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 71ec1f331fab3da4015875dadd413037bbf1e216e62a39de1f1eb2d753675ecc
+          fetchedAt: 2026-12-08T21:18:42.069Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b17f6ed-2249"
+          lastModified: Tue, 08 Dec 2026 12:24:13 GMT
+        replacements:
+          - &a91
+            date: 2026-12-09
+            group: СА1-41
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: Экон.отрасли
+            replacement:
+              raw: УП 03 Зайцев Р.А Груздев В.В.
+              room: Б305
+            source:
+              shift: second
+              row: 17
+              rawGroupName: СА1-41
+              rawLessonNumbers: "4"
+              rawOriginal: Экон.отрасли
+              rawReplacement: УП 03 Зайцев Р.А Груздев В.В.
+              rawRoom: Б305
+          - &a92
+            date: 2026-12-09
+            group: СА1-41
+            lessonNumbers:
+              - 5
+            type: replace
+            original:
+              raw: Web-прогр
+            replacement:
+              raw: МДК 03.02 Груздев В.В.
+              room: Б305
+            source:
+              shift: second
+              row: 18
+              rawGroupName: СА1-41
+              rawLessonNumbers: "5"
+              rawOriginal: Web-прогр
+              rawReplacement: МДК 03.02 Груздев В.В.
+              rawRoom: Б305
+          - &a93
+            date: 2026-12-09
+            group: СА1-41
+            lessonNumbers:
+              - 6
+            type: cancel
+            original:
+              raw: Web-прогр
+            replacement:
+              raw: Снято
+            source:
+              shift: second
+              row: 19
+              rawGroupName: СА1-41
+              rawLessonNumbers: "6"
+              rawOriginal: Web-прогр
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a91
+      - *a92
+      - *a93
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3194,4 +3280,4 @@ diagnostics:
       date: 2026-09-23
       shift: second
       sourceSha256: de5024a8471bcc89243463615c019b8cbbdabecab5607001203f66bb38ddc4b4
-semanticHash: f2d0aa71b0c6354a8519f9d208a02c7f70d9d171be3b732f1938d48c1cd08c5e
+semanticHash: 45596c143dce962e571fb30a8cddba3de7d9a6f221926668da9353d458a108b1

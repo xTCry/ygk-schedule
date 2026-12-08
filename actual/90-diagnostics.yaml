@@ -1,11 +1,11 @@
 schemaVersion: 6
 scope: actual
-generatedAt: 2026-12-07T22:44:38.755Z
-scheduleVersion: 9fc7fea925ed34bfb066a8c7dd8b955449d8874aee32856df8b68c1c49aa12db
+generatedAt: 2026-12-08T21:18:42.116Z
+scheduleVersion: a1496966a9443c9506a1ce248ead3c6e7dbf4636de7332c04b915adedc697bbf
 summary:
   info: 0
   warning: 83
-  error: 617
+  error: 626
   fatal: 0
 diagnostics:
   - provider: ygk
@@ -412,6 +412,44 @@ diagnostics:
     source: *a1
     issueFingerprint: c4929c14d4b98c1292eb68e03a64ea22bce188e28e89bcddeae2bb1ffe0b0edb
     issueKey: 8443da1ad3055920b652423fb80629acabc701b86cdcaf7a8d49c9edd92013fb
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Исходная дисциплина из замены не совпала с парой базового расписания
+    fingerprint: f789830de93d3c54a15e8f0dc85747bd339d59f8ea02943aa82a8d1e0e179992
+    sheet: "Замены: Первая смена"
+    row: 4
+    normalizedGroup: ИС1-23
+    rawValue: /пр. Гудкова А.Л.Кувшинова В.А
+    context:
+      date: 2026-12-09
+      shift: first
+      sourceSha256: 0628b6733aeb37fb67bdbdc5a8711e37964c2bc13ce5b5f7dc073ef4b9976b8d
+      lessonNumber: 1
+      type: replace
+      reason: original-not-matched
+      baseGroup: ИС1-23
+      baseSourceFiles:
+        - oit_1sem.xlsx
+      requestedSubject: ОС и среды
+      candidates:
+        - subject: Операционные системы и среды
+          teacher: Гудкова А.Л.
+          room: Б301
+          sourceRow: 75
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    source: &a111
+      id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+      fileName: rasp_first.html
+      sha256: 0628b6733aeb37fb67bdbdc5a8711e37964c2bc13ce5b5f7dc073ef4b9976b8d
+      fetchedAt: 2026-12-08T21:18:42.062Z
+      url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+      shift: first
+      etag: W/"6b17fbb0-54e3"
+      lastModified: Tue, 08 Dec 2026 12:44:32 GMT
+    issueFingerprint: 5c76298d3df373ae88d6b05b64b6d1e56489c454d8e9118add1d94f9211b35ab
+    issueKey: 6c7e65680c804adc4e8a5f7c651ddc3cf3815ae486c9503db7ce7726f6851a2b
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
     severity: error
@@ -3775,7 +3813,7 @@ diagnostics:
         - oeis.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-    source: &a172
+    source: &a175
       id: https://menu.sttec.yar.ru/timetable/rasp_first.html
       fileName: rasp_first.html
       sha256: f684e9e4e6165cc847e56143dc211881d9407a3b0a30c1a069c8c22985365261
@@ -9251,7 +9289,7 @@ diagnostics:
         - oeis.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-    source: &a173
+    source: &a176
       id: https://menu.sttec.yar.ru/timetable/rasp_first.html
       fileName: rasp_first.html
       sha256: 2e1367e66d62bbd54c87ae8dfecb00044ab345577d13d13a3bfd6d970826277b
@@ -12221,6 +12259,30 @@ diagnostics:
     code: UNRESOLVED_REPLACEMENT
     severity: error
     message: Пара из замены отсутствует в базовом расписании
+    fingerprint: 15d8a9bec2e0a32e406d96c9733cbb4f9c28dd4f422189e8789ac175c0b0ff8b
+    sheet: "Замены: Первая смена"
+    row: 86
+    normalizedGroup: 1 БПЛА
+    rawValue: Осн.аэродин. Дидковская Ю.В
+    context:
+      date: 2026-12-09
+      shift: first
+      sourceSha256: 0628b6733aeb37fb67bdbdc5a8711e37964c2bc13ce5b5f7dc073ef4b9976b8d
+      lessonNumber: 3
+      type: replace
+      reason: lesson-not-found
+      baseGroup: 1 БПЛА
+      baseSourceFiles:
+        - ort.xlsx
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    source: *a111
+    issueFingerprint: 1ccd33852ffee503967b7c6449519c6c56a7da90cd0e185f8ac6a1a21a0003be
+    issueKey: dba6fdc8756b7e65c85b2a5cf5b22cd3d01bc2085f832bd0a7c03d5fcecac5a6
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Пара из замены отсутствует в базовом расписании
     fingerprint: 20d3f60c7e09a51bdd119a6997b20b3d9a5b1fee780b200d34546d1a9d81e4b8
     sheet: "Замены: Первая смена"
     row: 86
@@ -12586,7 +12648,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: 7 МРТ
-      baseSourceFiles: &a111
+      baseSourceFiles: &a112
         - ort.xlsx
       requestedSubject: МДК 03.02
       candidates:
@@ -12641,7 +12703,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: 4 ИКС
-      baseSourceFiles: &a112
+      baseSourceFiles: &a113
         - ort.xlsx
       requestedSubject: УП 04.02 ...
       requestedSubgroups:
@@ -12674,7 +12736,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: 7 МРТ
-      baseSourceFiles: *a111
+      baseSourceFiles: *a112
       requestedSubject: МДК 03.02
       candidates:
         - subject: МДК. 03.01 Схемотехническое проетирование электронных приборов и
@@ -12704,7 +12766,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: 4 ИКС
-      baseSourceFiles: *a112
+      baseSourceFiles: *a113
       requestedSubject: УП 04.02 ...
       requestedSubgroups:
         - "2"
@@ -12719,6 +12781,37 @@ diagnostics:
     source: *a74
     issueFingerprint: 05a9d4ce929c9370df547bccb97a1924b983bcde5b4ffd73d66ff9569be85b69
     issueKey: 93f6c52ee7f0259fd8491f4e4f68bd38ba98b61d0721c7c84fbcf4cc82fa3203
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Исходная дисциплина из замены не совпала с парой базового расписания
+    fingerprint: 92a8ebacc85e68568a5fb6207616687abded553fb27386398cea887891585e1e
+    sheet: "Замены: Первая смена"
+    row: 94
+    normalizedGroup: 7 МРТ
+    rawValue: Осн.фин.гр Матвеичева О.В.
+    context:
+      date: 2026-12-09
+      shift: first
+      sourceSha256: 0628b6733aeb37fb67bdbdc5a8711e37964c2bc13ce5b5f7dc073ef4b9976b8d
+      lessonNumber: 1
+      type: replace
+      reason: original-not-matched
+      baseGroup: 7 МРТ
+      baseSourceFiles:
+        - ort.xlsx
+      requestedSubject: МДК 03.01
+      candidates:
+        - subject: МДК.03.02 Основы проектирования электронных приборов и устройств на
+            основе печатного монтажа
+          teacher: Седова Н.А.
+          room: к.29
+          sourceRow: 23
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    source: *a111
+    issueFingerprint: 5c76298d3df373ae88d6b05b64b6d1e56489c454d8e9118add1d94f9211b35ab
+    issueKey: 6c7e65680c804adc4e8a5f7c651ddc3cf3815ae486c9503db7ce7726f6851a2b
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
     severity: error
@@ -13136,7 +13229,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: 8 МРТ
-      baseSourceFiles: &a113
+      baseSourceFiles: &a114
         - ort.xlsx
       requestedSubject: МДК 02.02 Микркопр
       candidates:
@@ -13166,7 +13259,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: 8 МРТ
-      baseSourceFiles: *a113
+      baseSourceFiles: *a114
       requestedSubject: МДК 02.02 Микркопр
       candidates:
         - subject: Микропроцессорные системы
@@ -13239,7 +13332,7 @@ diagnostics:
           sourceRow: 130
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a114
+    source: &a115
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 418ef85202072a584824becef14101d9dab6d564cffdecff564a7c3fdd034e13
@@ -13309,7 +13402,7 @@ diagnostics:
           sourceRow: 128
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a114
+    source: *a115
     issueFingerprint: 705234f3071d96ac4ae234788d4c7b6b52089b80c0dc21acae86c7f5a197fdd4
     issueKey: 087e827798a6560fe33ebc23fa6ff1cc48c06769e8888261f5e9e85d7a212848
   - provider: ygk
@@ -13377,7 +13470,7 @@ diagnostics:
           sourceRow: 36
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a140
+    source: &a141
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 9e91ddf55abe5dad1d1907ba5a5303c8b57352bc8488091b2de18a15082eca4d
@@ -13417,7 +13510,7 @@ diagnostics:
           sourceRow: 98
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a118
+    source: &a119
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 174922548f064531b77a774faf40dd848fa70d39c7657d28483f50c0d1ee9211
@@ -13455,7 +13548,7 @@ diagnostics:
           sourceRow: 56
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a151
+    source: &a152
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 00b920491dafb9e694e89d8c0fb73c67d502fdb0a16cace4006b21219f372027
@@ -13497,7 +13590,7 @@ diagnostics:
           sourceRow: 11
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a115
+    source: &a116
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 55cd4add239aabe879e83e75a8eeb2eaf293b6e3e28ff86ae1a65e99918f2a9e
@@ -13535,7 +13628,7 @@ diagnostics:
           sourceRow: 73
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a123
+    source: &a124
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: f12e1a21b79937c7de53f572b28964d307c62fd07644bd850476596f5750a4f5
@@ -13575,7 +13668,7 @@ diagnostics:
           sourceRow: 220
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a115
+    source: *a116
     issueFingerprint: 1565623489c2a601d0351ab881d6e4c970467aea4bacd5dab249de9588f90225
     issueKey: fda4ff05c60fe77cafd29d5f43b1ddf7a44405fc378ab2effaf9e93d7f172c1f
   - provider: ygk
@@ -13595,11 +13688,11 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: ЮР1-25
-      baseSourceFiles: &a116
+      baseSourceFiles: &a117
         - out.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a117
+    source: &a118
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 4ccc3b63734a39c63540d8c20407f11ecd24f5ed0e575ddfa0a49ac3b3783c68
@@ -13637,7 +13730,7 @@ diagnostics:
           sourceRow: 31
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a114
+    source: *a115
     issueFingerprint: 705234f3071d96ac4ae234788d4c7b6b52089b80c0dc21acae86c7f5a197fdd4
     issueKey: 087e827798a6560fe33ebc23fa6ff1cc48c06769e8888261f5e9e85d7a212848
   - provider: ygk
@@ -13657,7 +13750,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: ЮР1-25
-      baseSourceFiles: *a116
+      baseSourceFiles: *a117
       requestedSubject: ...ИТ
       candidates:
         - subject: Информационные технологии в юридической деятельности
@@ -13666,7 +13759,7 @@ diagnostics:
           sourceRow: 129
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a117
+    source: *a118
     issueFingerprint: b63a6b130132d54282e9de6e578a8f3a731e344888a8425956eec2c53191c253
     issueKey: b67bdeb84532a34778a48351057edf1df658068f54b0e9a563a6a1b39e9d4871
   - provider: ygk
@@ -13698,7 +13791,7 @@ diagnostics:
           sourceRow: 258
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a118
+    source: *a119
     issueFingerprint: f52e0e451067cde1327f0d095747536ffd513a76277045800bb5bad7d31d8e66
     issueKey: 7a8852ba7d2d96905631343d49984b6036daa02011f80ab78dbc4c42fe483f6d
   - provider: ygk
@@ -13737,7 +13830,7 @@ diagnostics:
           sourceRow: 142
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a161
+    source: &a164
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: c7abee761bcf3d50de1b0a22c3af655f662af7d6e6909584d900bf641433d0be
@@ -13857,7 +13950,7 @@ diagnostics:
           sourceRow: 43
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a134
+    source: &a135
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 3a385c1179cbb54b38fb7ff55ba94ccadd1f31a01f71bfaf80a9f5a17998fc59
@@ -13895,7 +13988,7 @@ diagnostics:
           sourceRow: 137
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a119
+    source: &a120
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 181fd015c0a95e5276c9ce47a133813e51db33cf53ba09e79ef48fc2ce9e46db
@@ -13923,7 +14016,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-31
-      baseSourceFiles: &a120
+      baseSourceFiles: &a121
         - so.xlsx
       requestedSubject: МДК 01.01 Т.1.2.
       requestedSubgroups:
@@ -13937,7 +14030,7 @@ diagnostics:
           sourceRow: 43
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a119
+    source: *a120
     issueFingerprint: 3e2ba6f3481d7de1f0b1c3b95cde6d4b8081369da19c60a41a9d04567a9755da
     issueKey: d2e633ce0f3902ae2385392558a2919f53909e8723a3f751f43edfe0d6feb725
   - provider: ygk
@@ -13957,7 +14050,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-31
-      baseSourceFiles: &a121
+      baseSourceFiles: &a122
         - so.xlsx
       requestedSubject: МДК 01.01 Т.1.2.
       requestedSubgroups:
@@ -13971,7 +14064,7 @@ diagnostics:
           sourceRow: 45
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a122
+    source: &a123
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 3ff7c4206c2ccea331c7b24c4954db7072f490e92ea7036e5a13876665ec6086
@@ -13999,7 +14092,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-31
-      baseSourceFiles: *a120
+      baseSourceFiles: *a121
       requestedSubject: МДК 01.01 Т.1.2.
       requestedSubgroups:
         - "2"
@@ -14012,7 +14105,7 @@ diagnostics:
           sourceRow: 45
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a119
+    source: *a120
     issueFingerprint: 3e2ba6f3481d7de1f0b1c3b95cde6d4b8081369da19c60a41a9d04567a9755da
     issueKey: d2e633ce0f3902ae2385392558a2919f53909e8723a3f751f43edfe0d6feb725
   - provider: ygk
@@ -14032,7 +14125,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-31
-      baseSourceFiles: &a124
+      baseSourceFiles: &a125
         - so.xlsx
       requestedSubject: МДК 01.01 Т.1.2.
       requestedSubgroups:
@@ -14046,7 +14139,7 @@ diagnostics:
           sourceRow: 45
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a125
+    source: &a126
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 9e74f25192488022d0e36efd9da130eb35f2fc43277c5635834f26156a0de44a
@@ -14087,7 +14180,7 @@ diagnostics:
           sourceRow: 254
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a130
+    source: &a131
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 56c7e3883218bf8121c46714c362f7169972d7905f006b95bfcc835a4bf5bb33
@@ -14115,7 +14208,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-31
-      baseSourceFiles: *a121
+      baseSourceFiles: *a122
       requestedSubject: МДК 01.01 Т.1.2.
       requestedSubgroups:
         - "2"
@@ -14128,7 +14221,7 @@ diagnostics:
           sourceRow: 43
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a122
+    source: *a123
     issueFingerprint: 1ff77becddbc190fbae9b38092e61a01fd2737e5aa0de05a76a1770534dc905a
     issueKey: f75ff3db9877c46458c708ba040ead0d5e64d85c73bb904d274372b9cd01e6f2
   - provider: ygk
@@ -14162,7 +14255,7 @@ diagnostics:
           sourceRow: 121
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a123
+    source: *a124
     issueFingerprint: be388d189978626d2a1e67dabc290b45a5ad67950b3d278419698579fdefa65c
     issueKey: c0270be2d9d67511ee8e5783ded567ff77d30080d58942382ed7c4a982c23854
   - provider: ygk
@@ -14182,7 +14275,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-31
-      baseSourceFiles: *a124
+      baseSourceFiles: *a125
       requestedSubject: МДК 01.01 Т.1.2.
       requestedSubgroups:
         - "2"
@@ -14195,7 +14288,7 @@ diagnostics:
           sourceRow: 43
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a125
+    source: *a126
     issueFingerprint: 688e89f3366e40262138ff95f2e61d664411d8189c4eab5058d903ee5e088871
     issueKey: 968b3ece8b62a6704e8fd1fbc0f64cd6b2dc6269c1cafcdec53d289654da5986
   - provider: ygk
@@ -14229,7 +14322,7 @@ diagnostics:
           sourceRow: 153
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a118
+    source: *a119
     issueFingerprint: f52e0e451067cde1327f0d095747536ffd513a76277045800bb5bad7d31d8e66
     issueKey: 7a8852ba7d2d96905631343d49984b6036daa02011f80ab78dbc4c42fe483f6d
   - provider: ygk
@@ -14249,7 +14342,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: ИБ1-41
-      baseSourceFiles: &a128
+      baseSourceFiles: &a129
         - oit_1sem.xlsx
       requestedSubject: МДК 03.01
       requestedSubgroups:
@@ -14263,7 +14356,7 @@ diagnostics:
           sourceRow: 123
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a129
+    source: &a130
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 7ab4cd5b01aa5f514ef1b452bdd82787f4c6be614cd00d23129adfac5a4b7cbe
@@ -14291,7 +14384,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: ЮР1-25
-      baseSourceFiles: &a126
+      baseSourceFiles: &a127
         - out.xlsx
       requestedSubject: Ркс.яз. История России
       candidates:
@@ -14301,7 +14394,7 @@ diagnostics:
           sourceRow: 146
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a127
+    source: &a128
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: b809883deb4476cb0487189754eeb17127c3f785d8ae9ad3adaafbba0b611f24
@@ -14329,7 +14422,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: ЮР1-25
-      baseSourceFiles: *a126
+      baseSourceFiles: *a127
       requestedSubject: Ркс.яз. История России
       candidates:
         - subject: МДК 03.01 Право социального обеспечения
@@ -14338,7 +14431,7 @@ diagnostics:
           sourceRow: 148
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a127
+    source: *a128
     issueFingerprint: 62f1347ea4a71542387a153d333ae70bd2fc17937fcf713355f433dc435f0ef2
     issueKey: e82b328d053929c8718c9b71b7b9c12cd0efb69949d923cd9bf2a8eb28071495
   - provider: ygk
@@ -14358,7 +14451,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: ИБ1-41
-      baseSourceFiles: *a128
+      baseSourceFiles: *a129
       requestedSubject: МДК 03.01
       requestedSubgroups:
         - "1"
@@ -14370,7 +14463,7 @@ diagnostics:
           sourceRow: 125
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a129
+    source: *a130
     issueFingerprint: 9833291e83624d4cf389c6f734e3c6bd66d0769ca7de99624348c19d6b7b9aac
     issueKey: f1b01c4fe575b5150b9f0d3628ea63ba111ff059b698237b1eac294760bc6770
   - provider: ygk
@@ -14394,7 +14487,7 @@ diagnostics:
         - out.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a131
+    source: &a132
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 608a2aa266bf935b7195112927c9b0425112ea7eb68161ed9cad65881722e709
@@ -14436,7 +14529,7 @@ diagnostics:
           sourceRow: 57
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a141
+    source: &a142
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: b694600adb7bc803c8efc8764318599f8a74993a2e529de700b419247b1f5382
@@ -14474,7 +14567,7 @@ diagnostics:
           sourceRow: 97
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a118
+    source: *a119
     issueFingerprint: f52e0e451067cde1327f0d095747536ffd513a76277045800bb5bad7d31d8e66
     issueKey: 7a8852ba7d2d96905631343d49984b6036daa02011f80ab78dbc4c42fe483f6d
   - provider: ygk
@@ -14498,7 +14591,7 @@ diagnostics:
         - so.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a144
+    source: &a145
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 3e43ad1e4e080213fcf12fa2cbed81b6cc86d7d3003dec5c37826732a7abf0f7
@@ -14540,7 +14633,7 @@ diagnostics:
           sourceRow: 45
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a130
+    source: *a131
     issueFingerprint: 38f27e5481489a113eef55c640f00982a105507baeae39d4962bd13297c5d45f
     issueKey: a0a160ad5910b80541ec3e504e81a87111d80d6e8e4024c66b52d69b5176c7c1
   - provider: ygk
@@ -14560,7 +14653,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-31
-      baseSourceFiles: &a132
+      baseSourceFiles: &a133
         - so.xlsx
       requestedSubject: МДК 01.01 Т.1.2.
       requestedSubgroups:
@@ -14574,7 +14667,7 @@ diagnostics:
           sourceRow: 43
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a133
+    source: &a134
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 03c57970fbc1e8076ca265966a3073fa2bc40253778113e5043aefc18e281669
@@ -14613,7 +14706,7 @@ diagnostics:
           sourceRow: 143
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a135
+    source: &a136
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 37e31970852b8a4bb3edfbd594b3a2310602320a24576a6df6ef3681f083bf9c
@@ -14645,7 +14738,7 @@ diagnostics:
         - so.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a131
+    source: *a132
     issueFingerprint: ec250b75bf6f4e37e5d0c37072436b66ff96240a08f20b123940f40bc49daa5b
     issueKey: 781b47a9f536e7415ac15b921c2fdca7cee3514a1097425b9554da35976d3664
   - provider: ygk
@@ -14665,7 +14758,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-31
-      baseSourceFiles: *a132
+      baseSourceFiles: *a133
       requestedSubject: МДК 01.01 Т.1.2.
       requestedSubgroups:
         - "2"
@@ -14678,7 +14771,7 @@ diagnostics:
           sourceRow: 45
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a133
+    source: *a134
     issueFingerprint: d131e597624c947adb9376940ba0aed14e6097c553dc38889660a707bb98ab37
     issueKey: 264c0dc7c70ae3a694ad75dae991af1dc45c327eb148858bab7df47c905846a5
   - provider: ygk
@@ -14714,7 +14807,7 @@ diagnostics:
           sourceRow: 111
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a115
+    source: *a116
     issueFingerprint: 8702e5befe776a4e5ed99b242079c6f3850a9f8eb5ed8c7de54cec76ebb2f037
     issueKey: f6687232bfaf4d526b4d213c4d99939bc6fc8e02db57c4bc81550a2f708a8304
   - provider: ygk
@@ -14738,7 +14831,7 @@ diagnostics:
         - so.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a131
+    source: *a132
     issueFingerprint: ec250b75bf6f4e37e5d0c37072436b66ff96240a08f20b123940f40bc49daa5b
     issueKey: 781b47a9f536e7415ac15b921c2fdca7cee3514a1097425b9554da35976d3664
   - provider: ygk
@@ -14758,7 +14851,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-31
-      baseSourceFiles: &a136
+      baseSourceFiles: &a137
         - so.xlsx
       requestedSubject: МДК 01.01 Т.1.2.
       requestedSubgroups:
@@ -14772,7 +14865,7 @@ diagnostics:
           sourceRow: 42
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a137
+    source: &a138
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: eafd2c55ba8dc23f5c8427387bfa34ba29aaf2ec8d604a4b9c43624620d9dc56
@@ -14812,7 +14905,7 @@ diagnostics:
           sourceRow: 6
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a142
+    source: &a143
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
@@ -14852,7 +14945,7 @@ diagnostics:
           sourceRow: 191
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a134
+    source: *a135
     issueFingerprint: 73010de0c80f76309747cf559e26a6241a53dff05bc726d4e033da99417b2500
     issueKey: 2eb981e72a05aec659e3b208782f6ce34d483ebac171eb4de8e5fad6b178b6a9
   - provider: ygk
@@ -14883,7 +14976,7 @@ diagnostics:
           sourceRow: 146
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a135
+    source: *a136
     issueFingerprint: 5ab39c31776bd2cad387eccdb85cc6b634963259f79584b9905dcddd7c2c23fc
     issueKey: 440edf42fe289598da45a0f54ab535156eaffa8d456013b3307443bcc51f76e2
   - provider: ygk
@@ -14907,7 +15000,7 @@ diagnostics:
         - so.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a158
+    source: &a159
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 95cc9337e6fdb77d1aa7f4a78f5a1423ee896af3a8019612a9f8d12efbc7b4ab
@@ -14935,7 +15028,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-31
-      baseSourceFiles: *a136
+      baseSourceFiles: *a137
       requestedSubject: МДК 01.01 Т.1.2.
       requestedSubgroups:
         - "1"
@@ -14948,7 +15041,7 @@ diagnostics:
           sourceRow: 44
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a137
+    source: *a138
     issueFingerprint: dc4b71bc50c7d3fdd5d97bd1d63b182a56aee1e430b97ace6378ca8daa516793
     issueKey: 8be23ffbc0e9d773a34c41a741a1103630679574d4e2218ae4bf47e60ce1fb66
   - provider: ygk
@@ -14982,7 +15075,7 @@ diagnostics:
           sourceRow: 112
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a115
+    source: *a116
     issueFingerprint: 1565623489c2a601d0351ab881d6e4c970467aea4bacd5dab249de9588f90225
     issueKey: fda4ff05c60fe77cafd29d5f43b1ddf7a44405fc378ab2effaf9e93d7f172c1f
   - provider: ygk
@@ -15016,7 +15109,7 @@ diagnostics:
           sourceRow: 43
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a139
+    source: &a140
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 9979c390320933f325caff24c2cb2c7018776f4919ca5f78d02bd2a160ab37d4
@@ -15044,7 +15137,7 @@ diagnostics:
       type: cancel
       reason: subgroup-not-matched
       baseGroup: ИС1-43
-      baseSourceFiles: &a138
+      baseSourceFiles: &a139
         - oit_1sem.xlsx
       requestedSubject: МДК 05.03
       requestedSubgroups:
@@ -15057,7 +15150,7 @@ diagnostics:
           sourceRow: 242
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a114
+    source: *a115
     issueFingerprint: 0d04a58cbe9f4ba015a1d3bec7c661c81bf5f13408d306c3186b8eb5020c8106
     issueKey: 9bba908750790d1771fd7dbe1d7eada75939936fe3247f97123a7cb4fed8ae0a
   - provider: ygk
@@ -15081,7 +15174,7 @@ diagnostics:
         - oit_1sem.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a130
+    source: *a131
     issueFingerprint: 5a3539b078afd2e013b9c692c4c5152f7e8d87f9dd8bd95ac41c0d9b06819664
     issueKey: a421826cc70648b4466815e10e680a2b66c14b067a61e5b249475c422dc0056e
   - provider: ygk
@@ -15101,7 +15194,7 @@ diagnostics:
       type: cancel
       reason: subgroup-not-matched
       baseGroup: ИС1-43
-      baseSourceFiles: *a138
+      baseSourceFiles: *a139
       requestedSubject: МДК 05.03
       requestedSubgroups:
         - "1"
@@ -15113,7 +15206,7 @@ diagnostics:
           sourceRow: 240
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a114
+    source: *a115
     issueFingerprint: 0d04a58cbe9f4ba015a1d3bec7c661c81bf5f13408d306c3186b8eb5020c8106
     issueKey: 9bba908750790d1771fd7dbe1d7eada75939936fe3247f97123a7cb4fed8ae0a
   - provider: ygk
@@ -15145,7 +15238,7 @@ diagnostics:
           sourceRow: 199
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a165
+    source: &a168
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 727aa9731e529dab6313a03a9cb0513302a3fbd976da1ac53a925c93e16ba7b7
@@ -15187,7 +15280,7 @@ diagnostics:
           sourceRow: 45
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a139
+    source: *a140
     issueFingerprint: d2fb18983118f9f46c99285e5d4cd877befd19603444efe030c74ccadac5871c
     issueKey: 59cfb74b7c43c9c62ef515341ceae6e2d50148a98b6e58cbd83a071cf640a348
   - provider: ygk
@@ -15219,7 +15312,7 @@ diagnostics:
           sourceRow: 130
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a114
+    source: *a115
     issueFingerprint: 705234f3071d96ac4ae234788d4c7b6b52089b80c0dc21acae86c7f5a197fdd4
     issueKey: 087e827798a6560fe33ebc23fa6ff1cc48c06769e8888261f5e9e85d7a212848
   - provider: ygk
@@ -15297,7 +15390,7 @@ diagnostics:
           sourceRow: 126
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a153
+    source: &a154
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 9d6e42d2d36af4ade59af84e4b8409b7c51002ba2dcbc2d60c9c8977ae1989d9
@@ -15329,7 +15422,7 @@ diagnostics:
         - so.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a146
+    source: &a147
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: d4acacd6520878b0329111b607fd4713153250ef296a25541a25fc6dff970ac2
@@ -15370,7 +15463,7 @@ diagnostics:
           sourceRow: 219
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a115
+    source: *a116
     issueFingerprint: 521a6aa25f20cd28b2f8e71de1df8939408a4760c43a4320b401b1d951562276
     issueKey: a0ae7eca7525c9891356c9762210660c70e7f3aec385ad3c59b23184937374be
   - provider: ygk
@@ -15406,7 +15499,7 @@ diagnostics:
           sourceRow: 142
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a140
+    source: *a141
     issueFingerprint: 68dd60cb1996f120a81b8db60d805c672d7c7a8bba5278c16b768c50f0c747b9
     issueKey: e4a67b9634c077667d5ac2ea6df20995c3febdadcefa3e851e44e8c88e1bdf01
   - provider: ygk
@@ -15484,7 +15577,7 @@ diagnostics:
           sourceRow: 198
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a147
+    source: &a148
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: cdfdb214bd92413af2de85de06d6cd228ad52a8d1dba5a5bdecdff92fac39c71
@@ -15525,7 +15618,7 @@ diagnostics:
           sourceRow: 233
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a143
+    source: &a144
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: e58207f4b8e3202198780d8a399ae20fc36681714b5eb32769dc53da98c8cc92
@@ -15570,7 +15663,7 @@ diagnostics:
           sourceRow: 108
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a141
+    source: *a142
     issueFingerprint: 76dae4e3f9776259be2b1a55b184ac0c7bae34892e6578bdc9ad6548e24b2f7a
     issueKey: 296a2493d7da3cf2e15e9c4b1807cef6a3b7063d017d9ae04f5894ec9f66d4ce
   - provider: ygk
@@ -15594,7 +15687,7 @@ diagnostics:
         - oit_1sem.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a122
+    source: *a123
     issueFingerprint: 1ec81d8e715128fb393491a4e75e54276877169e33bc7c308187ab6e520b449c
     issueKey: 43b2fc80b98922aadb5697666e64450994464433a1ff10ebabb8c648ab07cccd
   - provider: ygk
@@ -15629,7 +15722,7 @@ diagnostics:
           sourceRow: 108
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a171
+    source: &a174
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 5c40741b1008ec0d4a997edb808eb7a205bf206eda6af6dcbccffdd690226314
@@ -15668,7 +15761,7 @@ diagnostics:
           sourceRow: 109
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a142
+    source: *a143
     issueFingerprint: 3dfc84c8cac06f80eefca8fe6958baad8609061f6c2aade0af984d00891a9133
     issueKey: 3a3abfe14fddda15eda9abb7c7b16e04052ce5158ed7ae223dd125c8e9fe0574
   - provider: ygk
@@ -15702,7 +15795,7 @@ diagnostics:
           sourceRow: 123
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a143
+    source: *a144
     issueFingerprint: e27c22c60e0744900c088ed8d802bd308d530d2a101536dc97c71c92c13b0052
     issueKey: ef921016cb003f30b5e1acd2652f1709cc765e8ad718aaa78f199362086eed27
   - provider: ygk
@@ -15762,7 +15855,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: ИС1-35
-      baseSourceFiles: &a145
+      baseSourceFiles: &a146
         - oit_1sem.xlsx
       requestedSubject: МДК 02.03, ОПБД
       candidates:
@@ -15776,7 +15869,7 @@ diagnostics:
           sourceRow: 107
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a144
+    source: *a145
     issueFingerprint: f3fd43f026e3197fb72b7c8373453bf9b49b3764ffc253a5dfd8859810e337dd
     issueKey: 53cf6887d2e874b21f09326c6cf6d08574b2d0c3199af28007f83601bf16291f
   - provider: ygk
@@ -15810,7 +15903,7 @@ diagnostics:
           sourceRow: 162
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a115
+    source: *a116
     issueFingerprint: 1565623489c2a601d0351ab881d6e4c970467aea4bacd5dab249de9588f90225
     issueKey: fda4ff05c60fe77cafd29d5f43b1ddf7a44405fc378ab2effaf9e93d7f172c1f
   - provider: ygk
@@ -15834,7 +15927,7 @@ diagnostics:
         - so.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a170
+    source: &a173
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: e924ecec207f7dd083901d88261074dbde5fa54721b74e9ec3e577bc1587d740
@@ -15862,7 +15955,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: ИС1-35
-      baseSourceFiles: *a145
+      baseSourceFiles: *a146
       requestedSubject: МДК 02.03, ОПБД
       candidates:
         - subject: МДК.08.02 Графический дизайн и мультимедиа
@@ -15875,7 +15968,7 @@ diagnostics:
           sourceRow: 105
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a144
+    source: *a145
     issueFingerprint: f3fd43f026e3197fb72b7c8373453bf9b49b3764ffc253a5dfd8859810e337dd
     issueKey: 53cf6887d2e874b21f09326c6cf6d08574b2d0c3199af28007f83601bf16291f
   - provider: ygk
@@ -15905,7 +15998,7 @@ diagnostics:
           sourceRow: 122
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a123
+    source: *a124
     issueFingerprint: be388d189978626d2a1e67dabc290b45a5ad67950b3d278419698579fdefa65c
     issueKey: c0270be2d9d67511ee8e5783ded567ff77d30080d58942382ed7c4a982c23854
   - provider: ygk
@@ -15929,7 +16022,7 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a149
+    source: &a150
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 52afd2564242754d525082493cd019053f7a554da1fe3b3f4ef5e75bac274e52
@@ -15973,7 +16066,7 @@ diagnostics:
           sourceRow: 12
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a115
+    source: *a116
     issueFingerprint: 8702e5befe776a4e5ed99b242079c6f3850a9f8eb5ed8c7de54cec76ebb2f037
     issueKey: f6687232bfaf4d526b4d213c4d99939bc6fc8e02db57c4bc81550a2f708a8304
   - provider: ygk
@@ -16005,7 +16098,7 @@ diagnostics:
           sourceRow: 302
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a133
+    source: *a134
     issueFingerprint: d131e597624c947adb9376940ba0aed14e6097c553dc38889660a707bb98ab37
     issueKey: 264c0dc7c70ae3a694ad75dae991af1dc45c327eb148858bab7df47c905846a5
   - provider: ygk
@@ -16071,7 +16164,7 @@ diagnostics:
         - oit_1sem.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a163
+    source: &a166
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 58757b47e79f5d587006e43dd648bcce7a5301191f3bde4a8e3e72e91626e712
@@ -16109,7 +16202,7 @@ diagnostics:
           sourceRow: 157
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a141
+    source: *a142
     issueFingerprint: 91aa632d618640e1193ed5786353646b9d15cd561ade56661e47c3fd62301ce8
     issueKey: 1a9e00ac68f4485b7c319ed272393c60fc9d617098aa8b63635ae2683375525d
   - provider: ygk
@@ -16141,7 +16234,7 @@ diagnostics:
           sourceRow: 29
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a114
+    source: *a115
     issueFingerprint: 705234f3071d96ac4ae234788d4c7b6b52089b80c0dc21acae86c7f5a197fdd4
     issueKey: 087e827798a6560fe33ebc23fa6ff1cc48c06769e8888261f5e9e85d7a212848
   - provider: ygk
@@ -16180,7 +16273,7 @@ diagnostics:
           sourceRow: 142
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a167
+    source: &a170
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 93f19f30debf8a95f38df15f15676bcb8b118b61815e227958a9ce0cf2df625a
@@ -16256,7 +16349,7 @@ diagnostics:
           sourceRow: 122
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a143
+    source: *a144
     issueFingerprint: a165fdd17eb093668dc0efcb5b60de161eada16585ee0e600307b11b20be7635
     issueKey: b99bd525f842157ccc3cf4c855b1d6453809c8488bb4d297b4384f41d8b66e97
   - provider: ygk
@@ -16276,7 +16369,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-35
-      baseSourceFiles: &a148
+      baseSourceFiles: &a149
         - so.xlsx
       requestedSubject: МДК 01.01 Т.1.2./т
       requestedSubgroups:
@@ -16288,7 +16381,7 @@ diagnostics:
           sourceRow: 146
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a146
+    source: *a147
     issueFingerprint: dc4bc017bf0e78cde3ca99afb84f17dfc1b56e4e75f656ba5f6d575a6151974c
     issueKey: 2d2f3e048ac982b98c98781cc630a7ffd80a286f2fd1710dcc86714ac8b3959b
   - provider: ygk
@@ -16320,7 +16413,7 @@ diagnostics:
           sourceRow: 309
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a147
+    source: *a148
     issueFingerprint: 676502eca495c1899b105d3d7ae16159893daaf8ab51ac8f90d3f160a2608ce0
     issueKey: c05696d86cad821b74fef9e980154ce606b00089bdbe9f2da3e5c7506eebc180
   - provider: ygk
@@ -16340,7 +16433,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-35
-      baseSourceFiles: *a148
+      baseSourceFiles: *a149
       requestedSubject: МДК 01.01 Т.1.2./т
       requestedSubgroups:
         - "2"
@@ -16351,7 +16444,7 @@ diagnostics:
           sourceRow: 145
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a146
+    source: *a147
     issueFingerprint: dc4bc017bf0e78cde3ca99afb84f17dfc1b56e4e75f656ba5f6d575a6151974c
     issueKey: 2d2f3e048ac982b98c98781cc630a7ffd80a286f2fd1710dcc86714ac8b3959b
   - provider: ygk
@@ -16389,7 +16482,7 @@ diagnostics:
           sourceRow: 117
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a149
+    source: *a150
     issueFingerprint: 64c29aae06b436a77f18be3ff4f4fc4cba698e496828599f1cd7e25e578b941b
     issueKey: 2f7f67ba351e450920435ac2351f19118d933d8d39f8b7fb02447e3075494475
   - provider: ygk
@@ -16415,7 +16508,7 @@ diagnostics:
       candidates: []
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a130
+    source: *a131
     issueFingerprint: 38f27e5481489a113eef55c640f00982a105507baeae39d4962bd13297c5d45f
     issueKey: a0a160ad5910b80541ec3e504e81a87111d80d6e8e4024c66b52d69b5176c7c1
   - provider: ygk
@@ -16435,7 +16528,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: ИС1-41
-      baseSourceFiles: &a150
+      baseSourceFiles: &a151
         - oit_1sem.xlsx
       requestedSubject: МДК 05.03
       requestedSubgroups:
@@ -16448,7 +16541,7 @@ diagnostics:
           sourceRow: 161
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a141
+    source: *a142
     issueFingerprint: 3e7cb20b5bcbd1912f234a674858af9339f8daeac280dd12e9999385017252c5
     issueKey: bb1d0adb120ed54e00e6e1c42e73ed72b436fe1cdcc9614311924a90553fdf54
   - provider: ygk
@@ -16480,7 +16573,7 @@ diagnostics:
           sourceRow: 58
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a115
+    source: *a116
     issueFingerprint: 1565623489c2a601d0351ab881d6e4c970467aea4bacd5dab249de9588f90225
     issueKey: fda4ff05c60fe77cafd29d5f43b1ddf7a44405fc378ab2effaf9e93d7f172c1f
   - provider: ygk
@@ -16538,7 +16631,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: ИС1-41
-      baseSourceFiles: *a150
+      baseSourceFiles: *a151
       requestedSubject: МДК 05.03
       requestedSubgroups:
         - "1"
@@ -16550,7 +16643,7 @@ diagnostics:
           sourceRow: 163
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a141
+    source: *a142
     issueFingerprint: 3e7cb20b5bcbd1912f234a674858af9339f8daeac280dd12e9999385017252c5
     issueKey: bb1d0adb120ed54e00e6e1c42e73ed72b436fe1cdcc9614311924a90553fdf54
   - provider: ygk
@@ -16584,7 +16677,7 @@ diagnostics:
           sourceRow: 264
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a141
+    source: *a142
     issueFingerprint: 91aa632d618640e1193ed5786353646b9d15cd561ade56661e47c3fd62301ce8
     issueKey: 1a9e00ac68f4485b7c319ed272393c60fc9d617098aa8b63635ae2683375525d
   - provider: ygk
@@ -16614,7 +16707,7 @@ diagnostics:
           sourceRow: 129
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a154
+    source: &a155
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 34a63ba1d0936e01d53bc8479ac7a276ef7a5c33ac2583af6a7307834006ac9e
@@ -16652,7 +16745,7 @@ diagnostics:
           sourceRow: 311
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a115
+    source: *a116
     issueFingerprint: 1565623489c2a601d0351ab881d6e4c970467aea4bacd5dab249de9588f90225
     issueKey: fda4ff05c60fe77cafd29d5f43b1ddf7a44405fc378ab2effaf9e93d7f172c1f
   - provider: ygk
@@ -16682,7 +16775,7 @@ diagnostics:
           sourceRow: 158
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a151
+    source: *a152
     issueFingerprint: 5909df4bf081fd77a9773a121841a78610fca839e13a25c55d477b1107edf045
     issueKey: fccff26d7412ca9acf8aa34d554235bd19e89530515e7f191e15630f3a4d05db
   - provider: ygk
@@ -16719,7 +16812,7 @@ diagnostics:
           sourceRow: 108
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a142
+    source: *a143
     issueFingerprint: 829ef7c7f04fc0b04ff4def091ba1b8c816de12f81cc0ccba6da57755b4a652f
     issueKey: 578824aa6e2e77028a4869bab7983f61d7535518b9c313885296326a10fc27a4
   - provider: ygk
@@ -16739,7 +16832,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СА1-41
-      baseSourceFiles: &a152
+      baseSourceFiles: &a153
         - oit_1sem.xlsx
       requestedSubject: Web-прог.МДК 02.02
       requestedSubgroups:
@@ -16753,7 +16846,7 @@ diagnostics:
           sourceRow: 142
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a146
+    source: *a147
     issueFingerprint: dc4bc017bf0e78cde3ca99afb84f17dfc1b56e4e75f656ba5f6d575a6151974c
     issueKey: 2d2f3e048ac982b98c98781cc630a7ffd80a286f2fd1710dcc86714ac8b3959b
   - provider: ygk
@@ -16773,10 +16866,10 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: СА1-41
-      baseSourceFiles: *a152
+      baseSourceFiles: *a153
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a146
+    source: *a147
     issueFingerprint: b0adf35cc5e18064585b8fee92347ef5f8b6822ecb9431d0bdb94ed1140db109
     issueKey: 6ba3a06f17fb66c2d6a4a252a3745d5996f019defb159945d9a107d5adac709a
   - provider: ygk
@@ -16810,7 +16903,7 @@ diagnostics:
           sourceRow: 153
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a146
+    source: *a147
     issueFingerprint: f6d5770125bea1b34281d57c4d9c8e349ca80a73b3ff93bb3374f3159bd42152
     issueKey: e8d50d58a4e264b713544e2fe421ce5fb36b5340e0762953fd0b81624aa56956
   - provider: ygk
@@ -16842,7 +16935,7 @@ diagnostics:
           sourceRow: 217
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a141
+    source: *a142
     issueFingerprint: 91aa632d618640e1193ed5786353646b9d15cd561ade56661e47c3fd62301ce8
     issueKey: 1a9e00ac68f4485b7c319ed272393c60fc9d617098aa8b63635ae2683375525d
   - provider: ygk
@@ -16866,7 +16959,7 @@ diagnostics:
         - oit_1sem.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a144
+    source: *a145
     issueFingerprint: 9bacf5bbfe3b4a9167bcb0d769369f2e358e79be8979ad9fff77ae3b6947454b
     issueKey: cafea1253a8604314b3d9b53c97301debac182519e13ecac7aa0de458b96f1dd
   - provider: ygk
@@ -16898,7 +16991,7 @@ diagnostics:
           sourceRow: 238
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a153
+    source: *a154
     issueFingerprint: af8e9a84b2d032f59dd67a71d506f0a41065e7e6167fbd96d44bc0f7878c7503
     issueKey: 02c244a2f233097b511a2fc0b749d85fe6c79af9ddeda376102fbd430e945085
   - provider: ygk
@@ -16929,7 +17022,7 @@ diagnostics:
           sourceRow: 35
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a166
+    source: &a169
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 953ae2e604811ca19371f29f68eef249816560c9be40e7ad442b5746ec4bb9d4
@@ -16969,7 +17062,7 @@ diagnostics:
           sourceRow: 94
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a147
+    source: *a148
     issueFingerprint: 1b690de6e57eb79be4fa3fe9a8f4d56aeb389e96d1007056ca5221d5b510bbc8
     issueKey: 98dd6a5f94b1675500eb24e7ff081aab931e51e4a3b0eccf8142a74ec7c506aa
   - provider: ygk
@@ -17000,7 +17093,7 @@ diagnostics:
           sourceRow: 254
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a146
+    source: *a147
     issueFingerprint: f6d5770125bea1b34281d57c4d9c8e349ca80a73b3ff93bb3374f3159bd42152
     issueKey: e8d50d58a4e264b713544e2fe421ce5fb36b5340e0762953fd0b81624aa56956
   - provider: ygk
@@ -17032,7 +17125,7 @@ diagnostics:
           sourceRow: 258
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a146
+    source: *a147
     issueFingerprint: f6d5770125bea1b34281d57c4d9c8e349ca80a73b3ff93bb3374f3159bd42152
     issueKey: e8d50d58a4e264b713544e2fe421ce5fb36b5340e0762953fd0b81624aa56956
   - provider: ygk
@@ -17068,7 +17161,7 @@ diagnostics:
           sourceRow: 212
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a142
+    source: *a143
     issueFingerprint: 829ef7c7f04fc0b04ff4def091ba1b8c816de12f81cc0ccba6da57755b4a652f
     issueKey: 578824aa6e2e77028a4869bab7983f61d7535518b9c313885296326a10fc27a4
   - provider: ygk
@@ -17098,7 +17191,7 @@ diagnostics:
           sourceRow: 41
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a118
+    source: *a119
     issueFingerprint: f52e0e451067cde1327f0d095747536ffd513a76277045800bb5bad7d31d8e66
     issueKey: 7a8852ba7d2d96905631343d49984b6036daa02011f80ab78dbc4c42fe483f6d
   - provider: ygk
@@ -17122,7 +17215,7 @@ diagnostics:
         - oit_1sem.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a149
+    source: *a150
     issueFingerprint: 6b726363ecb40a7f283354a44e30a92b9835b51150c3c87415df69a5acf4660e
     issueKey: 50fbbd2c8af141c679393b74bb0a3b35361b8a2412fc407744a531558e07043b
   - provider: ygk
@@ -17194,7 +17287,7 @@ diagnostics:
           sourceRow: 77
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a154
+    source: *a155
     issueFingerprint: 3666ba409abf272fb8885814b49ee146bd0e7b8357c91928c41aa338a79b702d
     issueKey: d732468dd7c28ce1db42c2c582f0bfca1a29f4339b747e664ea0c9c29e45ae29
   - provider: ygk
@@ -17224,7 +17317,7 @@ diagnostics:
           sourceRow: 94
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a118
+    source: *a119
     issueFingerprint: f52e0e451067cde1327f0d095747536ffd513a76277045800bb5bad7d31d8e66
     issueKey: 7a8852ba7d2d96905631343d49984b6036daa02011f80ab78dbc4c42fe483f6d
   - provider: ygk
@@ -17258,7 +17351,7 @@ diagnostics:
           sourceRow: 123
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a176
+    source: &a179
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: de5024a8471bcc89243463615c019b8cbbdabecab5607001203f66bb38ddc4b4
@@ -17297,7 +17390,7 @@ diagnostics:
           sourceRow: 144
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a137
+    source: *a138
     issueFingerprint: 62c3441f45c21631a7e95a14bd708d571ee1b0e62262a020a516fb4ddc7f3054
     issueKey: bf5e39687621ce967dcf68eb622771916fa0713c7ee1572dd9bd8f3c9e994330
   - provider: ygk
@@ -17328,7 +17421,7 @@ diagnostics:
           sourceRow: 203
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a155
+    source: &a156
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 3c3fbac4a89022b13ef6552dd0bc5a0bf0ec7a5a46115dce9cca68fdcc691b0b
@@ -17370,7 +17463,7 @@ diagnostics:
           sourceRow: 45
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a146
+    source: *a147
     issueFingerprint: f6d5770125bea1b34281d57c4d9c8e349ca80a73b3ff93bb3374f3159bd42152
     issueKey: e8d50d58a4e264b713544e2fe421ce5fb36b5340e0762953fd0b81624aa56956
   - provider: ygk
@@ -17394,7 +17487,7 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a164
+    source: &a167
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 70404cd16aaacbf9c321542798049adebceafa9d724379cc635153f62b234537
@@ -17432,7 +17525,7 @@ diagnostics:
           sourceRow: 276
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a114
+    source: *a115
     issueFingerprint: 705234f3071d96ac4ae234788d4c7b6b52089b80c0dc21acae86c7f5a197fdd4
     issueKey: 087e827798a6560fe33ebc23fa6ff1cc48c06769e8888261f5e9e85d7a212848
   - provider: ygk
@@ -17463,7 +17556,7 @@ diagnostics:
           sourceRow: 205
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a155
+    source: *a156
     issueFingerprint: 145012edde7e8d58a8df0d8e1b29ccedaa1db5c59c67872fbd355703197e7022
     issueKey: 2cad87179ee8a02528b0baac5285e24b8463fa770641f9d6119a5961623f4729
   - provider: ygk
@@ -17504,7 +17597,7 @@ diagnostics:
           sourceRow: 117
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a168
+    source: &a171
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: c13d621296eee7736326b5fa47c9dc12ac28e064d088e16ec588829d4afc627a
@@ -17544,7 +17637,7 @@ diagnostics:
           sourceRow: 199
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a169
+    source: &a172
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: b39e6628cb05b6dde5d1f54e808b65ffe52d3b976019d58d5e22e75b432c2b08
@@ -17572,7 +17665,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: ИС1-43
-      baseSourceFiles: &a156
+      baseSourceFiles: &a157
         - oit_1sem.xlsx
       requestedSubject: МДК 05.03, 03.02...
       candidates:
@@ -17586,7 +17679,7 @@ diagnostics:
           sourceRow: 231
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a157
+    source: &a158
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 165b62b106b44142669af711c2d27fa4299bbe9c4f1e74f217e6e7881fe01891
@@ -17624,7 +17717,7 @@ diagnostics:
           sourceRow: 257
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a147
+    source: *a148
     issueFingerprint: 1b690de6e57eb79be4fa3fe9a8f4d56aeb389e96d1007056ca5221d5b510bbc8
     issueKey: 98dd6a5f94b1675500eb24e7ff081aab931e51e4a3b0eccf8142a74ec7c506aa
   - provider: ygk
@@ -17644,12 +17737,44 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: ИС1-43
-      baseSourceFiles: *a156
+      baseSourceFiles: *a157
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a157
+    source: *a158
     issueFingerprint: b0ec268e3e8b27072ddeb364336fb549aef6cfdd18b26476b3597d790d7cfa41
     issueKey: 063ae2b872321e1b944e4a80630a313bb17db641caf854d89164332bcdd419a6
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Пара из замены отсутствует в базовом расписании
+    fingerprint: 298ec3dc68530d6907dda601f5e0509004baa9361457b8fb02b832c8105370f5
+    sheet: "Замены: Вторая смена"
+    row: 25
+    normalizedGroup: АР1-42
+    rawValue: МДК 01.05 Т5.3 Балина С.А.
+    context:
+      date: 2026-12-09
+      shift: second
+      sourceSha256: 71ec1f331fab3da4015875dadd413037bbf1e216e62a39de1f1eb2d753675ecc
+      lessonNumber: 3
+      type: replace
+      reason: lesson-not-found
+      baseGroup: АР1-42
+      baseSourceFiles: &a162
+        - oar.xlsx
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    source: &a163
+      id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+      fileName: rasp_second.html
+      sha256: 71ec1f331fab3da4015875dadd413037bbf1e216e62a39de1f1eb2d753675ecc
+      fetchedAt: 2026-12-08T21:18:42.069Z
+      url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+      shift: second
+      etag: W/"6b17f6ed-2249"
+      lastModified: Tue, 08 Dec 2026 12:24:13 GMT
+    issueFingerprint: 5301db7d4680cf8f0ca9216fa004159ffe7c506abd35d1b8c4f4823ad7f95d46
+    issueKey: 347237a73cae74d4975b632bbb1b1641ba55681801e55c23c49cf11f6546dc0c
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
     severity: error
@@ -17679,7 +17804,7 @@ diagnostics:
           sourceRow: 6
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a158
+    source: *a159
     issueFingerprint: 1682d4dae1070051385b49b5d16d8d13b52a79720aea5cc80460cf3c397b878d
     issueKey: 1ab614e4cfd1aaa21c9286276ddefaa1980d1ef9490bb82e6ed20227fecbb8e0
   - provider: ygk
@@ -17699,11 +17824,11 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: СА1-31
-      baseSourceFiles: &a159
+      baseSourceFiles: &a160
         - oit_1sem.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a142
+    source: *a143
     issueFingerprint: 54a25745342220275e17d6706e615144571dd4678c7e253f170ddbcf89a48c0a
     issueKey: bce5a2db8b8429dac9899441f8ecab507eed19f6f8c76f636407533965ac8b37
   - provider: ygk
@@ -17723,11 +17848,11 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: АР1-41
-      baseSourceFiles: &a160
+      baseSourceFiles: &a161
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a141
+    source: *a142
     issueFingerprint: 1882b049c824dc37d2486818976429a1a351858d792447cccdc7c281d2bcba4b
     issueKey: aa35a7d1d0e826af12c28e2610e1f138ee413dc4ed69bea383ccb5a896f30aab
   - provider: ygk
@@ -17751,7 +17876,7 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a140
+    source: *a141
     issueFingerprint: ca473ca78aab02f8bd602102fb611f0992a1fd5e593a8e52ee27a6052aa4763b
     issueKey: 5d0248ef3ba2c4692d4dafb7423ab14a26c0369bdbdabba4acb2e86601110c87
   - provider: ygk
@@ -17771,7 +17896,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: СА1-31
-      baseSourceFiles: *a159
+      baseSourceFiles: *a160
       requestedSubject: ОАП...
       candidates:
         - subject: Основы алгоритмизации и программирования
@@ -17782,7 +17907,7 @@ diagnostics:
           sourceRow: 53
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a142
+    source: *a143
     issueFingerprint: 3dfc84c8cac06f80eefca8fe6958baad8609061f6c2aade0af984d00891a9133
     issueKey: 3a3abfe14fddda15eda9abb7c7b16e04052ce5158ed7ae223dd125c8e9fe0574
   - provider: ygk
@@ -17803,7 +17928,7 @@ diagnostics:
       type: replace
       reason: lesson-not-scheduled-for-week
       baseGroup: АР1-41
-      baseSourceFiles: *a160
+      baseSourceFiles: *a161
       replacementWeekType: denominator
       availableWeekTypes:
         - denominator
@@ -17815,9 +17940,32 @@ diagnostics:
           sourceRow: 164
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a141
+    source: *a142
     issueFingerprint: 76dae4e3f9776259be2b1a55b184ac0c7bae34892e6578bdc9ad6548e24b2f7a
     issueKey: 296a2493d7da3cf2e15e9c4b1807cef6a3b7063d017d9ae04f5894ec9f66d4ce
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Пара из замены отсутствует в базовом расписании
+    fingerprint: b9f40b87fa2b3a00e53061df4da9aac9d8bd03178393d59cb32899e25c162fc7
+    sheet: "Замены: Вторая смена"
+    row: 25
+    normalizedGroup: АР1-42
+    rawValue: МДК 01.05 Т5.3 Балина С.А.
+    context:
+      date: 2026-12-09
+      shift: second
+      sourceSha256: 71ec1f331fab3da4015875dadd413037bbf1e216e62a39de1f1eb2d753675ecc
+      lessonNumber: 2
+      type: replace
+      reason: lesson-not-found
+      baseGroup: АР1-42
+      baseSourceFiles: *a162
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    source: *a163
+    issueFingerprint: 5301db7d4680cf8f0ca9216fa004159ffe7c506abd35d1b8c4f4823ad7f95d46
+    issueKey: 347237a73cae74d4975b632bbb1b1641ba55681801e55c23c49cf11f6546dc0c
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
     severity: error
@@ -17854,7 +18002,7 @@ diagnostics:
           sourceRow: 143
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a125
+    source: *a126
     issueFingerprint: 688e89f3366e40262138ff95f2e61d664411d8189c4eab5058d903ee5e088871
     issueKey: 968b3ece8b62a6704e8fd1fbc0f64cd6b2dc6269c1cafcdec53d289654da5986
   - provider: ygk
@@ -17874,7 +18022,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-31
-      baseSourceFiles: &a162
+      baseSourceFiles: &a165
         - so.xlsx
       requestedSubject: МДК 01.01
       requestedSubgroups:
@@ -17888,7 +18036,7 @@ diagnostics:
           sourceRow: 42
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a161
+    source: *a164
     issueFingerprint: 0b147e32470df91ddc92db873df5db3a306422e6a9492de284f9c511d7d86ad9
     issueKey: 65f8cb885b2029a1ea3dcfa7cf29a6127049f9b6b05dd105c8e027da9a16dd15
   - provider: ygk
@@ -17927,7 +18075,7 @@ diagnostics:
           sourceRow: 142
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a140
+    source: *a141
     issueFingerprint: 5e09911816dc3ffc454a28fef74a7f4ad89347831f59d4d1ac7a1b4fe6495e07
     issueKey: 4d64f843c1103fb61d9367773432793a0473d5d66b3362496e38fff33477a671
   - provider: ygk
@@ -17947,7 +18095,7 @@ diagnostics:
       type: replace
       reason: subgroup-not-matched
       baseGroup: СТ1-31
-      baseSourceFiles: *a162
+      baseSourceFiles: *a165
       requestedSubject: МДК 01.01
       requestedSubgroups:
         - "1"
@@ -17960,7 +18108,7 @@ diagnostics:
           sourceRow: 44
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a161
+    source: *a164
     issueFingerprint: 0b147e32470df91ddc92db873df5db3a306422e6a9492de284f9c511d7d86ad9
     issueKey: 65f8cb885b2029a1ea3dcfa7cf29a6127049f9b6b05dd105c8e027da9a16dd15
   - provider: ygk
@@ -18031,7 +18179,7 @@ diagnostics:
           sourceRow: 143
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a125
+    source: *a126
     issueFingerprint: 688e89f3366e40262138ff95f2e61d664411d8189c4eab5058d903ee5e088871
     issueKey: 968b3ece8b62a6704e8fd1fbc0f64cd6b2dc6269c1cafcdec53d289654da5986
   - provider: ygk
@@ -18065,7 +18213,7 @@ diagnostics:
           sourceRow: 45
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a131
+    source: *a132
     issueFingerprint: 3d42ef06bee1b969482b9999fc4c207a766cdc1888864487c23be51ae4870f3a
     issueKey: 636223c9b57c86a55a0ea2356b21d04053013f666bf2780054887643ef044288
   - provider: ygk
@@ -18121,7 +18269,7 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a144
+    source: *a145
     issueFingerprint: 9bacf5bbfe3b4a9167bcb0d769369f2e358e79be8979ad9fff77ae3b6947454b
     issueKey: cafea1253a8604314b3d9b53c97301debac182519e13ecac7aa0de458b96f1dd
   - provider: ygk
@@ -18151,7 +18299,7 @@ diagnostics:
           sourceRow: 197
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a163
+    source: *a166
     issueFingerprint: 56d42f9267eb288e851d9f1bb917609536fa6b17ec05af2381d8b979d25b559a
     issueKey: 0cf313d30260906d9750ca0aa69651f94b72e4370a7301a1771b3dfc55962133
   - provider: ygk
@@ -18175,9 +18323,39 @@ diagnostics:
         - oit_1sem.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a139
+    source: *a140
     issueFingerprint: b0dfec8cb2dd757bc161d458cefc6aa66c0a5b2783e41a5eea26ac4b211b0234
     issueKey: 0dda12d0ee234a04c52775319c4d2f7919fd0275e4aab2fa8bc219447b875fa9
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Исходная дисциплина из замены не совпала с парой базового расписания
+    fingerprint: e1394a1484742d9e060b2a556d4407da9efc4ad073d3938f5a2a2529c2915114
+    sheet: "Замены: Вторая смена"
+    row: 27
+    normalizedGroup: РК1-43
+    rawValue: Ист.изобр.искус Кожешкурт А.В.
+    context:
+      date: 2026-12-09
+      shift: second
+      sourceSha256: 71ec1f331fab3da4015875dadd413037bbf1e216e62a39de1f1eb2d753675ecc
+      lessonNumber: 5
+      type: replace
+      reason: original-not-matched
+      baseGroup: РК1-43
+      baseSourceFiles:
+        - oar.xlsx
+      requestedSubject: УП 01.05
+      candidates:
+        - subject: УП 01.03 Информационные технологии в профессиональной деятельности
+          teacher: Выблова Т.В.
+          room: Б308
+          sourceRow: 318
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    source: *a163
+    issueFingerprint: a46d590605573661c3b58b6c90311bedd48fac606ff4a0532fa7dc7e601069bf
+    issueKey: 7111e9ec4aa61a34cf43c2766c741faabf94eb136c56950ca370ee54818348ab
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
     severity: error
@@ -18207,7 +18385,7 @@ diagnostics:
           sourceRow: 186
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a114
+    source: *a115
     issueFingerprint: 705234f3071d96ac4ae234788d4c7b6b52089b80c0dc21acae86c7f5a197fdd4
     issueKey: 087e827798a6560fe33ebc23fa6ff1cc48c06769e8888261f5e9e85d7a212848
   - provider: ygk
@@ -18237,7 +18415,7 @@ diagnostics:
           sourceRow: 155
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a141
+    source: *a142
     issueFingerprint: 91aa632d618640e1193ed5786353646b9d15cd561ade56661e47c3fd62301ce8
     issueKey: 1a9e00ac68f4485b7c319ed272393c60fc9d617098aa8b63635ae2683375525d
   - provider: ygk
@@ -18269,7 +18447,7 @@ diagnostics:
           sourceRow: 187
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a154
+    source: *a155
     issueFingerprint: 3666ba409abf272fb8885814b49ee146bd0e7b8357c91928c41aa338a79b702d
     issueKey: d732468dd7c28ce1db42c2c582f0bfca1a29f4339b747e664ea0c9c29e45ae29
   - provider: ygk
@@ -18374,7 +18552,7 @@ diagnostics:
           sourceRow: 35
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a164
+    source: *a167
     issueFingerprint: a58cda68daa127a6032544506ad34e4f015de9c0287cfc038146298ec72884e9
     issueKey: d2f4cdc3a16d9f1573d3729b0821830a4540721aacb008dcd19745e00f56f49e
   - provider: ygk
@@ -18406,7 +18584,7 @@ diagnostics:
           sourceRow: 151
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a141
+    source: *a142
     issueFingerprint: 91aa632d618640e1193ed5786353646b9d15cd561ade56661e47c3fd62301ce8
     issueKey: 1a9e00ac68f4485b7c319ed272393c60fc9d617098aa8b63635ae2683375525d
   - provider: ygk
@@ -18440,7 +18618,7 @@ diagnostics:
           sourceRow: 123
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a157
+    source: *a158
     issueFingerprint: 339805bf90e645e53afdf6b828a1eea90c9255f2bf4f767bdde125fb0e02baa8
     issueKey: eeada5232091e61d91293f03fd55d50c4cace6e6d623d14275cc2436ad6761ba
   - provider: ygk
@@ -18481,7 +18659,7 @@ diagnostics:
           sourceRow: 118
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a129
+    source: *a130
     issueFingerprint: 9833291e83624d4cf389c6f734e3c6bd66d0769ca7de99624348c19d6b7b9aac
     issueKey: f1b01c4fe575b5150b9f0d3628ea63ba111ff059b698237b1eac294760bc6770
   - provider: ygk
@@ -18505,7 +18683,7 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a157
+    source: *a158
     issueFingerprint: b0ec268e3e8b27072ddeb364336fb549aef6cfdd18b26476b3597d790d7cfa41
     issueKey: 063ae2b872321e1b944e4a80630a313bb17db641caf854d89164332bcdd419a6
   - provider: ygk
@@ -18529,9 +18707,39 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a146
+    source: *a147
     issueFingerprint: b0adf35cc5e18064585b8fee92347ef5f8b6822ecb9431d0bdb94ed1140db109
     issueKey: 6ba3a06f17fb66c2d6a4a252a3745d5996f019defb159945d9a107d5adac709a
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Исходная дисциплина из замены не совпала с парой базового расписания
+    fingerprint: bb6c82460552a2f3eca4fde99db68621886f6878c5933a16dd50cca45d394453
+    sheet: "Замены: Вторая смена"
+    row: 30
+    normalizedGroup: АР1-41
+    rawValue: 1,2 пгр МДК 01.05 Т5.3 Балина С.А.
+    context:
+      date: 2026-12-09
+      shift: second
+      sourceSha256: 71ec1f331fab3da4015875dadd413037bbf1e216e62a39de1f1eb2d753675ecc
+      lessonNumber: 5
+      type: replace
+      reason: original-not-matched
+      baseGroup: АР1-41
+      baseSourceFiles:
+        - oar.xlsx
+      requestedSubject: Рис. МДК01.01 Осн.эк.
+      candidates:
+        - subject: МДК 01.05 Конструкции зданий и сооружений с элементами статики Т.5.3
+          teacher: Вакансия
+          room: М101
+          sourceRow: 177
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    source: *a163
+    issueFingerprint: a46d590605573661c3b58b6c90311bedd48fac606ff4a0532fa7dc7e601069bf
+    issueKey: 7111e9ec4aa61a34cf43c2766c741faabf94eb136c56950ca370ee54818348ab
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
     severity: error
@@ -18561,7 +18769,7 @@ diagnostics:
           sourceRow: 247
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a165
+    source: *a168
     issueFingerprint: d27d0ef68b05791814f7b7d4752d3ed850437ea1bcc0c76a68289564510b353c
     issueKey: 30aa01429bb5a2106d60766dc3d3bf8f4170bce1eedbfe481bec1d2c935116ff
   - provider: ygk
@@ -18599,7 +18807,7 @@ diagnostics:
           sourceRow: 233
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a166
+    source: *a169
     issueFingerprint: 7014fc1097044240e4c0ca8646444ccfa4544c1041f38aa54224a4f2c34b16e3
     issueKey: 515ce0e47b0f21eea3df461ffa0863fbdfe73015cfa1a63eab9bbb2d86b6d57d
   - provider: ygk
@@ -18629,7 +18837,7 @@ diagnostics:
           sourceRow: 131
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a154
+    source: *a155
     issueFingerprint: 3666ba409abf272fb8885814b49ee146bd0e7b8357c91928c41aa338a79b702d
     issueKey: d732468dd7c28ce1db42c2c582f0bfca1a29f4339b747e664ea0c9c29e45ae29
   - provider: ygk
@@ -18661,7 +18869,7 @@ diagnostics:
           sourceRow: 143
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a167
+    source: *a170
     issueFingerprint: 3f886dd6519cb3a0d617aa536f439c888ddb45a0df9401ed3877f1975ac00951
     issueKey: b8721eb5a2505e30c20cd9cccaf27990c18205ba6a2031654c3ddaa42ac9c1ae
   - provider: ygk
@@ -18685,7 +18893,7 @@ diagnostics:
         - oit_1sem.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a168
+    source: *a171
     issueFingerprint: de69601f98b44cc2b1b8188dcf643feb775d8ca70cdc89138ac0e1a7251db3a5
     issueKey: c550f67597499910a4744d2513ea778c577a36f68874f1acdd6e81d694108b9f
   - provider: ygk
@@ -18719,7 +18927,7 @@ diagnostics:
           sourceRow: 45
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: &a177
+    source: &a180
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 0fba185c6777e0ee850e4e22fb1872e174d9388029e82e4cb937741a47f67850
@@ -18751,9 +18959,33 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a165
+    source: *a168
     issueFingerprint: 16d25a11421e381f372902c7720b356f059e4626e8c68e994161651618401c51
     issueKey: 38ec8928f40f34f391172e929255f3ccc3e988ec890608b2bd5e29e300178a30
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Пара из замены отсутствует в базовом расписании
+    fingerprint: c650e1663f22926446978f5583cc9201aaf688af603c5c73b737112dbac0751c
+    sheet: "Замены: Вторая смена"
+    row: 33
+    normalizedGroup: СТ1-33
+    rawValue: МДК 01.01 Т1.3 пгр 1 Ткачев М.С.
+    context:
+      date: 2026-12-09
+      shift: second
+      sourceSha256: 71ec1f331fab3da4015875dadd413037bbf1e216e62a39de1f1eb2d753675ecc
+      lessonNumber: 3
+      type: replace
+      reason: lesson-not-found
+      baseGroup: СТ1-33
+      baseSourceFiles:
+        - so.xlsx
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    source: *a163
+    issueFingerprint: 5301db7d4680cf8f0ca9216fa004159ffe7c506abd35d1b8c4f4823ad7f95d46
+    issueKey: 347237a73cae74d4975b632bbb1b1641ba55681801e55c23c49cf11f6546dc0c
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
     severity: error
@@ -18783,7 +19015,7 @@ diagnostics:
           sourceRow: 161
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a141
+    source: *a142
     issueFingerprint: 91aa632d618640e1193ed5786353646b9d15cd561ade56661e47c3fd62301ce8
     issueKey: 1a9e00ac68f4485b7c319ed272393c60fc9d617098aa8b63635ae2683375525d
   - provider: ygk
@@ -18815,7 +19047,7 @@ diagnostics:
           sourceRow: 302
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a119
+    source: *a120
     issueFingerprint: 3e2ba6f3481d7de1f0b1c3b95cde6d4b8081369da19c60a41a9d04567a9755da
     issueKey: d2e633ce0f3902ae2385392558a2919f53909e8723a3f751f43edfe0d6feb725
   - provider: ygk
@@ -18839,9 +19071,33 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a154
+    source: *a155
     issueFingerprint: 60bf034a721e46fad3efda17e5aaf190fda50a36b6f63c181430f83bd3e149f9
     issueKey: 40acd5e012bc17acdc203a021b511d81b274f22d74cac4a6f99a0ece802acf8d
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Пара из замены отсутствует в базовом расписании
+    fingerprint: dfe9eec88065a626ed1060cab450d8c16fe23f209d274b125e16929cf3c1173c
+    sheet: "Замены: Вторая смена"
+    row: 35
+    normalizedGroup: СТ1-35
+    rawValue: 1,2 п/гр.МДК 02.01 Лапин И.В
+    context:
+      date: 2026-12-09
+      shift: second
+      sourceSha256: 71ec1f331fab3da4015875dadd413037bbf1e216e62a39de1f1eb2d753675ecc
+      lessonNumber: 3
+      type: replace
+      reason: lesson-not-found
+      baseGroup: СТ1-35
+      baseSourceFiles:
+        - so.xlsx
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    source: *a163
+    issueFingerprint: 5301db7d4680cf8f0ca9216fa004159ffe7c506abd35d1b8c4f4823ad7f95d46
+    issueKey: 347237a73cae74d4975b632bbb1b1641ba55681801e55c23c49cf11f6546dc0c
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
     severity: error
@@ -18871,7 +19127,7 @@ diagnostics:
           sourceRow: 309
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a169
+    source: *a172
     issueFingerprint: fc3da808d74184ffc17523899186158312e93947186254c5d146ca5f782efb5f
     issueKey: 710eaf1be533cff9b97573226498e8436173096592385d3420ddd8bd7ab31e0e
   - provider: ygk
@@ -18906,7 +19162,7 @@ diagnostics:
           sourceRow: 20
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a149
+    source: *a150
     issueFingerprint: 64c29aae06b436a77f18be3ff4f4fc4cba698e496828599f1cd7e25e578b941b
     issueKey: 2f7f67ba351e450920435ac2351f19118d933d8d39f8b7fb02447e3075494475
   - provider: ygk
@@ -18930,7 +19186,7 @@ diagnostics:
         - so.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a149
+    source: *a150
     issueFingerprint: 6b726363ecb40a7f283354a44e30a92b9835b51150c3c87415df69a5acf4660e
     issueKey: 50fbbd2c8af141c679393b74bb0a3b35361b8a2412fc407744a531558e07043b
   - provider: ygk
@@ -18962,7 +19218,7 @@ diagnostics:
           sourceRow: 152
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a170
+    source: *a173
     issueFingerprint: d41ba0dbd9e6c3350b9792a74afa2ef20cb65dc01d3f505e1ebc8925a0c365f1
     issueKey: becd2913a41bfc0e4b88d7de2bb04a1b0054a64d6d3f053fe111d08ef2a42b6c
   - provider: ygk
@@ -18986,7 +19242,7 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a146
+    source: *a147
     issueFingerprint: b0adf35cc5e18064585b8fee92347ef5f8b6822ecb9431d0bdb94ed1140db109
     issueKey: 6ba3a06f17fb66c2d6a4a252a3745d5996f019defb159945d9a107d5adac709a
   - provider: ygk
@@ -19010,7 +19266,7 @@ diagnostics:
         - so.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a171
+    source: *a174
     issueFingerprint: 2bd3250aa684aa83b3780ed6c993c8bd3b2c731855c4a0f911a66e1d9a245888
     issueKey: 2ddd8f8ad92db1432da3fbf5ab87bb4981df3f6297d2d57057f61cc876afc48d
   - provider: ygk
@@ -19046,7 +19302,7 @@ diagnostics:
           sourceRow: 165
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a141
+    source: *a142
     issueFingerprint: 91aa632d618640e1193ed5786353646b9d15cd561ade56661e47c3fd62301ce8
     issueKey: 1a9e00ac68f4485b7c319ed272393c60fc9d617098aa8b63635ae2683375525d
   - provider: ygk
@@ -19144,7 +19400,7 @@ diagnostics:
         - so.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a143
+    source: *a144
     issueFingerprint: 1e34fa8c0fead52dbd0dd6ac59172cd4a1f3dc51a92cf0fb8e81714325090ae2
     issueKey: bcbc8008080cd6ce5de8533325b350b8c23109662c87ce4d1677d9cd6fe4fde2
   - provider: ygk
@@ -19290,7 +19546,7 @@ diagnostics:
           sourceRow: 197
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a139
+    source: *a140
     issueFingerprint: 88a8a2b54ce54cfd2027a02b6a5d8fdddd3bd55aa6d9f3af75e6228e6aaa515c
     issueKey: 1ab20723e6d14ea5d03b775cded8691b51735c106cc02267ae8c0ea39fae867d
   - provider: ygk
@@ -19320,7 +19576,7 @@ diagnostics:
           sourceRow: 46
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a169
+    source: *a172
     issueFingerprint: 8d91143a3ef8bc0f266346a113b1b40c38446356e770ed3bfc07b10e550cdfc9
     issueKey: 3b88e97087a9139c7b2d0b2a9ca8d0643d4b26dabc2ddb6011faab21b2e5f72e
   - provider: ygk
@@ -19344,7 +19600,7 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-    source: *a151
+    source: *a152
     issueFingerprint: 58f463d8f95aa3ee099c029da25a307a2d2589506839b12982a2c708884654c5
     issueKey: 8dcafc85bb7169cd14b045748aadfb11422601c1d615be517dc38e7dd062697f
   - provider: ygk
@@ -19475,7 +19731,7 @@ diagnostics:
       date: 2026-09-16
       shift: first
       sourceSha256: f684e9e4e6165cc847e56143dc211881d9407a3b0a30c1a069c8c22985365261
-    source: *a172
+    source: *a175
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -19544,7 +19800,7 @@ diagnostics:
       date: 2026-11-20
       shift: first
       sourceSha256: 2e1367e66d62bbd54c87ae8dfecb00044ab345577d13d13a3bfd6d970826277b
-    source: *a173
+    source: *a176
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -19801,7 +20057,7 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-    source: &a175
+    source: &a178
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
@@ -19825,7 +20081,7 @@ diagnostics:
       date: 2026-09-24
       shift: second
       sourceSha256: c010be2f64b020fa9d32f1d921acb38625c8a539e424db58d6c571c9d5322602
-    source: &a174
+    source: &a177
       id: https://menu.sttec.yar.ru/timetable/rasp_second.html
       fileName: rasp_second.html
       sha256: c010be2f64b020fa9d32f1d921acb38625c8a539e424db58d6c571c9d5322602
@@ -19851,7 +20107,7 @@ diagnostics:
       date: 2026-12-07
       shift: second
       sourceSha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
-    source: *a142
+    source: *a143
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -19868,7 +20124,7 @@ diagnostics:
       date: 2026-09-25
       shift: second
       sourceSha256: 9e74f25192488022d0e36efd9da130eb35f2fc43277c5635834f26156a0de44a
-    source: *a125
+    source: *a126
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -19885,7 +20141,7 @@ diagnostics:
       date: 2026-09-24
       shift: second
       sourceSha256: c010be2f64b020fa9d32f1d921acb38625c8a539e424db58d6c571c9d5322602
-    source: *a174
+    source: *a177
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -19902,7 +20158,7 @@ diagnostics:
       date: 2026-11-13
       shift: second
       sourceSha256: c7abee761bcf3d50de1b0a22c3af655f662af7d6e6909584d900bf641433d0be
-    source: *a161
+    source: *a164
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -19919,7 +20175,7 @@ diagnostics:
       date: 2026-09-21
       shift: second
       sourceSha256: 00b920491dafb9e694e89d8c0fb73c67d502fdb0a16cace4006b21219f372027
-    source: *a151
+    source: *a152
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -19936,7 +20192,7 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-    source: *a175
+    source: *a178
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -19953,7 +20209,7 @@ diagnostics:
       date: 2026-09-23
       shift: second
       sourceSha256: de5024a8471bcc89243463615c019b8cbbdabecab5607001203f66bb38ddc4b4
-    source: *a176
+    source: *a179
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -19970,7 +20226,7 @@ diagnostics:
       date: 2026-09-25
       shift: second
       sourceSha256: 9e74f25192488022d0e36efd9da130eb35f2fc43277c5635834f26156a0de44a
-    source: *a125
+    source: *a126
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -19987,7 +20243,7 @@ diagnostics:
       date: 2026-09-24
       shift: second
       sourceSha256: c010be2f64b020fa9d32f1d921acb38625c8a539e424db58d6c571c9d5322602
-    source: *a174
+    source: *a177
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20004,7 +20260,7 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-    source: *a175
+    source: *a178
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20021,7 +20277,7 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-    source: *a175
+    source: *a178
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20038,7 +20294,7 @@ diagnostics:
       date: 2026-09-23
       shift: second
       sourceSha256: de5024a8471bcc89243463615c019b8cbbdabecab5607001203f66bb38ddc4b4
-    source: *a176
+    source: *a179
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20055,7 +20311,7 @@ diagnostics:
       date: 2026-09-21
       shift: second
       sourceSha256: 00b920491dafb9e694e89d8c0fb73c67d502fdb0a16cace4006b21219f372027
-    source: *a151
+    source: *a152
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20072,7 +20328,7 @@ diagnostics:
       date: 2026-09-21
       shift: second
       sourceSha256: 00b920491dafb9e694e89d8c0fb73c67d502fdb0a16cace4006b21219f372027
-    source: *a151
+    source: *a152
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20088,7 +20344,7 @@ diagnostics:
       date: 2026-10-10
       shift: second
       sourceSha256: 0fba185c6777e0ee850e4e22fb1872e174d9388029e82e4cb937741a47f67850
-    source: *a177
+    source: *a180
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20104,7 +20360,7 @@ diagnostics:
       date: 2026-10-10
       shift: second
       sourceSha256: 0fba185c6777e0ee850e4e22fb1872e174d9388029e82e4cb937741a47f67850
-    source: *a177
+    source: *a180
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20172,7 +20428,7 @@ diagnostics:
       date: 2026-09-16
       shift: first
       sourceSha256: f684e9e4e6165cc847e56143dc211881d9407a3b0a30c1a069c8c22985365261
-    source: *a172
+    source: *a175
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20279,7 +20535,7 @@ diagnostics:
       date: 2026-11-20
       shift: first
       sourceSha256: 2e1367e66d62bbd54c87ae8dfecb00044ab345577d13d13a3bfd6d970826277b
-    source: *a173
+    source: *a176
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20546,7 +20802,7 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-    source: *a175
+    source: *a178
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20563,7 +20819,7 @@ diagnostics:
       date: 2026-09-24
       shift: second
       sourceSha256: c010be2f64b020fa9d32f1d921acb38625c8a539e424db58d6c571c9d5322602
-    source: *a174
+    source: *a177
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20581,7 +20837,7 @@ diagnostics:
       date: 2026-09-24
       shift: second
       sourceSha256: c010be2f64b020fa9d32f1d921acb38625c8a539e424db58d6c571c9d5322602
-    source: *a174
+    source: *a177
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20599,7 +20855,7 @@ diagnostics:
       date: 2026-09-25
       shift: second
       sourceSha256: 9e74f25192488022d0e36efd9da130eb35f2fc43277c5635834f26156a0de44a
-    source: *a125
+    source: *a126
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20617,7 +20873,7 @@ diagnostics:
       date: 2026-11-13
       shift: second
       sourceSha256: c7abee761bcf3d50de1b0a22c3af655f662af7d6e6909584d900bf641433d0be
-    source: *a161
+    source: *a164
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20635,7 +20891,7 @@ diagnostics:
       date: 2026-09-21
       shift: second
       sourceSha256: 00b920491dafb9e694e89d8c0fb73c67d502fdb0a16cace4006b21219f372027
-    source: *a151
+    source: *a152
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20653,7 +20909,7 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-    source: *a175
+    source: *a178
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20671,7 +20927,7 @@ diagnostics:
       date: 2026-09-23
       shift: second
       sourceSha256: de5024a8471bcc89243463615c019b8cbbdabecab5607001203f66bb38ddc4b4
-    source: *a176
+    source: *a179
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20689,7 +20945,7 @@ diagnostics:
       date: 2026-09-25
       shift: second
       sourceSha256: 9e74f25192488022d0e36efd9da130eb35f2fc43277c5635834f26156a0de44a
-    source: *a125
+    source: *a126
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20707,7 +20963,7 @@ diagnostics:
       date: 2026-09-24
       shift: second
       sourceSha256: c010be2f64b020fa9d32f1d921acb38625c8a539e424db58d6c571c9d5322602
-    source: *a174
+    source: *a177
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20725,7 +20981,7 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-    source: *a175
+    source: *a178
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20743,7 +20999,7 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-    source: *a175
+    source: *a178
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20761,7 +21017,7 @@ diagnostics:
       date: 2026-09-23
       shift: second
       sourceSha256: de5024a8471bcc89243463615c019b8cbbdabecab5607001203f66bb38ddc4b4
-    source: *a176
+    source: *a179
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20779,7 +21035,7 @@ diagnostics:
       date: 2026-09-21
       shift: second
       sourceSha256: 00b920491dafb9e694e89d8c0fb73c67d502fdb0a16cace4006b21219f372027
-    source: *a151
+    source: *a152
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20797,7 +21053,7 @@ diagnostics:
       date: 2026-09-21
       shift: second
       sourceSha256: 00b920491dafb9e694e89d8c0fb73c67d502fdb0a16cace4006b21219f372027
-    source: *a151
+    source: *a152
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20814,7 +21070,7 @@ diagnostics:
       date: 2026-10-10
       shift: second
       sourceSha256: 0fba185c6777e0ee850e4e22fb1872e174d9388029e82e4cb937741a47f67850
-    source: *a177
+    source: *a180
     issueFingerprint: null
     issueKey: null
   - provider: ygk
@@ -20831,7 +21087,7 @@ diagnostics:
       date: 2026-10-10
       shift: second
       sourceSha256: 0fba185c6777e0ee850e4e22fb1872e174d9388029e82e4cb937741a47f67850
-    source: *a177
+    source: *a180
     issueFingerprint: null
     issueKey: null
 issues:
@@ -21735,6 +21991,74 @@ issues:
       | Замены: Первая смена | 38 | — | ТТ1-21 | 2 | replace | 1,2 п/гр. Яковлева Е.Н. | {{raw-source:replacements:rasp_first.html}} | {{group-yaml:base:%D0%A2%D0%A21-21}} | {{group-yaml:actual:%D0%A2%D0%A21-21}} | {{raw-source:schedule:oeis.xlsx}} |
       | Замены: Первая смена | 48 | — | ЗМ1-31 | 2 | cancel | снято | {{raw-source:replacements:rasp_first.html}} | {{group-yaml:base:%D0%97%D0%9C1-31}} | {{group-yaml:actual:%D0%97%D0%9C1-31}} | {{raw-source:schedule:oeis.xlsx}} |
       | Замены: Первая смена | 89 | — | 21 МОНТ | 3 | replace | Ефимова А.С. | {{raw-source:replacements:rasp_first.html}} | {{group-yaml:base:21%20%D0%9C%D0%9E%D0%9D%D0%A2}} | {{group-yaml:actual:21%20%D0%9C%D0%9E%D0%9D%D0%A2}} | {{raw-source:schedule:ort.xlsx}} |
+  - key: 6c7e65680c804adc4e8a5f7c651ddc3cf3815ae486c9503db7ce7726f6851a2b
+    familyKey: e1cbf002d4e223371a687b41006e66818b6cb4854be059401830b3b20efbde98
+    fingerprint: 5c76298d3df373ae88d6b05b64b6d1e56489c454d8e9118add1d94f9211b35ab
+    scope: actual
+    lifecycle: dated
+    observedDate: 2026-12-09
+    title: "[schedule][actual][error] UNRESOLVED_REPLACEMENT / original-not-matched
+      — 2026-12-09, первая смена"
+    labels:
+      - area:resolver
+      - diagnostic:error
+      - diagnostic:unresolved-replacement
+      - reason:original-not-matched
+      - schedule-diagnostic
+      - scope:actual
+      - shift:first
+    occurrenceCount: 2
+    observationKeys:
+      - 12cbd276a9b80e13f38b347712c45b82ebab3b0b09e42711dc888f0acb8a0880
+      - 75ab771f73256954567c436de75730efc058403000fb971f276593b84462d833
+    evidence:
+      diagnosticsJsonPath: actual/90-diagnostics.json
+      diagnosticsYamlPath: actual/90-diagnostics.yaml
+      jsonPath: actual/91-issue-evidence/6c7e65680c804adc4e8a5f7c651ddc3cf3815ae486c9503db7ce7726f6851a2b.json
+      yamlPath: actual/91-issue-evidence/6c7e65680c804adc4e8a5f7c651ddc3cf3815ae486c9503db7ce7726f6851a2b.yaml
+    body: |
+      <!-- parser-issue-key: 6c7e65680c804adc4e8a5f7c651ddc3cf3815ae486c9503db7ce7726f6851a2b -->
+      <!-- diagnostic-family-key: e1cbf002d4e223371a687b41006e66818b6cb4854be059401830b3b20efbde98 -->
+      <!-- diagnostic-lifecycle: dated -->
+      <!-- diagnostic-observation-keys: 12cbd276a9b80e13f38b347712c45b82ebab3b0b09e42711dc888f0acb8a0880,75ab771f73256954567c436de75730efc058403000fb971f276593b84462d833 -->
+      <!-- parser-fingerprint: 5c76298d3df373ae88d6b05b64b6d1e56489c454d8e9118add1d94f9211b35ab -->
+
+      ## Причина
+
+      Исходная дисциплина из замены не совпала с парой базового расписания
+
+      ## Классификация
+
+      | Поле | Значение |
+      | --- | --- |
+      | Уровень | error |
+      | Код | UNRESOLVED_REPLACEMENT |
+      | Причина | original-not-matched |
+      | Дата замен | 2026-12-09 |
+      | Смена | первая смена |
+      | Строк в Issue | 2 |
+
+      ## Источник
+
+      | Поле | Значение |
+      | --- | --- |
+      | Файл | rasp_first.html |
+      | URL | https://menu.sttec.yar.ru/timetable/rasp_first.html |
+      | SHA-256 | 0628b6733aeb37fb67bdbdc5a8711e37964c2bc13ce5b5f7dc073ef4b9976b8d |
+      | Изменён на сайте | 08.12.2026, 15:44 МСК |
+      | Снимок впервые получен | 09.12.2026, 00:18 МСК |
+      | Уровень | error |
+      | Код | UNRESOLVED_REPLACEMENT |
+
+      ## Затронутые ячейки
+
+      Каждая ссылка закреплена за revision data из Issue. Живая страница сайта может
+      успеть измениться после получения снимка.
+
+      | Лист | Строка | Колонка | Группа | Пара | Тип | Исходное значение | Снимок источника | Base YAML | Actual YAML | Исходный XLSX |
+      | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+      | Замены: Первая смена | 4 | — | ИС1-23 | 1 | replace | /пр. Гудкова А.Л.Кувшинова В.А | {{raw-source:replacements:rasp_first.html}} | {{group-yaml:base:%D0%98%D0%A11-23}} | {{group-yaml:actual:%D0%98%D0%A11-23}} | {{raw-source:schedule:oit_1sem.xlsx}} |
+      | Замены: Первая смена | 94 | — | 7 МРТ | 1 | replace | Осн.фин.гр Матвеичева О.В. | {{raw-source:replacements:rasp_first.html}} | {{group-yaml:base:7%20%D0%9C%D0%A0%D0%A2}} | {{group-yaml:actual:7%20%D0%9C%D0%A0%D0%A2}} | {{raw-source:schedule:ort.xlsx}} |
   - key: 47ba5311691edcd5d3a96de4ae7dde023c38b23a1f5e481b8b6aafe9f901f79f
     familyKey: 61440fb97664366596a233bb6fecd34846b841f9066805ad446f7198e2d553a0
     fingerprint: 0ff8b277eafa8535b39bec018d04da797d5b618997d7e35889453b0749eaf572
@@ -34741,6 +35065,114 @@ issues:
       | Замены: Первая смена | 83 | — | 6 ИКС | 1 | unknown | — | {{raw-source:replacements:rasp_first.html}} | {{group-yaml:base:6%20%D0%98%D0%9A%D0%A1}} | {{group-yaml:actual:6%20%D0%98%D0%9A%D0%A1}} | {{raw-source:schedule:ort.xlsx}} |
       | Замены: Первая смена | 83 | — | 6 ИКС | 2 | unknown | — | {{raw-source:replacements:rasp_first.html}} | {{group-yaml:base:6%20%D0%98%D0%9A%D0%A1}} | {{group-yaml:actual:6%20%D0%98%D0%9A%D0%A1}} | {{raw-source:schedule:ort.xlsx}} |
       | Замены: Первая смена | 83 | — | 6 ИКС | 0 | unknown | — | {{raw-source:replacements:rasp_first.html}} | {{group-yaml:base:6%20%D0%98%D0%9A%D0%A1}} | {{group-yaml:actual:6%20%D0%98%D0%9A%D0%A1}} | {{raw-source:schedule:ort.xlsx}} |
+  - key: dba6fdc8756b7e65c85b2a5cf5b22cd3d01bc2085f832bd0a7c03d5fcecac5a6
+    familyKey: ae82fa9b0d53c279e8c9c03fe185dc2a5840472e9c92a852dbf0f7c335059760
+    fingerprint: 1ccd33852ffee503967b7c6449519c6c56a7da90cd0e185f8ac6a1a21a0003be
+    scope: actual
+    lifecycle: dated
+    observedDate: 2026-12-09
+    title: "[schedule][actual][error] UNRESOLVED_REPLACEMENT / lesson-not-found —
+      2026-12-09, первая смена"
+    labels:
+      - area:resolver
+      - diagnostic:error
+      - diagnostic:unresolved-replacement
+      - reason:lesson-not-found
+      - schedule-diagnostic
+      - scope:actual
+      - shift:first
+    occurrenceCount: 1
+    observationKeys:
+      - cfbe2cead7b8fce82bfb6f627bea513f4d97968bce672d679a8bb3cb77c7ea1c
+    evidence:
+      diagnosticsJsonPath: actual/90-diagnostics.json
+      diagnosticsYamlPath: actual/90-diagnostics.yaml
+      jsonPath: actual/91-issue-evidence/dba6fdc8756b7e65c85b2a5cf5b22cd3d01bc2085f832bd0a7c03d5fcecac5a6.json
+      yamlPath: actual/91-issue-evidence/dba6fdc8756b7e65c85b2a5cf5b22cd3d01bc2085f832bd0a7c03d5fcecac5a6.yaml
+    body: >
+      <!-- parser-issue-key:
+      dba6fdc8756b7e65c85b2a5cf5b22cd3d01bc2085f832bd0a7c03d5fcecac5a6 -->
+
+      <!-- diagnostic-family-key:
+      ae82fa9b0d53c279e8c9c03fe185dc2a5840472e9c92a852dbf0f7c335059760 -->
+
+      <!-- diagnostic-lifecycle: dated -->
+
+      <!-- diagnostic-observation-keys:
+      cfbe2cead7b8fce82bfb6f627bea513f4d97968bce672d679a8bb3cb77c7ea1c -->
+
+      <!-- parser-fingerprint:
+      1ccd33852ffee503967b7c6449519c6c56a7da90cd0e185f8ac6a1a21a0003be -->
+
+
+      ## Причина
+
+
+      Пара из замены отсутствует в базовом расписании
+
+
+      ## Классификация
+
+
+      | Поле | Значение |
+
+      | --- | --- |
+
+      | Уровень | error |
+
+      | Код | UNRESOLVED_REPLACEMENT |
+
+      | Причина | lesson-not-found |
+
+      | Дата замен | 2026-12-09 |
+
+      | Смена | первая смена |
+
+      | Строк в Issue | 1 |
+
+
+      ## Источник
+
+
+      | Поле | Значение |
+
+      | --- | --- |
+
+      | Файл | rasp_first.html |
+
+      | URL | https://menu.sttec.yar.ru/timetable/rasp_first.html |
+
+      | SHA-256 |
+      0628b6733aeb37fb67bdbdc5a8711e37964c2bc13ce5b5f7dc073ef4b9976b8d |
+
+      | Изменён на сайте | 08.12.2026, 15:44 МСК |
+
+      | Снимок впервые получен | 09.12.2026, 00:18 МСК |
+
+      | Уровень | error |
+
+      | Код | UNRESOLVED_REPLACEMENT |
+
+
+      ## Затронутые ячейки
+
+
+      Каждая ссылка закреплена за revision data из Issue. Живая страница сайта
+      может
+
+      успеть измениться после получения снимка.
+
+
+      | Лист | Строка | Колонка | Группа | Пара | Тип | Исходное значение |
+      Снимок источника | Base YAML | Actual YAML | Исходный XLSX |
+
+      | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+      | Замены: Первая смена | 86 | — | 1 БПЛА | 3 | replace | Осн.аэродин.
+      Дидковская Ю.В | {{raw-source:replacements:rasp_first.html}} |
+      {{group-yaml:base:1%20%D0%91%D0%9F%D0%9B%D0%90}} |
+      {{group-yaml:actual:1%20%D0%91%D0%9F%D0%9B%D0%90}} |
+      {{raw-source:schedule:ort.xlsx}} |
   - key: 3a6515733006632fb66879aa15a9c7eff7426b98d4c390e60a88ad5c2669bc5c
     familyKey: 9624e629ef17eb2cb330e66741c70d8c8a99fad485436a74b9ea503ad77de6c9
     fingerprint: c4794cb1bf814edaa3103c705ae4536ce6da782a29a741b1671fcdfe713b5edc
@@ -41873,6 +42305,78 @@ issues:
       | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
       | Замены: Вторая смена | 24 | — | ИС1-43 | 6 | replace | МДК 05.03 Васильченко М.О.Королева П.Д. | {{raw-source:replacements:rasp_second.html}} | {{group-yaml:base:%D0%98%D0%A11-43}} | {{group-yaml:actual:%D0%98%D0%A11-43}} | {{raw-source:schedule:oit_1sem.xlsx}} |
       | Замены: Вторая смена | 30 | — | АР1-41 | 3 | replace | МДК 02.02 Хухарева Н.Е. | {{raw-source:replacements:rasp_second.html}} | {{group-yaml:base:%D0%90%D0%A01-41}} | {{group-yaml:actual:%D0%90%D0%A01-41}} | {{raw-source:schedule:oar.xlsx}} |
+  - key: 347237a73cae74d4975b632bbb1b1641ba55681801e55c23c49cf11f6546dc0c
+    familyKey: 60677c647160c656cbb22f363be49288251f43770c82441bf08ca0564b7f37d1
+    fingerprint: 5301db7d4680cf8f0ca9216fa004159ffe7c506abd35d1b8c4f4823ad7f95d46
+    scope: actual
+    lifecycle: dated
+    observedDate: 2026-12-09
+    title: "[schedule][actual][error] UNRESOLVED_REPLACEMENT / lesson-not-found —
+      2026-12-09, вторая смена"
+    labels:
+      - area:resolver
+      - diagnostic:error
+      - diagnostic:unresolved-replacement
+      - reason:lesson-not-found
+      - schedule-diagnostic
+      - scope:actual
+      - shift:second
+    occurrenceCount: 4
+    observationKeys:
+      - 582b0f21e18b9eb39d0c6cdb6274de7c563e6d592e7924d94520648290e241f3
+      - 83bfdd1b79d5c74fde66d9bd45e183657347c479f02bee4b8ca983b7acfc66fa
+      - 8bbb71e62d44d7353864befac2e98d50d2f8e232b22ff3d4305aba0a1034b7d7
+      - c5acb3f4e2cd92c77a4bbe82c15c84e3fdaf85124686a56eac7aaf31eeaabf96
+    evidence:
+      diagnosticsJsonPath: actual/90-diagnostics.json
+      diagnosticsYamlPath: actual/90-diagnostics.yaml
+      jsonPath: actual/91-issue-evidence/347237a73cae74d4975b632bbb1b1641ba55681801e55c23c49cf11f6546dc0c.json
+      yamlPath: actual/91-issue-evidence/347237a73cae74d4975b632bbb1b1641ba55681801e55c23c49cf11f6546dc0c.yaml
+    body: |
+      <!-- parser-issue-key: 347237a73cae74d4975b632bbb1b1641ba55681801e55c23c49cf11f6546dc0c -->
+      <!-- diagnostic-family-key: 60677c647160c656cbb22f363be49288251f43770c82441bf08ca0564b7f37d1 -->
+      <!-- diagnostic-lifecycle: dated -->
+      <!-- diagnostic-observation-keys: 582b0f21e18b9eb39d0c6cdb6274de7c563e6d592e7924d94520648290e241f3,83bfdd1b79d5c74fde66d9bd45e183657347c479f02bee4b8ca983b7acfc66fa,8bbb71e62d44d7353864befac2e98d50d2f8e232b22ff3d4305aba0a1034b7d7,c5acb3f4e2cd92c77a4bbe82c15c84e3fdaf85124686a56eac7aaf31eeaabf96 -->
+      <!-- parser-fingerprint: 5301db7d4680cf8f0ca9216fa004159ffe7c506abd35d1b8c4f4823ad7f95d46 -->
+
+      ## Причина
+
+      Пара из замены отсутствует в базовом расписании
+
+      ## Классификация
+
+      | Поле | Значение |
+      | --- | --- |
+      | Уровень | error |
+      | Код | UNRESOLVED_REPLACEMENT |
+      | Причина | lesson-not-found |
+      | Дата замен | 2026-12-09 |
+      | Смена | вторая смена |
+      | Строк в Issue | 4 |
+
+      ## Источник
+
+      | Поле | Значение |
+      | --- | --- |
+      | Файл | rasp_second.html |
+      | URL | https://menu.sttec.yar.ru/timetable/rasp_second.html |
+      | SHA-256 | 71ec1f331fab3da4015875dadd413037bbf1e216e62a39de1f1eb2d753675ecc |
+      | Изменён на сайте | 08.12.2026, 15:24 МСК |
+      | Снимок впервые получен | 09.12.2026, 00:18 МСК |
+      | Уровень | error |
+      | Код | UNRESOLVED_REPLACEMENT |
+
+      ## Затронутые ячейки
+
+      Каждая ссылка закреплена за revision data из Issue. Живая страница сайта может
+      успеть измениться после получения снимка.
+
+      | Лист | Строка | Колонка | Группа | Пара | Тип | Исходное значение | Снимок источника | Base YAML | Actual YAML | Исходный XLSX |
+      | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+      | Замены: Вторая смена | 25 | — | АР1-42 | 3 | replace | МДК 01.05 Т5.3 Балина С.А. | {{raw-source:replacements:rasp_second.html}} | {{group-yaml:base:%D0%90%D0%A01-42}} | {{group-yaml:actual:%D0%90%D0%A01-42}} | {{raw-source:schedule:oar.xlsx}} |
+      | Замены: Вторая смена | 25 | — | АР1-42 | 2 | replace | МДК 01.05 Т5.3 Балина С.А. | {{raw-source:replacements:rasp_second.html}} | {{group-yaml:base:%D0%90%D0%A01-42}} | {{group-yaml:actual:%D0%90%D0%A01-42}} | {{raw-source:schedule:oar.xlsx}} |
+      | Замены: Вторая смена | 33 | — | СТ1-33 | 3 | replace | МДК 01.01 Т1.3 пгр 1 Ткачев М.С. | {{raw-source:replacements:rasp_second.html}} | {{group-yaml:base:%D0%A1%D0%A21-33}} | {{group-yaml:actual:%D0%A1%D0%A21-33}} | {{raw-source:schedule:so.xlsx}} |
+      | Замены: Вторая смена | 35 | — | СТ1-35 | 3 | replace | 1,2 п/гр.МДК 02.01 Лапин И.В | {{raw-source:replacements:rasp_second.html}} | {{group-yaml:base:%D0%A1%D0%A21-35}} | {{group-yaml:actual:%D0%A1%D0%A21-35}} | {{raw-source:schedule:so.xlsx}} |
   - key: 1ab614e4cfd1aaa21c9286276ddefaa1980d1ef9490bb82e6ed20227fecbb8e0
     familyKey: 8df26aa47f13c6f1e74a2880727a17ee727e8b9586745f9c186d23dcb68f2157
     fingerprint: 1682d4dae1070051385b49b5d16d8d13b52a79720aea5cc80460cf3c397b878d
@@ -42953,6 +43457,74 @@ issues:
       {{group-yaml:base:%D0%98%D0%A11-33}} |
       {{group-yaml:actual:%D0%98%D0%A11-33}} |
       {{raw-source:schedule:oit_1sem.xlsx}} |
+  - key: 7111e9ec4aa61a34cf43c2766c741faabf94eb136c56950ca370ee54818348ab
+    familyKey: 701a65b1dc346f55717a1457f434bc4642eefbf2a72652c44d9da05c4dc4a7e1
+    fingerprint: a46d590605573661c3b58b6c90311bedd48fac606ff4a0532fa7dc7e601069bf
+    scope: actual
+    lifecycle: dated
+    observedDate: 2026-12-09
+    title: "[schedule][actual][error] UNRESOLVED_REPLACEMENT / original-not-matched
+      — 2026-12-09, вторая смена"
+    labels:
+      - area:resolver
+      - diagnostic:error
+      - diagnostic:unresolved-replacement
+      - reason:original-not-matched
+      - schedule-diagnostic
+      - scope:actual
+      - shift:second
+    occurrenceCount: 2
+    observationKeys:
+      - 7ab09b51d7c920016c690d9b81613836676192be6c8e24da98c8d648e92b175a
+      - 88de89007c2496b872b78e41e0152b11db51bf8468f2990b9e91a2db1a498ad0
+    evidence:
+      diagnosticsJsonPath: actual/90-diagnostics.json
+      diagnosticsYamlPath: actual/90-diagnostics.yaml
+      jsonPath: actual/91-issue-evidence/7111e9ec4aa61a34cf43c2766c741faabf94eb136c56950ca370ee54818348ab.json
+      yamlPath: actual/91-issue-evidence/7111e9ec4aa61a34cf43c2766c741faabf94eb136c56950ca370ee54818348ab.yaml
+    body: |
+      <!-- parser-issue-key: 7111e9ec4aa61a34cf43c2766c741faabf94eb136c56950ca370ee54818348ab -->
+      <!-- diagnostic-family-key: 701a65b1dc346f55717a1457f434bc4642eefbf2a72652c44d9da05c4dc4a7e1 -->
+      <!-- diagnostic-lifecycle: dated -->
+      <!-- diagnostic-observation-keys: 7ab09b51d7c920016c690d9b81613836676192be6c8e24da98c8d648e92b175a,88de89007c2496b872b78e41e0152b11db51bf8468f2990b9e91a2db1a498ad0 -->
+      <!-- parser-fingerprint: a46d590605573661c3b58b6c90311bedd48fac606ff4a0532fa7dc7e601069bf -->
+
+      ## Причина
+
+      Исходная дисциплина из замены не совпала с парой базового расписания
+
+      ## Классификация
+
+      | Поле | Значение |
+      | --- | --- |
+      | Уровень | error |
+      | Код | UNRESOLVED_REPLACEMENT |
+      | Причина | original-not-matched |
+      | Дата замен | 2026-12-09 |
+      | Смена | вторая смена |
+      | Строк в Issue | 2 |
+
+      ## Источник
+
+      | Поле | Значение |
+      | --- | --- |
+      | Файл | rasp_second.html |
+      | URL | https://menu.sttec.yar.ru/timetable/rasp_second.html |
+      | SHA-256 | 71ec1f331fab3da4015875dadd413037bbf1e216e62a39de1f1eb2d753675ecc |
+      | Изменён на сайте | 08.12.2026, 15:24 МСК |
+      | Снимок впервые получен | 09.12.2026, 00:18 МСК |
+      | Уровень | error |
+      | Код | UNRESOLVED_REPLACEMENT |
+
+      ## Затронутые ячейки
+
+      Каждая ссылка закреплена за revision data из Issue. Живая страница сайта может
+      успеть измениться после получения снимка.
+
+      | Лист | Строка | Колонка | Группа | Пара | Тип | Исходное значение | Снимок источника | Base YAML | Actual YAML | Исходный XLSX |
+      | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+      | Замены: Вторая смена | 27 | — | РК1-43 | 5 | replace | Ист.изобр.искус Кожешкурт А.В. | {{raw-source:replacements:rasp_second.html}} | {{group-yaml:base:%D0%A0%D0%9A1-43}} | {{group-yaml:actual:%D0%A0%D0%9A1-43}} | {{raw-source:schedule:oar.xlsx}} |
+      | Замены: Вторая смена | 30 | — | АР1-41 | 5 | replace | 1,2 пгр МДК 01.05 Т5.3 Балина С.А. | {{raw-source:replacements:rasp_second.html}} | {{group-yaml:base:%D0%90%D0%A01-41}} | {{group-yaml:actual:%D0%90%D0%A01-41}} | {{raw-source:schedule:oar.xlsx}} |
   - key: 4954b8f45bd99573b32f1d0e0da812bd7b70072fa7d5e01625b27817561cdc02
     familyKey: be2664712ef355b1232bb48d6d1ecc1551130f12df7a67ea1d64985c3c9425ae
     fingerprint: e6e308fd573e06419469c284fa79b37859d2f9f8e078e571ddd6478d9911f1f2
