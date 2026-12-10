@@ -3313,7 +3313,7 @@ dates:
         day: Среда
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3363,8 +3363,76 @@ dates:
               rawReplacement: Математика Соколова Е.В
               rawRoom: к.39
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-10
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 0d179b19a726b3b22d6fb152aa583dcac52cc852ab00fb2282075788e6f4e2f7
     replacements:
       - *a95
       - *a96
+  2026-12-10:
+    date: 2026-12-10
+    day: Четверг
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-10
+        day: Четверг
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 0d179b19a726b3b22d6fb152aa583dcac52cc852ab00fb2282075788e6f4e2f7
+          fetchedAt: 2026-12-10T00:01:21.842Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b19567c-635f"
+          lastModified: Wed, 09 Dec 2026 13:24:12 GMT
+        replacements:
+          - &a97
+            date: 2026-12-10
+            group: 20 МОНТ
+            lessonNumbers:
+              - 0
+              - 1
+              - 2
+            type: replace
+            original:
+              raw: Матем. МДК01.02 МДК02.01
+            replacement:
+              raw: Математика Соколова Е.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 96
+              rawGroupName: 20 МОНТ
+              rawLessonNumbers: 0-2
+              rawOriginal: Матем. МДК01.02 МДК02.01
+              rawReplacement: Математика Соколова Е.В.
+              rawRoom: ДОТ
+          - &a98
+            date: 2026-12-10
+            group: 20 МОНТ
+            lessonNumbers:
+              - 3
+            type: cancel
+            original:
+              raw: УП03
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 97
+              rawGroupName: 20 МОНТ
+              rawLessonNumbers: "3"
+              rawOriginal: УП03
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a97
+      - *a98
 diagnostics: []
-semanticHash: 7803ba4f95dae5a4acb057e611b870799e2b559881328e5542b1eefd9c9a4aa9
+semanticHash: 438fd21c45f9557164e89e5645c272a9d3cb3abcc083acae04587db991ae23a7

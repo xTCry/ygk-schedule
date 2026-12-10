@@ -5300,7 +5300,7 @@ dates:
         day: Среда
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -5334,7 +5334,93 @@ dates:
               rawReplacement: 1,2 п/гр.МДК 02.01 Лапин И.В
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-10
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 5fccbd7322ab9724c607f06ed3789a992cfd9bfcf54eaaba2cb4d600ad52c239
     replacements:
       - *a161
+  2026-12-10:
+    date: 2026-12-10
+    day: Четверг
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-10
+        day: Четверг
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 5fccbd7322ab9724c607f06ed3789a992cfd9bfcf54eaaba2cb4d600ad52c239
+          fetchedAt: 2026-12-10T00:01:21.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b195514-2887"
+          lastModified: Wed, 09 Dec 2026 13:18:12 GMT
+        replacements:
+          - &a162
+            date: 2026-12-10
+            group: СТ1-35
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: Осн.философии Утешев В.В
+              room: Б401
+            source:
+              shift: second
+              row: 38
+              rawGroupName: СТ1-35
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: Осн.философии Утешев В.В
+              rawRoom: Б401
+          - &a163
+            date: 2026-12-10
+            group: СТ1-35
+            lessonNumbers:
+              - 4
+              - 5
+            type: replace
+            original:
+              raw: Инф.тех.МДК 01.01
+            replacement:
+              raw: Инф. системы /теор Краснянская Е.В.
+              room: Б202,Б305
+            source:
+              shift: second
+              row: 36
+              rawGroupName: СТ1-35
+              rawLessonNumbers: 4,5
+              rawOriginal: Инф.тех.МДК 01.01
+              rawReplacement: Инф. системы /теор Краснянская Е.В.
+              rawRoom: Б202,Б305
+          - &a164
+            date: 2026-12-10
+            group: СТ1-35
+            lessonNumbers:
+              - 6
+            type: cancel
+            original:
+              raw: Осн.элект. МДК 01.01
+            replacement:
+              raw: Снято
+            source:
+              shift: second
+              row: 37
+              rawGroupName: СТ1-35
+              rawLessonNumbers: "6"
+              rawOriginal: Осн.элект. МДК 01.01
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a162
+      - *a163
+      - *a164
 diagnostics: []
-semanticHash: 697c16920481272379378335f9a8f88c005700375369f715f19f921d7b8f43dc
+semanticHash: b9817edd74a5140306320231707cf573124b225330cc28570f306a8dbb2cb857

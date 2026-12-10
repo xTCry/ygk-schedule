@@ -3984,7 +3984,7 @@ dates:
         day: Среда
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -4032,9 +4032,55 @@ dates:
               rawReplacement: 1,2 пгр МДК 01.02 Выблова Т.В
               rawRoom: Б302
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-10
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 5fccbd7322ab9724c607f06ed3789a992cfd9bfcf54eaaba2cb4d600ad52c239
     replacements:
       - *a115
       - *a116
+  2026-12-10:
+    date: 2026-12-10
+    day: Четверг
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-10
+        day: Четверг
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 5fccbd7322ab9724c607f06ed3789a992cfd9bfcf54eaaba2cb4d600ad52c239
+          fetchedAt: 2026-12-10T00:01:21.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b195514-2887"
+          lastModified: Wed, 09 Dec 2026 13:18:12 GMT
+        replacements:
+          - &a117
+            date: 2026-12-10
+            group: ДИ1-43
+            lessonNumbers:
+              - 4
+            type: add
+            original: null
+            replacement:
+              raw: 1,2 п/гр.МДК 01.02 Выблова Т.В.
+              room: Б308
+            source:
+              shift: second
+              row: 26
+              rawGroupName: ДИ1-43
+              rawLessonNumbers: "4"
+              rawOriginal: ""
+              rawReplacement: 1,2 п/гр.МДК 01.02 Выблова Т.В.
+              rawRoom: Б308
+        diagnostics: []
+    replacements:
+      - *a117
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -4065,4 +4111,4 @@ diagnostics:
       date: 2026-09-21
       shift: second
       sourceSha256: 00b920491dafb9e694e89d8c0fb73c67d502fdb0a16cace4006b21219f372027
-semanticHash: 6b2a7d0acdbf54c07ede4ac7d2b93933e9170ade49894bfdddb300c4ebd3864f
+semanticHash: bf598327eceb2b2aa81ff4e159d02324451083d9d06e0db557b319a8c37127e7

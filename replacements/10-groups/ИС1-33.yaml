@@ -2676,7 +2676,7 @@ dates:
         day: Среда
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2709,7 +2709,54 @@ dates:
               rawReplacement: МДК 08.02 Кербетова А.С
               rawRoom: ЯПЭК
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-10
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 5fccbd7322ab9724c607f06ed3789a992cfd9bfcf54eaaba2cb4d600ad52c239
     replacements:
       - *a72
+  2026-12-10:
+    date: 2026-12-10
+    day: Четверг
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-10
+        day: Четверг
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 5fccbd7322ab9724c607f06ed3789a992cfd9bfcf54eaaba2cb4d600ad52c239
+          fetchedAt: 2026-12-10T00:01:21.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b195514-2887"
+          lastModified: Wed, 09 Dec 2026 13:18:12 GMT
+        replacements:
+          - &a73
+            date: 2026-12-10
+            group: ИС1-33
+            lessonNumbers:
+              - 3
+              - 6
+            type: cancel
+            original:
+              raw: БЖ МДК 02.03
+            replacement:
+              raw: Снято
+            source:
+              shift: second
+              row: 23
+              rawGroupName: ИС1-33
+              rawLessonNumbers: 3,6
+              rawOriginal: БЖ МДК 02.03
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a73
 diagnostics: []
-semanticHash: 1f5c6fc145ce8d5ddc95d6ab1d05c38d719ee0564841631ca99fe526862aeb9c
+semanticHash: ac74f3e7e344e5973db63777716f154144a782a35f7dd49845ec26886d6c3e14

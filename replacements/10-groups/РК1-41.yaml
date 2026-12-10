@@ -2619,7 +2619,7 @@ dates:
         day: Среда
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2650,8 +2650,55 @@ dates:
               rawReplacement: Осн.философии Булычева Л.А.
               rawRoom: М101
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-10
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 5fccbd7322ab9724c607f06ed3789a992cfd9bfcf54eaaba2cb4d600ad52c239
     replacements:
       - *a65
+  2026-12-10:
+    date: 2026-12-10
+    day: Четверг
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-10
+        day: Четверг
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 5fccbd7322ab9724c607f06ed3789a992cfd9bfcf54eaaba2cb4d600ad52c239
+          fetchedAt: 2026-12-10T00:01:21.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b195514-2887"
+          lastModified: Wed, 09 Dec 2026 13:18:12 GMT
+        replacements:
+          - &a66
+            date: 2026-12-10
+            group: РК1-41
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: Рисунок
+            replacement:
+              raw: 1,2 п/гр.УП 01.03 Пономаренко В.С.
+              room: ДОТ
+            source:
+              shift: second
+              row: 31
+              rawGroupName: РК1-41
+              rawLessonNumbers: "2"
+              rawOriginal: Рисунок
+              rawReplacement: 1,2 п/гр.УП 01.03 Пономаренко В.С.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a66
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -2682,4 +2729,4 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-semanticHash: 7998c1bbf2f0dddf209d979b3ba4813dc65acc83cf08d76fdb7a444763bc2580
+semanticHash: e2bae9cbf12e85f2b506d7ceeaadd3bc8177e558d19c6c0ba417011e2e4d14ae

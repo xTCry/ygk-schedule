@@ -2347,7 +2347,7 @@ dates:
         day: Среда
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2378,7 +2378,73 @@ dates:
               rawReplacement: 1,2 п/гр Девлитянс О.В.
               rawRoom: А201
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-10
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 0d179b19a726b3b22d6fb152aa583dcac52cc852ab00fb2282075788e6f4e2f7
     replacements:
       - *a61
+  2026-12-10:
+    date: 2026-12-10
+    day: Четверг
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-10
+        day: Четверг
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 0d179b19a726b3b22d6fb152aa583dcac52cc852ab00fb2282075788e6f4e2f7
+          fetchedAt: 2026-12-10T00:01:21.842Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b19567c-635f"
+          lastModified: Wed, 09 Dec 2026 13:24:12 GMT
+        replacements:
+          - &a62
+            date: 2026-12-10
+            group: СТ1-11
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: Осн.шахм.игры
+            replacement:
+              raw: Математика Гаврилова М.А.
+              room: Б402
+            source:
+              shift: first
+              row: 41
+              rawGroupName: СТ1-11
+              rawLessonNumbers: "3"
+              rawOriginal: Осн.шахм.игры
+              rawReplacement: Математика Гаврилова М.А.
+              rawRoom: Б402
+          - &a63
+            date: 2026-12-10
+            group: СТ1-11
+            lessonNumbers:
+              - 4
+            type: add
+            original: null
+            replacement:
+              raw: Доп.проф. п/гр 1 Сердцева О.Д.
+              room: Б302
+            source:
+              shift: first
+              row: 42
+              rawGroupName: СТ1-11
+              rawLessonNumbers: "4"
+              rawOriginal: ""
+              rawReplacement: Доп.проф. п/гр 1 Сердцева О.Д.
+              rawRoom: Б302
+        diagnostics: []
+    replacements:
+      - *a62
+      - *a63
 diagnostics: []
-semanticHash: 065781a31f31242ddc38bcdc12a190383a3b2b2a3600494fefc19c60555679a4
+semanticHash: 649405ab6a7f118546a5876f8e5b72c820271b5b7bd4266798684cf0c1312fae

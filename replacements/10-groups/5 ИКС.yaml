@@ -1712,7 +1712,7 @@ dates:
         day: Среда
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1781,9 +1781,78 @@ dates:
               rawReplacement: Снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-10
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 0d179b19a726b3b22d6fb152aa583dcac52cc852ab00fb2282075788e6f4e2f7
     replacements:
       - *a49
       - *a50
       - *a51
+  2026-12-10:
+    date: 2026-12-10
+    day: Четверг
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-10
+        day: Четверг
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 0d179b19a726b3b22d6fb152aa583dcac52cc852ab00fb2282075788e6f4e2f7
+          fetchedAt: 2026-12-10T00:01:21.842Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b19567c-635f"
+          lastModified: Wed, 09 Dec 2026 13:24:12 GMT
+        replacements:
+          - &a52
+            date: 2026-12-10
+            group: 5 ИКС
+            lessonNumbers:
+              - 0
+              - 1
+            type: add
+            original: null
+            replacement:
+              raw: МДК 04.01 Матвеичева О.В.
+              room: к.38
+            source:
+              shift: first
+              row: 113
+              rawGroupName: 5 ИКС
+              rawLessonNumbers: 0,1
+              rawOriginal: ""
+              rawReplacement: МДК 04.01 Матвеичева О.В.
+              rawRoom: к.38
+          - &a53
+            date: 2026-12-10
+            group: 5 ИКС
+            lessonNumbers:
+              - 2
+              - 3
+              - 4
+              - 5
+            type: cancel
+            original:
+              raw: Ин.яз. МДК03.01 МДК03.02
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 114
+              rawGroupName: 5 ИКС
+              rawLessonNumbers: 2-5
+              rawOriginal: Ин.яз. МДК03.01 МДК03.02
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a52
+      - *a53
 diagnostics: []
-semanticHash: 982585b4122054426af17244f82012c55b62d47c9a6acab06f8470eddebac391
+semanticHash: 8de17d1b7e2d5ac82b83f13b54da7a10961b6275689c65c316020da71b8e4c6c

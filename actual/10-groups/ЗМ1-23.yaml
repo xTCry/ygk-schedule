@@ -5691,7 +5691,7 @@ dates:
         date: 2026-12-09
         day: Среда
         weekType: numerator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -5701,11 +5701,15 @@ dates:
           shift: first
           etag: W/"6b17fbb0-54e3"
           lastModified: Tue, 08 Dec 2026 12:44:32 GMT
+        finalizedBy:
+          date: 2026-12-10
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 0d179b19a726b3b22d6fb152aa583dcac52cc852ab00fb2282075788e6f4e2f7
       second:
         date: 2026-12-09
         day: Среда
         weekType: numerator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -5715,6 +5719,10 @@ dates:
           shift: second
           etag: W/"6b17f6ed-2249"
           lastModified: Tue, 08 Dec 2026 12:24:13 GMT
+        finalizedBy:
+          date: 2026-12-10
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 5fccbd7322ab9724c607f06ed3789a992cfd9bfcf54eaaba2cb4d600ad52c239
     groups:
       ЗМ1-23:
         group: ЗМ1-23
@@ -5826,6 +5834,42 @@ dates:
                 lessonNumber: 6
                 strategy: subject-abbreviation
         unresolvedReplacements: []
+        frozenBase:
+          scheduleVersion: 0f4abf67a6bed9a0f3d953a58525057b40fbb1b8a97ce4c50686b2f5decc58df
+          dataRevision: d7a396b4c1e668e9940d28e0447eb7c08979c46b
+          lessons:
+            - number: 5
+              variants:
+                - subject: Основы финансовой грамотности
+                  teacher: Ковалева С.В.
+                  room: Б204
+                  weekType: both
+                  sourceRow: 68
+              source:
+                sheet: ЗМ1-21 ЗМ1-23
+                rowStart: 68
+                rowEnd: 69
+                rawGroupName: ЗМ1-23/ЗМ1-24
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+              status: scheduled
+              replacements: []
+            - number: 6
+              variants:
+                - subject: Иностранный язык в профессиональной деятельности
+                  teacher: |-
+                    Трусова Е.В.
+                    Махрова Н.Н.
+                  room: Акт.зал
+                  weekType: both
+                  sourceRow: 70
+              source:
+                sheet: ЗМ1-21 ЗМ1-23
+                rowStart: 70
+                rowEnd: 71
+                rawGroupName: ЗМ1-23/ЗМ1-24
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+              status: scheduled
+              replacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -5955,4 +5999,4 @@ diagnostics:
           sourceRow: 54
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 8cf81172e07c10d9f4846509b69a407ad20e98b5b9e73deb550f93d2ad0f7f6f
+semanticHash: a491da42ba823b95216a28b2518fb12c580e155ac86618dc5316b59101b7f215
