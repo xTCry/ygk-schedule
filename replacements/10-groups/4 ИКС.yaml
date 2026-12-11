@@ -4125,7 +4125,7 @@ dates:
         day: Четверг
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -4177,8 +4177,95 @@ dates:
               rawReplacement: МДК 06.01 Богачев Е.В.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-11
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
     replacements:
       - *a108
       - *a109
+  2026-12-11:
+    date: 2026-12-11
+    day: Пятница
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-11
+        day: Пятница
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
+          fetchedAt: 2026-12-11T02:31:33.402Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1a852d-67ec"
+          lastModified: Thu, 10 Dec 2026 10:55:41 GMT
+        replacements:
+          - &a110
+            date: 2026-12-11
+            group: 4 ИКС
+            lessonNumbers:
+              - 1
+              - 2
+            type: add
+            original: null
+            replacement:
+              raw: УП 01 п/гр 1 Елистратов А.М.
+              room: к.43
+            source:
+              shift: first
+              row: 113
+              rawGroupName: 4 ИКС
+              rawLessonNumbers: 1,2
+              rawOriginal: ""
+              rawReplacement: УП 01 п/гр 1 Елистратов А.М.
+              rawRoom: к.43
+          - &a111
+            date: 2026-12-11
+            group: 4 ИКС
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: Психол.общ.
+            replacement:
+              raw: Физкультура Шпынов Ю.Г.
+              room: Сп.зал
+            source:
+              shift: first
+              row: 114
+              rawGroupName: 4 ИКС
+              rawLessonNumbers: "3"
+              rawOriginal: Психол.общ.
+              rawReplacement: Физкультура Шпынов Ю.Г.
+              rawRoom: Сп.зал
+          - &a112
+            date: 2026-12-11
+            group: 4 ИКС
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: Физкультура
+            replacement:
+              raw: Психол.общ. Царькова Н.А.
+              room: к.25
+            source:
+              shift: first
+              row: 115
+              rawGroupName: 4 ИКС
+              rawLessonNumbers: "4"
+              rawOriginal: Физкультура
+              rawReplacement: Психол.общ. Царькова Н.А.
+              rawRoom: к.25
+        diagnostics: []
+    replacements:
+      - *a110
+      - *a111
+      - *a112
 diagnostics: []
-semanticHash: 7a26580b9dfe4da810e28e2bbcefc841c7f5170c7c82c4d35c703282d919ddd2
+semanticHash: 500689cdda87ccc964c42bb09513b0e3e6546188dd140decb1eff70dff04926d

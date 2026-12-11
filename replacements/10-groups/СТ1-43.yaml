@@ -1366,7 +1366,7 @@ dates:
         day: Четверг
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1398,8 +1398,75 @@ dates:
               rawReplacement: МДК 01.01/теор Ткачев М.С.
               rawRoom: Б202
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-11
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
     replacements:
       - *a36
+  2026-12-11:
+    date: 2026-12-11
+    day: Пятница
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-11
+        day: Пятница
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
+          fetchedAt: 2026-12-11T02:31:33.402Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1a852d-67ec"
+          lastModified: Thu, 10 Dec 2026 10:55:41 GMT
+        replacements:
+          - &a37
+            date: 2026-12-11
+            group: СТ1-43
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: МДК 03.01
+            replacement:
+              raw: Эф.поведение Малашкевич Д.А.
+              room: Б402
+            source:
+              shift: first
+              row: 3
+              rawGroupName: СТ1-43
+              rawLessonNumbers: "3"
+              rawOriginal: МДК 03.01
+              rawReplacement: Эф.поведение Малашкевич Д.А.
+              rawRoom: Б402
+          - &a38
+            date: 2026-12-11
+            group: СТ1-43
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: Экон.отрасли
+            replacement:
+              raw: Ин.язык Махрова Н.Н.Девлитянс О.В
+              room: Б402
+            source:
+              shift: first
+              row: 2
+              rawGroupName: СТ1-43
+              rawLessonNumbers: "4"
+              rawOriginal: Экон.отрасли
+              rawReplacement: Ин.язык Махрова Н.Н.Девлитянс О.В
+              rawRoom: Б402
+        diagnostics: []
+    replacements:
+      - *a37
+      - *a38
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -1430,4 +1497,4 @@ diagnostics:
       date: 2026-09-23
       shift: first
       sourceSha256: e651dcf513b1b449e3816673d75b904788c94ef5c0313fafaf367d44f9bb372b
-semanticHash: 3445e8d4f8484ad3f1110f411cda7240ec7a33fc81c7f7a26a41026f5a9f0320
+semanticHash: ffcfa58a1b27cb2bc91e51ff32ddfa7b7cf4789fde5b05df05902f30b615b136

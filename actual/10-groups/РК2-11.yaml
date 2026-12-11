@@ -7604,6 +7604,109 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
               status: scheduled
               replacements: []
+  2026-12-11:
+    date: 2026-12-11
+    day: Пятница
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-11
+        day: Пятница
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
+          fetchedAt: 2026-12-11T02:31:33.402Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1a852d-67ec"
+          lastModified: Thu, 10 Dec 2026 10:55:41 GMT
+      second:
+        date: 2026-12-11
+        day: Пятница
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 28a87dd704c3bfbfde99512e34a134e8a17a3df1d2805cf79efa5b5c8665cc44
+          fetchedAt: 2026-12-11T02:31:33.401Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1aa237-2578"
+          lastModified: Thu, 10 Dec 2026 12:59:35 GMT
+    groups:
+      РК2-11:
+        group: РК2-11
+        date: 2026-12-11
+        day: Пятница
+        lessons:
+          - number: 2
+            variants:
+              - subject: МДК 04.02
+                teacher: Климов П.А
+                room: В105
+                weekType: both
+                rawSubject: МДК 04.02 Климов П.А
+                rawTeacher: Климов П.А
+                rawRoom: В105
+                sourceRow: 19
+            source:
+              sheet: РК121РК1-22РК1-31РК32РК1-41РК42
+              rowStart: 36
+              rowEnd: 37
+              rawGroupName: РК2-11
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a11
+                  date: 2026-12-11
+                  group: РК2-11
+                  lessonNumbers:
+                    - 1
+                    - 2
+                  type: replace
+                  original:
+                    raw: ... МДК 04.01
+                  replacement:
+                    raw: МДК 04.02 Климов П.А
+                    room: В105
+                  source:
+                    shift: first
+                    row: 19
+                    rawGroupName: РК2-11
+                    rawLessonNumbers: 1,2
+                    rawOriginal: ... МДК 04.01
+                    rawReplacement: МДК 04.02 Климов П.А
+                    rawRoom: В105
+                lessonNumber: 2
+                strategy: subject-module-code
+          - number: 3
+            variants:
+              - subject: Основы бережливого производства
+                teacher: Парамонов В.И.
+                room: Б101
+                weekType: both
+                sourceRow: 38
+            source:
+              sheet: РК121РК1-22РК1-31РК32РК1-41РК42
+              rowStart: 38
+              rowEnd: 39
+              rawGroupName: РК2-11
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+        unresolvedReplacements:
+          - replacement: *a11
+            lessonNumber: 1
+            reason: lesson-not-found
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «... МДК 04.01». По замене: «МДК 04.02 Климов П.А».
+                Аудитория: «В105»."
+              room: В105
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -7626,4 +7729,25 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 69bd7be93a71c44ea3ff442a8a4dccf099e7a57e4b0cf00510133c780e1546d1
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Пара из замены отсутствует в базовом расписании
+    fingerprint: d555c78b07fee41a6b5f0f8bf445236185aec9b0f3ca06130a56ee3607209ed7
+    sheet: "Замены: Первая смена"
+    row: 19
+    normalizedGroup: РК2-11
+    rawValue: МДК 04.02 Климов П.А
+    context:
+      date: 2026-12-11
+      shift: first
+      sourceSha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
+      lessonNumber: 1
+      type: replace
+      reason: lesson-not-found
+      baseGroup: РК2-11
+      baseSourceFiles:
+        - oar.xlsx
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+semanticHash: 389b457dcea855f4b08e1fc10aed5ea22bdbf2eb3ed42a7f0ccc25ed8d75b57e

@@ -2468,7 +2468,7 @@ dates:
         day: Четверг
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2518,8 +2518,55 @@ dates:
               rawReplacement: п/гр2 Лапина А.А
               rawRoom: Б501
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-11
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 28a87dd704c3bfbfde99512e34a134e8a17a3df1d2805cf79efa5b5c8665cc44
     replacements:
       - *a60
       - *a61
+  2026-12-11:
+    date: 2026-12-11
+    day: Пятница
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-11
+        day: Пятница
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 28a87dd704c3bfbfde99512e34a134e8a17a3df1d2805cf79efa5b5c8665cc44
+          fetchedAt: 2026-12-11T02:31:33.401Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1aa237-2578"
+          lastModified: Thu, 10 Dec 2026 12:59:35 GMT
+        replacements:
+          - &a62
+            date: 2026-12-11
+            group: ДИ1-34
+            lessonNumbers:
+              - 6
+            type: replace
+            original:
+              raw: МДК 01.01
+            replacement:
+              raw: МДК 02.02 Амерханова К.А.
+              room: Б501
+            source:
+              shift: second
+              row: 29
+              rawGroupName: ДИ1-34
+              rawLessonNumbers: "6"
+              rawOriginal: МДК 01.01
+              rawReplacement: МДК 02.02 Амерханова К.А.
+              rawRoom: Б501
+        diagnostics: []
+    replacements:
+      - *a62
 diagnostics: []
-semanticHash: 72a549fa666b9671b612928c16d22b776cdf1e57776cc8663a3932cc0a49927d
+semanticHash: b0181a281fbec0a665dcbec77ba3e20e270e63ff692007039472e4bb106ceb8e

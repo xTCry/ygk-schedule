@@ -2569,7 +2569,7 @@ dates:
         day: Четверг
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2637,9 +2637,55 @@ dates:
               rawReplacement: Инд.проект п/гр Харавинина Л.Н.
               rawRoom: Б305
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-11
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
     replacements:
       - *a66
       - *a67
       - *a68
+  2026-12-11:
+    date: 2026-12-11
+    day: Пятница
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-11
+        day: Пятница
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
+          fetchedAt: 2026-12-11T02:31:33.402Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1a852d-67ec"
+          lastModified: Thu, 10 Dec 2026 10:55:41 GMT
+        replacements:
+          - &a69
+            date: 2026-12-11
+            group: СА1-11
+            lessonNumbers:
+              - 3
+            type: cancel
+            original:
+              raw: Осн.проф.деят.
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 28
+              rawGroupName: СА1-11
+              rawLessonNumbers: "3"
+              rawOriginal: Осн.проф.деят.
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a69
 diagnostics: []
-semanticHash: 5e4b0298e69d175e08f6de186dd6b66521711a335266924b6bd4c5ee54a332f3
+semanticHash: ba1def33fb99636b22e8d0665d509ba288281dd39975e044f9ca415339a170fa

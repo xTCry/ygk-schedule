@@ -2210,7 +2210,7 @@ dates:
         day: Четверг
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2261,8 +2261,95 @@ dates:
               rawReplacement: УП 04.01 п/гр 2 Ноева О.В.
               rawRoom: Ф205 Экскур
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-11
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
     replacements:
       - *a57
       - *a58
+  2026-12-11:
+    date: 2026-12-11
+    day: Пятница
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-11
+        day: Пятница
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
+          fetchedAt: 2026-12-11T02:31:33.402Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1a852d-67ec"
+          lastModified: Thu, 10 Dec 2026 10:55:41 GMT
+        replacements:
+          - &a59
+            date: 2026-12-11
+            group: ЭК1-31
+            lessonNumbers:
+              - 1
+              - 2
+            type: replace
+            original:
+              raw: Осн.филос. МДК 01.01
+            replacement:
+              raw: Физкультура Калачик Н.И.
+              room: Сп.площ.
+            source:
+              shift: first
+              row: 95
+              rawGroupName: ЭК1-31
+              rawLessonNumbers: 1,2
+              rawOriginal: Осн.филос. МДК 01.01
+              rawReplacement: Физкультура Калачик Н.И.
+              rawRoom: Сп.площ.
+          - &a60
+            date: 2026-12-11
+            group: ЭК1-31
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: Физкультура
+            replacement:
+              raw: Эк.осн.п/п Малявкина Н.А.
+              room: Ф303
+            source:
+              shift: first
+              row: 96
+              rawGroupName: ЭК1-31
+              rawLessonNumbers: "3"
+              rawOriginal: Физкультура
+              rawReplacement: Эк.осн.п/п Малявкина Н.А.
+              rawRoom: Ф303
+          - &a61
+            date: 2026-12-11
+            group: ЭК1-31
+            lessonNumbers:
+              - 4
+            type: add
+            original: null
+            replacement:
+              raw: Доп.проф. Пугачева С.В
+              room: Ф205
+            source:
+              shift: first
+              row: 97
+              rawGroupName: ЭК1-31
+              rawLessonNumbers: "4"
+              rawOriginal: ""
+              rawReplacement: Доп.проф. Пугачева С.В
+              rawRoom: Ф205
+        diagnostics: []
+    replacements:
+      - *a59
+      - *a60
+      - *a61
 diagnostics: []
-semanticHash: bd0914d16e64b3c5cded089b5d29e2bcca7c4f9fa04582cc0555d782f0864edc
+semanticHash: 60c7600c5d0797831f13a5dfba5fc6d24f31004c1980e55eb5dc5b7daa7186fd

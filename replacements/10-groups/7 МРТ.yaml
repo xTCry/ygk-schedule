@@ -1637,7 +1637,7 @@ dates:
         day: Четверг
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1687,8 +1687,77 @@ dates:
               rawReplacement: ОФГ Матвеичева О.В.
               rawRoom: к.38
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-11
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
     replacements:
       - *a40
       - *a41
+  2026-12-11:
+    date: 2026-12-11
+    day: Пятница
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-11
+        day: Пятница
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
+          fetchedAt: 2026-12-11T02:31:33.402Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1a852d-67ec"
+          lastModified: Thu, 10 Dec 2026 10:55:41 GMT
+        replacements:
+          - &a42
+            date: 2026-12-11
+            group: 7 МРТ
+            lessonNumbers:
+              - 0
+              - 1
+            type: replace
+            original:
+              raw: ... Психол.общ
+            replacement:
+              raw: УП 03 Лебедева С.В.
+              room: к.42
+            source:
+              shift: first
+              row: 117
+              rawGroupName: 7 МРТ
+              rawLessonNumbers: 0,1
+              rawOriginal: ... Психол.общ
+              rawReplacement: УП 03 Лебедева С.В.
+              rawRoom: к.42
+          - &a43
+            date: 2026-12-11
+            group: 7 МРТ
+            lessonNumbers:
+              - 2
+              - 3
+              - 4
+            type: cancel
+            original:
+              raw: МДК 03.01 МДК 03.02
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 118
+              rawGroupName: 7 МРТ
+              rawLessonNumbers: 2-4
+              rawOriginal: МДК 03.01 МДК 03.02
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a42
+      - *a43
 diagnostics: []
-semanticHash: 65217542b5b81c709ec483526c69e2ae1715a8ba0b094dde47609eb1cf97928b
+semanticHash: 77762d27363ece80e465b8e51c0e69c7ef6fdc0764c47ba1ccf97f1e6f36d407

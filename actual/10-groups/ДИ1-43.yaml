@@ -12308,7 +12308,7 @@ dates:
         date: 2026-12-10
         day: Четверг
         weekType: numerator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -12318,11 +12318,15 @@ dates:
           shift: first
           etag: W/"6b19567c-635f"
           lastModified: Wed, 09 Dec 2026 13:24:12 GMT
+        finalizedBy:
+          date: 2026-12-11
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
       second:
         date: 2026-12-10
         day: Четверг
         weekType: numerator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -12332,6 +12336,10 @@ dates:
           shift: second
           etag: W/"6b195514-2887"
           lastModified: Wed, 09 Dec 2026 13:18:12 GMT
+        finalizedBy:
+          date: 2026-12-11
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 28a87dd704c3bfbfde99512e34a134e8a17a3df1d2805cf79efa5b5c8665cc44
     groups:
       ДИ1-43:
         group: ДИ1-43
@@ -12406,6 +12414,44 @@ dates:
             status: scheduled
             replacements: []
         unresolvedReplacements: []
+        frozenBase:
+          scheduleVersion: 0f4abf67a6bed9a0f3d953a58525057b40fbb1b8a97ce4c50686b2f5decc58df
+          dataRevision: d7a396b4c1e668e9940d28e0447eb7c08979c46b
+          lessons:
+            - number: 5
+              variants:
+                - subject: Экономика организации
+                  teacher: Белогорская Я.В.
+                  room: Б110
+                  weekType: both
+                  sourceRow: 76
+              source:
+                sheet: ДИ-4курс
+                rowStart: 76
+                rowEnd: 77
+                rawGroupName: ДИ1-43/1-44
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+              status: scheduled
+              replacements: []
+            - number: 6
+              variants:
+                - subject: МДК 02.01 Выполнение дизайнерских проектов в материале
+                  teacher: |-
+                    Ремизова А.И.
+                    Вакансия
+                  room: |-
+                    Б302
+                    Б304
+                  weekType: numerator
+                  sourceRow: 78
+              source:
+                sheet: ДИ-4курс
+                rowStart: 78
+                rowEnd: 79
+                rawGroupName: ДИ1-43/1-44
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+              status: scheduled
+              replacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -12494,4 +12540,4 @@ diagnostics:
       date: 2026-09-21
       shift: second
       sourceSha256: 00b920491dafb9e694e89d8c0fb73c67d502fdb0a16cace4006b21219f372027
-semanticHash: b90e1747b2d2d85620d6c3057b26476741ca6d038a5f1c99a1d09f2b5daf0214
+semanticHash: a4d1982e9105f633aaa849d351f79d6aa1028fc8d17de0ea55a3b3dd859a9e4e

@@ -9220,6 +9220,138 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
               status: scheduled
               replacements: []
+  2026-12-11:
+    date: 2026-12-11
+    day: Пятница
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-11
+        day: Пятница
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
+          fetchedAt: 2026-12-11T02:31:33.402Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1a852d-67ec"
+          lastModified: Thu, 10 Dec 2026 10:55:41 GMT
+      second:
+        date: 2026-12-11
+        day: Пятница
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 28a87dd704c3bfbfde99512e34a134e8a17a3df1d2805cf79efa5b5c8665cc44
+          fetchedAt: 2026-12-11T02:31:33.401Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1aa237-2578"
+          lastModified: Thu, 10 Dec 2026 12:59:35 GMT
+    groups:
+      ПО1-15:
+        group: ПО1-15
+        date: 2026-12-11
+        day: Пятница
+        lessons:
+          - number: 1
+            variants: []
+            source:
+              sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+              rowStart: 135
+              rowEnd: 136
+              rawGroupName: ПО1-15/ПО-16
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: cancelled
+            replacements:
+              - replacement: &a10
+                  date: 2026-12-11
+                  group: ПО1-15
+                  lessonNumbers:
+                    - 1
+                    - 2
+                  type: cancel
+                  original:
+                    raw: Математика Литер
+                  replacement:
+                    raw: Снято
+                  source:
+                    shift: first
+                    row: 51
+                    rawGroupName: ПО1-15
+                    rawLessonNumbers: 1,2
+                    rawOriginal: Математика Литер
+                    rawReplacement: Снято
+                    rawRoom: ""
+                lessonNumber: 1
+                strategy: subject-word-mention
+          - number: 2
+            variants: []
+            source:
+              sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+              rowStart: 137
+              rowEnd: 138
+              rawGroupName: ПО1-15/ПО-16
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: cancelled
+            replacements:
+              - replacement: *a10
+                lessonNumber: 2
+                strategy: subject-word-mention
+          - number: 3
+            variants:
+              - subject: История
+                teacher: Свободина Н.В.
+                room: Б202
+                weekType: both
+                sourceRow: 139
+            source:
+              sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+              rowStart: 139
+              rowEnd: 140
+              rawGroupName: ПО1-15/ПО-16
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: scheduled
+            replacements: []
+          - number: 4
+            variants:
+              - subject: История
+                teacher: Свободина Н.В.
+                room: Б202
+                weekType: both
+                rawSubject: История Свободина Н.В.
+                rawTeacher: Свободина Н.В.
+                rawRoom: Б202
+                sourceRow: 52
+            source: null
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-11
+                  group: ПО1-15
+                  lessonNumbers:
+                    - 4
+                  type: add
+                  original: null
+                  replacement:
+                    raw: История Свободина Н.В.
+                    room: Б202
+                  source:
+                    shift: first
+                    row: 52
+                    rawGroupName: ПО1-15
+                    rawLessonNumbers: "4"
+                    rawOriginal: ""
+                    rawReplacement: История Свободина Н.В.
+                    rawRoom: Б202
+                lessonNumber: 4
+                strategy: add
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -9290,4 +9422,4 @@ diagnostics:
           sourceRow: 132
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 6d9240d464482ba5d566aa238721f084adeae52dad42607e4bd9fad9931eb554
+semanticHash: a630288431f34bc1341bc68caecc844d4038d60860796e0d929e3a0e7304e589

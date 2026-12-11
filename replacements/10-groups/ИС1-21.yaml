@@ -3291,6 +3291,70 @@ dates:
     replacements:
       - *a88
       - *a89
+  2026-12-11:
+    date: 2026-12-11
+    day: Пятница
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-11
+        day: Пятница
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
+          fetchedAt: 2026-12-11T02:31:33.402Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1a852d-67ec"
+          lastModified: Thu, 10 Dec 2026 10:55:41 GMT
+        replacements:
+          - &a90
+            date: 2026-12-11
+            group: ИС1-21
+            lessonNumbers:
+              - 0
+              - 1
+              - 2
+            type: cancel
+            original:
+              raw: МДк 06.01 Арх.апп.
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 25
+              rawGroupName: ИС1-21
+              rawLessonNumbers: 0-2
+              rawOriginal: МДк 06.01 Арх.апп.
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a91
+            date: 2026-12-11
+            group: ИС1-21
+            lessonNumbers:
+              - 3
+              - 4
+            type: add
+            original: null
+            replacement:
+              raw: Арх.апп.ср Груздев В.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 24
+              rawGroupName: ИС1-21
+              rawLessonNumbers: 3,4
+              rawOriginal: ""
+              rawReplacement: Арх.апп.ср Груздев В.В.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a90
+      - *a91
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3352,4 +3416,4 @@ diagnostics:
       date: 2026-11-26
       shift: first
       sourceSha256: 5f3d2503e22acd3bfcadd83eafa36e63f63155cb66d58f1c5bfdf93302e1775f
-semanticHash: 4bc8422f77b388d972988eecac7130ed7a1619480b4a7b8891856c5a695f0007
+semanticHash: ba7570fe905c5b86c1ecb723591807786c7928d921c0653844da8afce836bc2d

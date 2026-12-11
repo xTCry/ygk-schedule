@@ -4103,7 +4103,7 @@ dates:
         day: Четверг
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -4171,9 +4171,77 @@ dates:
               rawReplacement: Снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-11
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
     replacements:
       - *a113
       - *a114
       - *a115
+  2026-12-11:
+    date: 2026-12-11
+    day: Пятница
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-11
+        day: Пятница
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 30138b3a16777321a495aeabdb7424a51210df993f4c9d3b7aa50ca043c7b89c
+          fetchedAt: 2026-12-11T02:31:33.402Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1a852d-67ec"
+          lastModified: Thu, 10 Dec 2026 10:55:41 GMT
+        replacements:
+          - &a116
+            date: 2026-12-11
+            group: ЮР1-11
+            lessonNumbers:
+              - 0
+              - 1
+            type: replace
+            original:
+              raw: ...,Биология
+            replacement:
+              raw: История Шевцова В.М
+              room: Ф201
+            source:
+              shift: first
+              row: 89
+              rawGroupName: ЮР1-11
+              rawLessonNumbers: 0,1
+              rawOriginal: ...,Биология
+              rawReplacement: История Шевцова В.М
+              rawRoom: Ф201
+          - &a117
+            date: 2026-12-11
+            group: ЮР1-11
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: Физика л/р
+            replacement:
+              raw: /теория Калинин Д.А.
+              room: Ф106
+            source:
+              shift: first
+              row: 90
+              rawGroupName: ЮР1-11
+              rawLessonNumbers: "2"
+              rawOriginal: Физика л/р
+              rawReplacement: /теория Калинин Д.А.
+              rawRoom: Ф106
+        diagnostics: []
+    replacements:
+      - *a116
+      - *a117
 diagnostics: []
-semanticHash: fce3f668954e9c502316dd7beddc5d0848410f3e4699c018cb55a830ff7fc8d4
+semanticHash: 27441a0acc529a111a6f0bbe48126d0dc85a35b92798b2a698703dcb8ffd580e
