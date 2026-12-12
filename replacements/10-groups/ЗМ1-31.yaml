@@ -1357,7 +1357,7 @@ dates:
         day: Пятница
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1388,7 +1388,55 @@ dates:
               rawReplacement: МДК 05.01 Шумилова Т.А.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-12
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 546712ae86927f1846daa3fe17f1bf7d09c1d0a37eb1ba78be6244f0e011ee05
     replacements:
       - *a32
+  2026-12-12:
+    date: 2026-12-12
+    day: Суббота
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-12
+        day: Суббота
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 546712ae86927f1846daa3fe17f1bf7d09c1d0a37eb1ba78be6244f0e011ee05
+          fetchedAt: 2026-12-12T02:22:51.898Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1be763-4a6b"
+          lastModified: Fri, 11 Dec 2026 12:06:59 GMT
+        replacements:
+          - &a33
+            date: 2026-12-12
+            group: ЗМ1-31
+            lessonNumbers:
+              - 4
+              - 5
+            type: replace
+            original:
+              raw: МДК 02.01
+            replacement:
+              raw: УП 02 Ковалева С.В.
+              room: Ф303
+            source:
+              shift: first
+              row: 43
+              rawGroupName: ЗМ1-31
+              rawLessonNumbers: 4,5
+              rawOriginal: МДК 02.01
+              rawReplacement: УП 02 Ковалева С.В.
+              rawRoom: Ф303
+        diagnostics: []
+    replacements:
+      - *a33
 diagnostics: []
-semanticHash: 53e0d1f9aedc8b85d11af63c86cdb6b33735ad7ba76c71aebed8b6942e048fed
+semanticHash: 52b02d05c7d4bc4e5ed111aaddf2f0aaf0432b6a1000b7675a899b66e633ac70

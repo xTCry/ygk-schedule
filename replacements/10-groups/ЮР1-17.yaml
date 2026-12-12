@@ -3560,5 +3560,68 @@ dates:
     replacements:
       - *a100
       - *a101
+  2026-12-12:
+    date: 2026-12-12
+    day: Суббота
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-12
+        day: Суббота
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 546712ae86927f1846daa3fe17f1bf7d09c1d0a37eb1ba78be6244f0e011ee05
+          fetchedAt: 2026-12-12T02:22:51.898Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1be763-4a6b"
+          lastModified: Fri, 11 Dec 2026 12:06:59 GMT
+        replacements:
+          - &a102
+            date: 2026-12-12
+            group: ЮР1-17
+            lessonNumbers:
+              - 0
+            type: cancel
+            original:
+              raw: ОБиЗР
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 55
+              rawGroupName: ЮР1-17
+              rawLessonNumbers: "0"
+              rawOriginal: ОБиЗР
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a103
+            date: 2026-12-12
+            group: ЮР1-17
+            lessonNumbers:
+              - 1
+              - 2
+            type: replace
+            original:
+              raw: Информ, ...
+            replacement:
+              raw: ОБиЗР Корсаков С.В.
+              room: Ф301
+            source:
+              shift: first
+              row: 56
+              rawGroupName: ЮР1-17
+              rawLessonNumbers: 1,2
+              rawOriginal: Информ, ...
+              rawReplacement: ОБиЗР Корсаков С.В.
+              rawRoom: Ф301
+        diagnostics: []
+    replacements:
+      - *a102
+      - *a103
 diagnostics: []
-semanticHash: 76d7562df61e71118fd18b46f241033d3884a1c83b3acf9fc81f187db8c0ae30
+semanticHash: de54355d1c8b3ce8355d5fe3e3ef372bf7f5e5eb8d3c05b62b9a648ebb0b8dcc

@@ -3066,7 +3066,7 @@ dates:
         day: Пятница
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3098,8 +3098,75 @@ dates:
               rawReplacement: МДК 01.05 т. 5.3 Балина С.А.
               rawRoom: Б503
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-12
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: bfceac1d102a53e72c4e4415cdf2506284a9e3187c01f502e22c993dcd6bec03
     replacements:
       - *a77
+  2026-12-12:
+    date: 2026-12-12
+    day: Суббота
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-12
+        day: Суббота
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: bfceac1d102a53e72c4e4415cdf2506284a9e3187c01f502e22c993dcd6bec03
+          fetchedAt: 2026-12-12T02:22:51.897Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1bde68-24a0"
+          lastModified: Fri, 11 Dec 2026 11:28:40 GMT
+        replacements:
+          - &a78
+            date: 2026-12-12
+            group: АР1-42
+            lessonNumbers:
+              - 2
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: МДК 01.05 Т5.3 Балина С.А.
+              room: Геокв.,Б503
+            source:
+              shift: second
+              row: 34
+              rawGroupName: АР1-42
+              rawLessonNumbers: 2,3
+              rawOriginal: ""
+              rawReplacement: МДК 01.05 Т5.3 Балина С.А.
+              rawRoom: Геокв.,Б503
+          - &a79
+            date: 2026-12-12
+            group: АР1-42
+            lessonNumbers:
+              - 4
+              - 5
+            type: cancel
+            original:
+              raw: Рисунок МДК 01.05
+            replacement:
+              raw: Снято
+            source:
+              shift: second
+              row: 35
+              rawGroupName: АР1-42
+              rawLessonNumbers: 4,5
+              rawOriginal: Рисунок МДК 01.05
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a78
+      - *a79
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3130,4 +3197,4 @@ diagnostics:
       date: 2026-09-21
       shift: second
       sourceSha256: 00b920491dafb9e694e89d8c0fb73c67d502fdb0a16cace4006b21219f372027
-semanticHash: 8ccaa5fe61319f582e65a635fa16a7ca2b1dcf20e05e3d6a965de0191c971058
+semanticHash: 0a0466e83cab8dd94ba5b362fb2c0fafcf4c6b54ea89ffb6918a829ef0354b4e

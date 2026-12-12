@@ -1561,7 +1561,7 @@ dates:
         day: Пятница
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1592,8 +1592,75 @@ dates:
               rawReplacement: МДК 04.01 Гайдис А.С
               rawRoom: Ф206
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-12
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 546712ae86927f1846daa3fe17f1bf7d09c1d0a37eb1ba78be6244f0e011ee05
     replacements:
       - *a37
+  2026-12-12:
+    date: 2026-12-12
+    day: Суббота
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-12
+        day: Суббота
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 546712ae86927f1846daa3fe17f1bf7d09c1d0a37eb1ba78be6244f0e011ee05
+          fetchedAt: 2026-12-12T02:22:51.898Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1be763-4a6b"
+          lastModified: Fri, 11 Dec 2026 12:06:59 GMT
+        replacements:
+          - &a38
+            date: 2026-12-12
+            group: ЮС1-41
+            lessonNumbers:
+              - 0
+            type: cancel
+            original:
+              raw: Экон.организации
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 65
+              rawGroupName: ЮС1-41
+              rawLessonNumbers: "0"
+              rawOriginal: Экон.организации
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a39
+            date: 2026-12-12
+            group: ЮС1-41
+            lessonNumbers:
+              - 2
+              - 3
+            type: replace
+            original:
+              raw: Осн.экол.права, ...
+            replacement:
+              raw: Осн.экол.права Петрова Е.В
+              room: Ф404
+            source:
+              shift: first
+              row: 66
+              rawGroupName: ЮС1-41
+              rawLessonNumbers: 2,3
+              rawOriginal: Осн.экол.права, ...
+              rawReplacement: Осн.экол.права Петрова Е.В
+              rawRoom: Ф404
+        diagnostics: []
+    replacements:
+      - *a38
+      - *a39
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -1624,4 +1691,4 @@ diagnostics:
       date: 2026-09-25
       shift: first
       sourceSha256: 9de4232229dd55a601b1918f1030d6d80842ae4b201f3cb9b7b333ab1955b12f
-semanticHash: a88c6c7cfcb45e5ec8774831325df5184f7b3a5b7420af15cf249c523a3dcb30
+semanticHash: e4a8f280ff6db46964394adbd1680c965e6613f90fc7d4f9f59564736bc25711

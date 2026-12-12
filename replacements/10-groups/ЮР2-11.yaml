@@ -3897,7 +3897,7 @@ dates:
         day: Пятница
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3966,9 +3966,96 @@ dates:
               rawReplacement: История Рос. Новиков М.П
               rawRoom: Ф301
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-12
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 546712ae86927f1846daa3fe17f1bf7d09c1d0a37eb1ba78be6244f0e011ee05
     replacements:
       - *a120
       - *a121
       - *a122
+  2026-12-12:
+    date: 2026-12-12
+    day: Суббота
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-12
+        day: Суббота
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 546712ae86927f1846daa3fe17f1bf7d09c1d0a37eb1ba78be6244f0e011ee05
+          fetchedAt: 2026-12-12T02:22:51.898Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1be763-4a6b"
+          lastModified: Fri, 11 Dec 2026 12:06:59 GMT
+        replacements:
+          - &a123
+            date: 2026-12-12
+            group: ЮР2-11
+            lessonNumbers:
+              - 1
+            type: cancel
+            original:
+              raw: Теор.госуд.и права
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 72
+              rawGroupName: ЮР2-11
+              rawLessonNumbers: "1"
+              rawOriginal: Теор.госуд.и права
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a124
+            date: 2026-12-12
+            group: ЮР2-11
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: Админ.право
+            replacement:
+              raw: Теор.госуд.и права Вечера Л.А.
+              room: Ф406
+            source:
+              shift: first
+              row: 73
+              rawGroupName: ЮР2-11
+              rawLessonNumbers: "2"
+              rawOriginal: Админ.право
+              rawReplacement: Теор.госуд.и права Вечера Л.А.
+              rawRoom: Ф406
+          - &a125
+            date: 2026-12-12
+            group: ЮР2-11
+            lessonNumbers:
+              - 3
+              - 4
+              - 5
+            type: add
+            original: null
+            replacement:
+              raw: История России Новиков М.П.
+              room: Ф401
+            source:
+              shift: first
+              row: 71
+              rawGroupName: ЮР2-11
+              rawLessonNumbers: 3-5
+              rawOriginal: ""
+              rawReplacement: История России Новиков М.П.
+              rawRoom: Ф401
+        diagnostics: []
+    replacements:
+      - *a123
+      - *a124
+      - *a125
 diagnostics: []
-semanticHash: c659af877ae86d6c7741b51f02fcf76ee542850841691eb62437edb789abae32
+semanticHash: dd77f56e3cda28f6a3cc1f5855d22f8a9c8f72ff717860a88b9ee7a41ccde657

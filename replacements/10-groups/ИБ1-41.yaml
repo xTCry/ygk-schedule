@@ -4237,7 +4237,7 @@ dates:
         day: Пятница
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -4287,9 +4287,58 @@ dates:
               rawReplacement: Снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-12
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: bfceac1d102a53e72c4e4415cdf2506284a9e3187c01f502e22c993dcd6bec03
     replacements:
       - *a124
       - *a125
+  2026-12-12:
+    date: 2026-12-12
+    day: Суббота
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-12
+        day: Суббота
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: bfceac1d102a53e72c4e4415cdf2506284a9e3187c01f502e22c993dcd6bec03
+          fetchedAt: 2026-12-12T02:22:51.897Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1bde68-24a0"
+          lastModified: Fri, 11 Dec 2026 11:28:40 GMT
+        replacements:
+          - &a126
+            date: 2026-12-12
+            group: ИБ1-41
+            lessonNumbers:
+              - 3
+              - 4
+              - 5
+            type: replace
+            original:
+              raw: МДК05.03 Эф.пов. МДК02.02
+            replacement:
+              raw: МДК 03.01 Грехова Е.И.
+              room: Б305
+            source:
+              shift: second
+              row: 6
+              rawGroupName: ИБ1-41
+              rawLessonNumbers: 3-5
+              rawOriginal: МДК05.03 Эф.пов. МДК02.02
+              rawReplacement: МДК 03.01 Грехова Е.И.
+              rawRoom: Б305
+        diagnostics: []
+    replacements:
+      - *a126
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -4320,4 +4369,4 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-semanticHash: 1d35508aff33bda04040f012ff08bd4e0442ef8b0d63f8143fb99ca14aaf1254
+semanticHash: 05903eb9a0fde79108f4559be679e42074192096b6de1c0bde91a202b380813f

@@ -2131,7 +2131,7 @@ dates:
         day: Пятница
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2200,9 +2200,78 @@ dates:
               rawReplacement: Инж.граф. Дегтева И.Е.Костерина Е.В
               rawRoom: Б509-4,5 Б501 Б510
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-12
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 546712ae86927f1846daa3fe17f1bf7d09c1d0a37eb1ba78be6244f0e011ee05
     replacements:
       - *a55
       - *a56
       - *a57
+  2026-12-12:
+    date: 2026-12-12
+    day: Суббота
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-12
+        day: Суббота
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 546712ae86927f1846daa3fe17f1bf7d09c1d0a37eb1ba78be6244f0e011ee05
+          fetchedAt: 2026-12-12T02:22:51.898Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1be763-4a6b"
+          lastModified: Fri, 11 Dec 2026 12:06:59 GMT
+        replacements:
+          - &a58
+            date: 2026-12-12
+            group: СТ1-23
+            lessonNumbers:
+              - 1
+              - 2
+            type: replace
+            original:
+              raw: МДК 05.01
+            replacement:
+              raw: Физкультура Герман О.Г.
+              room: Сп.зал
+            source:
+              shift: first
+              row: 13
+              rawGroupName: СТ1-23
+              rawLessonNumbers: 1,2
+              rawOriginal: МДК 05.01
+              rawReplacement: Физкультура Герман О.Г.
+              rawRoom: Сп.зал
+          - &a59
+            date: 2026-12-12
+            group: СТ1-23
+            lessonNumbers:
+              - 3
+              - 4
+            type: replace
+            original:
+              raw: МДК 06.01 Инф.тех пгр
+            replacement:
+              raw: 1,2 п/гр Доп.проф. Дегтева И.Е
+              room: Б310
+            source:
+              shift: first
+              row: 14
+              rawGroupName: СТ1-23
+              rawLessonNumbers: 3,4
+              rawOriginal: МДК 06.01 Инф.тех пгр
+              rawReplacement: 1,2 п/гр Доп.проф. Дегтева И.Е
+              rawRoom: Б310
+        diagnostics: []
+    replacements:
+      - *a58
+      - *a59
 diagnostics: []
-semanticHash: c7b150be551ee24e4305f39a5c0f30c74298229d34ed212393783d1059269f51
+semanticHash: fbcff5e3a9570781e0d7328dde471123e7bfdc65f91a769531b23d9326a77184

@@ -2993,7 +2993,7 @@ dates:
         day: Пятница
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3024,8 +3024,75 @@ dates:
               rawReplacement: МДК 04.01 Акиничева М.А.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-12
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 546712ae86927f1846daa3fe17f1bf7d09c1d0a37eb1ba78be6244f0e011ee05
     replacements:
       - *a76
+  2026-12-12:
+    date: 2026-12-12
+    day: Суббота
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-12
+        day: Суббота
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 546712ae86927f1846daa3fe17f1bf7d09c1d0a37eb1ba78be6244f0e011ee05
+          fetchedAt: 2026-12-12T02:22:51.898Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1be763-4a6b"
+          lastModified: Fri, 11 Dec 2026 12:06:59 GMT
+        replacements:
+          - &a77
+            date: 2026-12-12
+            group: ЗМ1-41
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: Ин.язык
+            replacement:
+              raw: 1,2 п/гр. Ткаченко Г.А.
+              room: Б509Б510
+            source:
+              shift: first
+              row: 44
+              rawGroupName: ЗМ1-41
+              rawLessonNumbers: "4"
+              rawOriginal: Ин.язык
+              rawReplacement: 1,2 п/гр. Ткаченко Г.А.
+              rawRoom: Б509Б510
+          - &a78
+            date: 2026-12-12
+            group: ЗМ1-41
+            lessonNumbers:
+              - 5
+            type: replace
+            original:
+              raw: МДК 03.01
+            replacement:
+              raw: МДК 04.02 Акиничева М.А.
+              room: Б503
+            source:
+              shift: first
+              row: 45
+              rawGroupName: ЗМ1-41
+              rawLessonNumbers: "5"
+              rawOriginal: МДК 03.01
+              rawReplacement: МДК 04.02 Акиничева М.А.
+              rawRoom: Б503
+        diagnostics: []
+    replacements:
+      - *a77
+      - *a78
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -3056,4 +3123,4 @@ diagnostics:
       date: 2026-09-25
       shift: first
       sourceSha256: 9de4232229dd55a601b1918f1030d6d80842ae4b201f3cb9b7b333ab1955b12f
-semanticHash: 0ce49f21a0a66a86799c23946dbf42c0a0acf24c3143c912a53bd872252e8ba2
+semanticHash: 823489b4929d030857f121e7c89a409da91050e4be5454baa6836789e8ac9256

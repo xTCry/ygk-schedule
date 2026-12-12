@@ -2988,7 +2988,7 @@ dates:
         day: Пятница
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3058,9 +3058,95 @@ dates:
               rawReplacement: МДК 01.01 п/гр 2 Ткачев М.С
               rawRoom: Б409
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-12
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: bfceac1d102a53e72c4e4415cdf2506284a9e3187c01f502e22c993dcd6bec03
     replacements:
       - *a81
       - *a82
       - *a83
+  2026-12-12:
+    date: 2026-12-12
+    day: Суббота
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-12
+        day: Суббота
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: bfceac1d102a53e72c4e4415cdf2506284a9e3187c01f502e22c993dcd6bec03
+          fetchedAt: 2026-12-12T02:22:51.897Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1bde68-24a0"
+          lastModified: Fri, 11 Dec 2026 11:28:40 GMT
+        replacements:
+          - &a84
+            date: 2026-12-12
+            group: СТ1-33
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: МДК 01.01 п/гр 1 Секацкая Н.А.
+              room: Б502
+            source:
+              shift: second
+              row: 20
+              rawGroupName: СТ1-33
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: МДК 01.01 п/гр 1 Секацкая Н.А.
+              rawRoom: Б502
+          - &a85
+            date: 2026-12-12
+            group: СТ1-33
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: МДК 01.01
+            replacement:
+              raw: 1,2 пгр МДК 01.01 Секацкая Н.А.
+              room: Б502
+            source:
+              shift: second
+              row: 21
+              rawGroupName: СТ1-33
+              rawLessonNumbers: "4"
+              rawOriginal: МДК 01.01
+              rawReplacement: 1,2 пгр МДК 01.01 Секацкая Н.А.
+              rawRoom: Б502
+          - &a86
+            date: 2026-12-12
+            group: СТ1-33
+            lessonNumbers:
+              - 5
+            type: replace
+            original:
+              raw: Физкультура
+            replacement:
+              raw: МДК 01.01 п/гр 2 Секацкая Н.А.
+              room: Б502
+            source:
+              shift: second
+              row: 22
+              rawGroupName: СТ1-33
+              rawLessonNumbers: "5"
+              rawOriginal: Физкультура
+              rawReplacement: МДК 01.01 п/гр 2 Секацкая Н.А.
+              rawRoom: Б502
+        diagnostics: []
+    replacements:
+      - *a84
+      - *a85
+      - *a86
 diagnostics: []
-semanticHash: 17013d936ce0e6148e50ff28f2c305752d389826c9c4afe0a8d5f5d6308acac1
+semanticHash: bf4d9681213d31d951081956cd799ba92c7cc599e13ca7690b69174062e29513
