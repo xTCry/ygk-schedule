@@ -3405,7 +3405,7 @@ dates:
         day: Суббота
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3436,7 +3436,53 @@ dates:
               rawReplacement: МДК 02.02 Амерханова К.А.
               rawRoom: Б504
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-14
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 0deb6ff7026f1c5afec8f2485c650d9f13c23c732dc26bd628b4220f9e1c2583
     replacements:
       - *a88
+  2026-12-14:
+    date: 2026-12-14
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-14
+        day: Понедельник
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 0deb6ff7026f1c5afec8f2485c650d9f13c23c732dc26bd628b4220f9e1c2583
+          fetchedAt: 2026-12-13T01:05:40.955Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1d43db-2db9"
+          lastModified: Sat, 12 Dec 2026 12:53:47 GMT
+        replacements:
+          - &a89
+            date: 2026-12-14
+            group: ДИ1-31
+            lessonNumbers:
+              - 6
+            type: cancel
+            original:
+              raw: МДК 01.02
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 47
+              rawGroupName: ДИ1-31
+              rawLessonNumbers: "6"
+              rawOriginal: МДК 01.02
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a89
 diagnostics: []
-semanticHash: f873adaaef79ac76fbab29761e8ee4c431634ef349f3413a43a53bd6d3eed3c0
+semanticHash: fed23a99e6f629f4c054a8007ccf2afdf4bd3feba97fbc65bc4bb566f80a2422

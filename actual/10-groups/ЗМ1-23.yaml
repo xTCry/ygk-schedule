@@ -6030,7 +6030,169 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
               status: scheduled
               replacements: []
+  2026-12-14:
+    date: 2026-12-14
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-14
+        day: Понедельник
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
+          fetchedAt: 2026-12-13T01:05:40.951Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1d28de-7743"
+          lastModified: Sat, 12 Dec 2026 10:58:38 GMT
+      second:
+        date: 2026-12-14
+        day: Понедельник
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 0deb6ff7026f1c5afec8f2485c650d9f13c23c732dc26bd628b4220f9e1c2583
+          fetchedAt: 2026-12-13T01:05:40.955Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1d43db-2db9"
+          lastModified: Sat, 12 Dec 2026 12:53:47 GMT
+    groups:
+      ЗМ1-23:
+        group: ЗМ1-23
+        date: 2026-12-14
+        day: Понедельник
+        lessons:
+          - number: 0
+            variants:
+              - subject: Осн.геол.
+                teacher: Сивачева М.С.
+                room: Б507
+                weekType: both
+                rawSubject: Осн.геол. Сивачева М.С.
+                rawTeacher: Сивачева М.С.
+                rawRoom: Б507
+                sourceRow: 78
+            source:
+              sheet: ЗМ1-21 ЗМ1-23
+              rowStart: 50
+              rowEnd: 51
+              rawGroupName: ЗМ1-23/ЗМ1-24
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-14
+                  group: ЗМ1-23
+                  lessonNumbers:
+                    - 0
+                  type: replace
+                  original:
+                    raw: Осн.геод.
+                  replacement:
+                    raw: Осн.геол. Сивачева М.С.
+                    room: Б507
+                  source:
+                    shift: first
+                    row: 78
+                    rawGroupName: ЗМ1-23
+                    rawLessonNumbers: "0"
+                    rawOriginal: Осн.геод.
+                    rawReplacement: Осн.геол. Сивачева М.С.
+                    rawRoom: Б507
+                lessonNumber: 0
+                strategy: subject-abbreviation
+          - number: 1
+            variants:
+              - subject: Физическая культура
+                teacher: Кургузова М.С.
+                room: Сп.зал
+                weekType: denominator
+                sourceRow: 53
+            source:
+              sheet: ЗМ1-21 ЗМ1-23
+              rowStart: 52
+              rowEnd: 53
+              rawGroupName: ЗМ1-23/ЗМ1-24
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: scheduled
+            replacements: []
+          - number: 2
+            variants:
+              - subject: Иформационные технологии в профессиональной деятельности
+                teacher: Яковлева Е.Н.
+                room: Б403
+                weekType: both
+                sourceRow: 54
+            source:
+              sheet: ЗМ1-21 ЗМ1-23
+              rowStart: 54
+              rowEnd: 55
+              rawGroupName: ЗМ1-23/ЗМ1-24
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: scheduled
+            replacements: []
+        unresolvedReplacements:
+          - replacement:
+              date: 2026-12-14
+              group: ЗМ1-23
+              lessonNumbers:
+                - 2
+              type: replace
+              original:
+                raw: Осн.геод.
+              replacement:
+                raw: Осн.геол. Сивачева М.С.
+                room: Б406
+              source:
+                shift: first
+                row: 79
+                rawGroupName: ЗМ1-23
+                rawLessonNumbers: "2"
+                rawOriginal: Осн.геод.
+                rawReplacement: Осн.геол. Сивачева М.С.
+                rawRoom: Б406
+            lessonNumber: 2
+            reason: original-not-matched
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «Осн.геод.». По замене: «Осн.геол. Сивачева М.С.».
+                Аудитория: «Б406»."
+              room: Б406
 diagnostics:
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Исходная дисциплина из замены не совпала с парой базового расписания
+    fingerprint: 1fa8bda9a4b108c50e46097987d50756582cafcaca737caec764cff61f722870
+    sheet: "Замены: Первая смена"
+    row: 79
+    normalizedGroup: ЗМ1-23
+    rawValue: Осн.геол. Сивачева М.С.
+    context:
+      date: 2026-12-14
+      shift: first
+      sourceSha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
+      lessonNumber: 2
+      type: replace
+      reason: original-not-matched
+      baseGroup: ЗМ1-23
+      baseSourceFiles:
+        - oeis.xlsx
+      requestedSubject: Осн.геод.
+      candidates:
+        - subject: Иформационные технологии в профессиональной деятельности
+          teacher: Яковлева Е.Н.
+          room: Б403
+          sourceRow: 54
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
     severity: error
@@ -6180,4 +6342,4 @@ diagnostics:
           sourceRow: 54
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: e0287ed0a7bc439f4634ecde6e7e2328a05462d6a3f8cb991ebdb3265ae14330
+semanticHash: 787aaf85d55893da647840b8c264b03bbdfe9eb2226c4259e5978a849ff40048

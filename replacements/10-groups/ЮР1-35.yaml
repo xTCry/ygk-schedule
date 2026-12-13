@@ -1933,7 +1933,7 @@ dates:
         day: Суббота
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1983,8 +1983,57 @@ dates:
               rawReplacement: МДК 01.02 Грак А.М.
               rawRoom: Ф106
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-14
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
     replacements:
       - *a54
       - *a55
+  2026-12-14:
+    date: 2026-12-14
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-14
+        day: Понедельник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
+          fetchedAt: 2026-12-13T01:05:40.951Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1d28de-7743"
+          lastModified: Sat, 12 Dec 2026 10:58:38 GMT
+        replacements:
+          - &a56
+            date: 2026-12-14
+            group: ЮР1-35
+            lessonNumbers:
+              - 0
+              - 1
+              - 2
+            type: replace
+            original:
+              raw: МП, МДК 03.01
+            replacement:
+              raw: МДК 03.02 Грак А.М.
+              room: ДОТ
+            source:
+              shift: first
+              row: 90
+              rawGroupName: ЮР1-35
+              rawLessonNumbers: 0-2
+              rawOriginal: МП, МДК 03.01
+              rawReplacement: МДК 03.02 Грак А.М.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a56
 diagnostics: []
-semanticHash: 383f79941a37772ab6ac1ffbd577d4a1053ee4182acea6826caec1831e833c11
+semanticHash: 1a75221e0bdefc242582f8040abc6f3c6f097b79801f0173f940f01cf275da15

@@ -1404,7 +1404,7 @@ dates:
         day: Суббота
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1436,7 +1436,54 @@ dates:
               rawReplacement: УП 02 Ковалева С.В.
               rawRoom: Ф303
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-14
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
     replacements:
       - *a33
+  2026-12-14:
+    date: 2026-12-14
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-14
+        day: Понедельник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
+          fetchedAt: 2026-12-13T01:05:40.951Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1d28de-7743"
+          lastModified: Sat, 12 Dec 2026 10:58:38 GMT
+        replacements:
+          - &a34
+            date: 2026-12-14
+            group: ЗМ1-31
+            lessonNumbers:
+              - 4
+              - 5
+            type: add
+            original: null
+            replacement:
+              raw: МДК 02.02 Калугина М.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 68
+              rawGroupName: ЗМ1-31
+              rawLessonNumbers: 4,5
+              rawOriginal: ""
+              rawReplacement: МДК 02.02 Калугина М.В.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a34
 diagnostics: []
-semanticHash: 52b02d05c7d4bc4e5ed111aaddf2f0aaf0432b6a1000b7675a899b66e633ac70
+semanticHash: df88021301fa1ab866b107d2b9275c1f499a5cb96ab95b451b36d0dc75ea2279

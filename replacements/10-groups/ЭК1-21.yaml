@@ -2317,7 +2317,7 @@ dates:
         day: Суббота
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2366,8 +2366,94 @@ dates:
               rawReplacement: Снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-14
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 0deb6ff7026f1c5afec8f2485c650d9f13c23c732dc26bd628b4220f9e1c2583
     replacements:
       - *a62
       - *a63
+  2026-12-14:
+    date: 2026-12-14
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-14
+        day: Понедельник
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 0deb6ff7026f1c5afec8f2485c650d9f13c23c732dc26bd628b4220f9e1c2583
+          fetchedAt: 2026-12-13T01:05:40.955Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1d43db-2db9"
+          lastModified: Sat, 12 Dec 2026 12:53:47 GMT
+        replacements:
+          - &a64
+            date: 2026-12-14
+            group: ЭК1-21
+            lessonNumbers:
+              - 2
+            type: cancel
+            original:
+              raw: Статистика
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 5
+              rawGroupName: ЭК1-21
+              rawLessonNumbers: "2"
+              rawOriginal: Статистика
+              rawReplacement: снято
+              rawRoom: ""
+          - &a65
+            date: 2026-12-14
+            group: ЭК1-21
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: ОФГ
+            replacement:
+              raw: Физкультура Калачик Н.И.
+              room: Сп.площ.
+            source:
+              shift: second
+              row: 6
+              rawGroupName: ЭК1-21
+              rawLessonNumbers: "3"
+              rawOriginal: ОФГ
+              rawReplacement: Физкультура Калачик Н.И.
+              rawRoom: Сп.площ.
+          - &a66
+            date: 2026-12-14
+            group: ЭК1-21
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: ОФГ
+            replacement:
+              raw: Математика Саввина Е.А.
+              room: Ф202
+            source:
+              shift: second
+              row: 7
+              rawGroupName: ЭК1-21
+              rawLessonNumbers: "4"
+              rawOriginal: ОФГ
+              rawReplacement: Математика Саввина Е.А.
+              rawRoom: Ф202
+        diagnostics: []
+    replacements:
+      - *a64
+      - *a65
+      - *a66
 diagnostics: []
-semanticHash: f4bcb8942997056889cc6f3cca9e4e3d9ab7121dd0b120f14024a24b35d8bbee
+semanticHash: 452480d41609ab3ad367c4a1e9bd222f711a7b73c0f0151e4eb7d94251b3d4c0

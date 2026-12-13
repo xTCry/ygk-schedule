@@ -9108,7 +9108,7 @@ dates:
         date: 2026-12-12
         day: Суббота
         weekType: numerator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -9118,11 +9118,15 @@ dates:
           shift: first
           etag: W/"6b1be763-4a6b"
           lastModified: Fri, 11 Dec 2026 12:06:59 GMT
+        finalizedBy:
+          date: 2026-12-14
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
       second:
         date: 2026-12-12
         day: Суббота
         weekType: numerator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -9132,6 +9136,10 @@ dates:
           shift: second
           etag: W/"6b1bde68-24a0"
           lastModified: Fri, 11 Dec 2026 11:28:40 GMT
+        finalizedBy:
+          date: 2026-12-14
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 0deb6ff7026f1c5afec8f2485c650d9f13c23c732dc26bd628b4220f9e1c2583
     groups:
       СА1-11:
         group: СА1-11
@@ -9226,6 +9234,42 @@ dates:
                 lessonNumber: 3
                 strategy: add
         unresolvedReplacements: []
+        frozenBase:
+          scheduleVersion: 0f4abf67a6bed9a0f3d953a58525057b40fbb1b8a97ce4c50686b2f5decc58df
+          dataRevision: d7a396b4c1e668e9940d28e0447eb7c08979c46b
+          lessons:
+            - number: 1
+              variants:
+                - subject: Основы шахматной игры
+                  teacher: Дворниченко Г.В.
+                  room: Б502
+                  weekType: both
+                  sourceRow: 193
+              source:
+                sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+                rowStart: 193
+                rowEnd: 194
+                rawGroupName: СА1-11/СА1-12
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+              status: scheduled
+              replacements: []
+            - number: 2
+              variants:
+                - subject: Иностранный язык
+                  teacher: |-
+                    Зубковская А.Е.
+                    Загородних Е.С.
+                  room: Б501
+                  weekType: both
+                  sourceRow: 195
+              source:
+                sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+                rowStart: 195
+                rowEnd: 196
+                rawGroupName: СА1-11/СА1-12
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+              status: scheduled
+              replacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -9301,4 +9345,4 @@ diagnostics:
         - oit_1sem.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: eec6f9694c1c1eaa4c474f2d97510c75a35b802b9c4df1cdfdd20b1327d07d8d
+semanticHash: c029c7b1cf5b6e5420385419c505c86b190994aaeb649cb368717eb08bfbb007

@@ -8531,6 +8531,145 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
               status: scheduled
               replacements: []
+  2026-12-14:
+    date: 2026-12-14
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-14
+        day: Понедельник
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
+          fetchedAt: 2026-12-13T01:05:40.951Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1d28de-7743"
+          lastModified: Sat, 12 Dec 2026 10:58:38 GMT
+      second:
+        date: 2026-12-14
+        day: Понедельник
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 0deb6ff7026f1c5afec8f2485c650d9f13c23c732dc26bd628b4220f9e1c2583
+          fetchedAt: 2026-12-13T01:05:40.955Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1d43db-2db9"
+          lastModified: Sat, 12 Dec 2026 12:53:47 GMT
+    groups:
+      ИБ1-11:
+        group: ИБ1-11
+        date: 2026-12-14
+        day: Понедельник
+        lessons:
+          - number: 1
+            variants:
+              - subject: Русский язык
+                teacher: Грибанова Е.Н.
+                room: А203
+                weekType: both
+                sourceRow: 200
+            source:
+              sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+              rowStart: 200
+              rowEnd: 201
+              rawGroupName: ИБ1-11/ИБ1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: scheduled
+            replacements: []
+          - number: 2
+            variants:
+              - subject: Русский язык
+                teacher: Грибанова Е.Н.
+                room: А201
+                weekType: both
+                rawSubject: Русский язык Грибанова Е.Н.
+                rawTeacher: Грибанова Е.Н.
+                rawRoom: А201
+                sourceRow: 62
+            source:
+              sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+              rowStart: 202
+              rowEnd: 203
+              rawGroupName: ИБ1-11/ИБ1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-14
+                  group: ИБ1-11
+                  lessonNumbers:
+                    - 2
+                  type: replace
+                  original:
+                    raw: Литература
+                  replacement:
+                    raw: Русский язык Грибанова Е.Н.
+                    room: А201
+                  source:
+                    shift: first
+                    row: 62
+                    rawGroupName: ИБ1-11
+                    rawLessonNumbers: "2"
+                    rawOriginal: Литература
+                    rawReplacement: Русский язык Грибанова Е.Н.
+                    rawRoom: А201
+                lessonNumber: 2
+                strategy: exact-subject
+          - number: 3
+            variants:
+              - subject: Основы шахматной игры
+                teacher: Дворниченко Г.В.
+                room: В401
+                weekType: both
+                sourceRow: 204
+            source:
+              sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+              rowStart: 204
+              rowEnd: 205
+              rawGroupName: ИБ1-11/ИБ1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: scheduled
+            replacements: []
+          - number: 4
+            variants: []
+            source:
+              sheet: ПО1-11ПО1-13ПО1-15СА1-11ИБ1-11
+              rowStart: 206
+              rowEnd: 207
+              rawGroupName: ИБ1-11/ИБ1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: cancelled
+            replacements:
+              - replacement:
+                  date: 2026-12-14
+                  group: ИБ1-11
+                  lessonNumbers:
+                    - 4
+                  type: cancel
+                  original:
+                    raw: Разговоры
+                  replacement:
+                    raw: снято
+                  source:
+                    shift: first
+                    row: 63
+                    rawGroupName: ИБ1-11
+                    rawLessonNumbers: "4"
+                    rawOriginal: Разговоры
+                    rawReplacement: снято
+                    rawRoom: ""
+                lessonNumber: 4
+                strategy: subject-word-mention
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -8607,4 +8746,4 @@ diagnostics:
         - oit_1sem.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 45681788ff379a67b128c7a35b4471937699ec953e87e0959b5088290f6492fd
+semanticHash: ba32f3ce2950525788a0b3fad36e327ddf40c5ba84c5dc93e913f7d0ed955813

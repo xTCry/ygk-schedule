@@ -2360,7 +2360,7 @@ dates:
         day: Суббота
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2390,7 +2390,53 @@ dates:
               rawReplacement: Менеджмент Мартынова С.В.
               rawRoom: Ф104
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-14
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 0deb6ff7026f1c5afec8f2485c650d9f13c23c732dc26bd628b4220f9e1c2583
     replacements:
       - *a62
+  2026-12-14:
+    date: 2026-12-14
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-14
+        day: Понедельник
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 0deb6ff7026f1c5afec8f2485c650d9f13c23c732dc26bd628b4220f9e1c2583
+          fetchedAt: 2026-12-13T01:05:40.955Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1d43db-2db9"
+          lastModified: Sat, 12 Dec 2026 12:53:47 GMT
+        replacements:
+          - &a63
+            date: 2026-12-14
+            group: ТУ1-21
+            lessonNumbers:
+              - 5
+            type: cancel
+            original:
+              raw: ОФГ
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 4
+              rawGroupName: ТУ1-21
+              rawLessonNumbers: "5"
+              rawOriginal: ОФГ
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a63
 diagnostics: []
-semanticHash: e0a8dd04b386566e3f127bf469801e0fd6bcb42f204a14370dca9c1702be9f10
+semanticHash: 23288d89f37b8c1dfeca5fd72d5b83e9f81559586fedbf88c9b40d6f97c9422b

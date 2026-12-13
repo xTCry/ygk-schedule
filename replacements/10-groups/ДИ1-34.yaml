@@ -2582,7 +2582,7 @@ dates:
         day: Суббота
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2631,8 +2631,94 @@ dates:
               rawReplacement: Экол.осн.природ. Малявкина Н.А.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-14
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 0deb6ff7026f1c5afec8f2485c650d9f13c23c732dc26bd628b4220f9e1c2583
     replacements:
       - *a63
       - *a64
+  2026-12-14:
+    date: 2026-12-14
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-14
+        day: Понедельник
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 0deb6ff7026f1c5afec8f2485c650d9f13c23c732dc26bd628b4220f9e1c2583
+          fetchedAt: 2026-12-13T01:05:40.955Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1d43db-2db9"
+          lastModified: Sat, 12 Dec 2026 12:53:47 GMT
+        replacements:
+          - &a65
+            date: 2026-12-14
+            group: ДИ1-34
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: МДК 03.02
+            replacement:
+              raw: п/гр.2 Парамонов В.И.
+              room: Б310
+            source:
+              shift: second
+              row: 48
+              rawGroupName: ДИ1-34
+              rawLessonNumbers: "4"
+              rawOriginal: МДК 03.02
+              rawReplacement: п/гр.2 Парамонов В.И.
+              rawRoom: Б310
+          - &a66
+            date: 2026-12-14
+            group: ДИ1-34
+            lessonNumbers:
+              - 5
+            type: replace
+            original:
+              raw: МДК 01.01
+            replacement:
+              raw: МДК 02.02 Амерханова К.А.Махоткина Д.Е.
+              room: Б202Б402
+            source:
+              shift: second
+              row: 49
+              rawGroupName: ДИ1-34
+              rawLessonNumbers: "5"
+              rawOriginal: МДК 01.01
+              rawReplacement: МДК 02.02 Амерханова К.А.Махоткина Д.Е.
+              rawRoom: Б202Б402
+          - &a67
+            date: 2026-12-14
+            group: ДИ1-34
+            lessonNumbers:
+              - 6
+            type: add
+            original: null
+            replacement:
+              raw: МДК 01.01 п/гр.1 Амерханова К.А.
+              room: Б202
+            source:
+              shift: second
+              row: 50
+              rawGroupName: ДИ1-34
+              rawLessonNumbers: "6"
+              rawOriginal: ""
+              rawReplacement: МДК 01.01 п/гр.1 Амерханова К.А.
+              rawRoom: Б202
+        diagnostics: []
+    replacements:
+      - *a65
+      - *a66
+      - *a67
 diagnostics: []
-semanticHash: bd3c5dd64bc1479b4dc6c85dbf913d0ffe1afd7a8c432515cf6734b8147c3bca
+semanticHash: 1f295b24c130bfc3efd067db55f4b60891c6b7cf0eba88abca2209bb78138bb5

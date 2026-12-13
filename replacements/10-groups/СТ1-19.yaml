@@ -3805,7 +3805,7 @@ dates:
         day: Суббота
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3837,7 +3837,72 @@ dates:
               rawReplacement: Информ. Лужина А.С.
               rawRoom: Б204,Б308
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-14
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
     replacements:
       - *a114
+  2026-12-14:
+    date: 2026-12-14
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-14
+        day: Понедельник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
+          fetchedAt: 2026-12-13T01:05:40.951Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1d28de-7743"
+          lastModified: Sat, 12 Dec 2026 10:58:38 GMT
+        replacements:
+          - &a115
+            date: 2026-12-14
+            group: СТ1-19
+            lessonNumbers:
+              - 1
+            type: add
+            original: null
+            replacement:
+              raw: Биология Малявкина Н.А.
+              room: Б301
+            source:
+              shift: first
+              row: 38
+              rawGroupName: СТ1-19
+              rawLessonNumbers: "1"
+              rawOriginal: ""
+              rawReplacement: Биология Малявкина Н.А.
+              rawRoom: Б301
+          - &a116
+            date: 2026-12-14
+            group: СТ1-19
+            lessonNumbers:
+              - 4
+            type: cancel
+            original:
+              raw: Разговоры
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 39
+              rawGroupName: СТ1-19
+              rawLessonNumbers: "4"
+              rawOriginal: Разговоры
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a115
+      - *a116
 diagnostics: []
-semanticHash: 343753aa7b9bbd262532be22850f2a204f1521bf21d329e6315e88b39fd7f8d8
+semanticHash: ed4d4df41cdfac3f8d85dbdd9f2b571a9cc1b066f95e368023099cc979c6ee81

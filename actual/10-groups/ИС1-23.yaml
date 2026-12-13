@@ -11922,7 +11922,7 @@ dates:
         date: 2026-12-12
         day: Суббота
         weekType: numerator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -11932,11 +11932,15 @@ dates:
           shift: first
           etag: W/"6b1be763-4a6b"
           lastModified: Fri, 11 Dec 2026 12:06:59 GMT
+        finalizedBy:
+          date: 2026-12-14
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
       second:
         date: 2026-12-12
         day: Суббота
         weekType: numerator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -11946,6 +11950,10 @@ dates:
           shift: second
           etag: W/"6b1bde68-24a0"
           lastModified: Fri, 11 Dec 2026 11:28:40 GMT
+        finalizedBy:
+          date: 2026-12-14
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 0deb6ff7026f1c5afec8f2485c650d9f13c23c732dc26bd628b4220f9e1c2583
     groups:
       ИС1-23:
         group: ИС1-23
@@ -12009,6 +12017,182 @@ dates:
                     rawRoom: Б302Б301
                 lessonNumber: 3
                 strategy: subject-word-mention
+        unresolvedReplacements: []
+        frozenBase:
+          scheduleVersion: 0f4abf67a6bed9a0f3d953a58525057b40fbb1b8a97ce4c50686b2f5decc58df
+          dataRevision: d7a396b4c1e668e9940d28e0447eb7c08979c46b
+          lessons:
+            - number: 2
+              variants:
+                - subject: Основы алгоритмизации и программирования
+                  teacher: |-
+                    Королева П.Д.
+                    Неделяева Н.А.
+                  room: |-
+                    Б301
+                    Б302
+                  weekType: both
+                  sourceRow: 96
+              source:
+                sheet: "ИС1-21 ИС1-25 ИС1-23 "
+                rowStart: 96
+                rowEnd: 97
+                rawGroupName: ИС1-23/ИС1-24/ИС2-12
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+              status: scheduled
+              replacements: []
+            - number: 3
+              variants:
+                - subject: Основы финансовой грамотности
+                  teacher: Сафронова Л.Н.
+                  room: Б402
+                  weekType: both
+                  sourceRow: 98
+              source:
+                sheet: "ИС1-21 ИС1-25 ИС1-23 "
+                rowStart: 98
+                rowEnd: 99
+                rawGroupName: ИС1-23/ИС1-24/ИС2-12
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+              status: scheduled
+              replacements: []
+  2026-12-14:
+    date: 2026-12-14
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-14
+        day: Понедельник
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
+          fetchedAt: 2026-12-13T01:05:40.951Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1d28de-7743"
+          lastModified: Sat, 12 Dec 2026 10:58:38 GMT
+      second:
+        date: 2026-12-14
+        day: Понедельник
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 0deb6ff7026f1c5afec8f2485c650d9f13c23c732dc26bd628b4220f9e1c2583
+          fetchedAt: 2026-12-13T01:05:40.955Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1d43db-2db9"
+          lastModified: Sat, 12 Dec 2026 12:53:47 GMT
+    groups:
+      ИС1-23:
+        group: ИС1-23
+        date: 2026-12-14
+        day: Понедельник
+        lessons:
+          - number: 1
+            variants: []
+            source:
+              sheet: "ИС1-21 ИС1-25 ИС1-23 "
+              rowStart: 55
+              rowEnd: 56
+              rawGroupName: ИС1-23/ИС1-24/ИС2-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: cancelled
+            replacements:
+              - replacement: &a16
+                  date: 2026-12-14
+                  group: ИС1-23
+                  lessonNumbers:
+                    - 1
+                    - 2
+                  type: cancel
+                  original:
+                    raw: Псих.общ.МДК 02.01
+                  replacement:
+                    raw: снято
+                  source:
+                    shift: first
+                    row: 25
+                    rawGroupName: ИС1-23
+                    rawLessonNumbers: 1,2
+                    rawOriginal: Псих.общ.МДК 02.01
+                    rawReplacement: снято
+                    rawRoom: ""
+                lessonNumber: 1
+                strategy: subject-word-mention
+          - number: 2
+            variants: []
+            source:
+              sheet: "ИС1-21 ИС1-25 ИС1-23 "
+              rowStart: 57
+              rowEnd: 58
+              rawGroupName: ИС1-23/ИС1-24/ИС2-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: cancelled
+            replacements:
+              - replacement: *a16
+                lessonNumber: 2
+                strategy: subject-module-code
+          - number: 3
+            variants:
+              - subject: История
+                teacher: Свободина Н.В.
+                room: Б508
+                weekType: both
+                sourceRow: 59
+            source:
+              sheet: "ИС1-21 ИС1-25 ИС1-23 "
+              rowStart: 59
+              rowEnd: 60
+              rawGroupName: ИС1-23/ИС1-24/ИС2-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: scheduled
+            replacements: []
+          - number: 4
+            variants:
+              - subject: Информационные технологии
+                teacher: Куликова А.А.
+                room: Сп.зал
+                weekType: both
+                rawSubject: Куликова А.А.
+                rawTeacher: Куликова А.А.
+                rawRoom: Сп.зал
+                sourceRow: 26
+            source:
+              sheet: "ИС1-21 ИС1-25 ИС1-23 "
+              rowStart: 61
+              rowEnd: 62
+              rawGroupName: ИС1-23/ИС1-24/ИС2-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oit_1sem.xlsx
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-14
+                  group: ИС1-23
+                  lessonNumbers:
+                    - 4
+                  type: replace
+                  original:
+                    raw: Инф.технол.
+                  replacement:
+                    raw: Куликова А.А.
+                    room: Сп.зал
+                  source:
+                    shift: first
+                    row: 26
+                    rawGroupName: ИС1-23
+                    rawLessonNumbers: "4"
+                    rawOriginal: Инф.технол.
+                    rawReplacement: Куликова А.А.
+                    rawRoom: Сп.зал
+                lessonNumber: 4
+                strategy: subject-abbreviation
         unresolvedReplacements: []
 diagnostics:
   - provider: ygk
@@ -12167,4 +12351,4 @@ diagnostics:
           sourceRow: 59
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: c1282fffc940f5afd882cd2562f2ba3fa88e061d7f86fede1677a3ed9b1730bc
+semanticHash: 572975c8a60960e1a55ab40a6c102e987a600a2b75c4a5cfa448d678a5beb597

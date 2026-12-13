@@ -11718,6 +11718,137 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
               status: scheduled
               replacements: []
+  2026-12-14:
+    date: 2026-12-14
+    day: Понедельник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-14
+        day: Понедельник
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
+          fetchedAt: 2026-12-13T01:05:40.951Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1d28de-7743"
+          lastModified: Sat, 12 Dec 2026 10:58:38 GMT
+      second:
+        date: 2026-12-14
+        day: Понедельник
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 0deb6ff7026f1c5afec8f2485c650d9f13c23c732dc26bd628b4220f9e1c2583
+          fetchedAt: 2026-12-13T01:05:40.955Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b1d43db-2db9"
+          lastModified: Sat, 12 Dec 2026 12:53:47 GMT
+    groups:
+      СД2-21:
+        group: СД2-21
+        date: 2026-12-14
+        day: Понедельник
+        lessons:
+          - number: 4
+            variants: []
+            source:
+              sheet: СД2-11 СД2-13 СД2-21 СД2-31
+              rowStart: 102
+              rowEnd: 103
+              rawGroupName: СД2-21/СД2-22
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: cancelled
+            replacements:
+              - replacement:
+                  date: 2026-12-14
+                  group: СД2-21
+                  lessonNumbers:
+                    - 4
+                  type: cancel
+                  original:
+                    raw: МДК 02.01
+                  replacement:
+                    raw: снято
+                  source:
+                    shift: second
+                    row: 13
+                    rawGroupName: СД2-21
+                    rawLessonNumbers: "4"
+                    rawOriginal: МДК 02.01
+                    rawReplacement: снято
+                    rawRoom: ""
+                lessonNumber: 4
+                strategy: subject-module-code
+          - number: 5
+            variants:
+              - subject: МДК 02.01 Т.1.1.
+                teacher: Балина С.А.
+                room: Б503
+                weekType: both
+                rawSubject: МДК 02.01 Т.1.1. Балина С.А.
+                rawTeacher: Балина С.А.
+                rawRoom: Б503
+                sourceRow: 12
+            source:
+              sheet: СД2-11 СД2-13 СД2-21 СД2-31
+              rowStart: 104
+              rowEnd: 105
+              rawGroupName: СД2-21/СД2-22
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a27
+                  date: 2026-12-14
+                  group: СД2-21
+                  lessonNumbers:
+                    - 5
+                    - 6
+                  type: replace
+                  original:
+                    raw: МДК 02.01 МДК 01.01
+                  replacement:
+                    raw: МДК 02.01 Т.1.1. Балина С.А.
+                    room: Б503
+                  source:
+                    shift: second
+                    row: 12
+                    rawGroupName: СД2-21
+                    rawLessonNumbers: 5,6
+                    rawOriginal: МДК 02.01 МДК 01.01
+                    rawReplacement: МДК 02.01 Т.1.1. Балина С.А.
+                    rawRoom: Б503
+                lessonNumber: 5
+                strategy: subject-module-code
+          - number: 6
+            variants:
+              - subject: МДК 02.01 Т.1.1.
+                teacher: Балина С.А.
+                room: Б503
+                weekType: both
+                rawSubject: МДК 02.01 Т.1.1. Балина С.А.
+                rawTeacher: Балина С.А.
+                rawRoom: Б503
+                sourceRow: 12
+            source:
+              sheet: СД2-11 СД2-13 СД2-21 СД2-31
+              rowStart: 106
+              rowEnd: 107
+              rawGroupName: СД2-21/СД2-22
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements:
+              - replacement: *a27
+                lessonNumber: 6
+                strategy: subject-module-code
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -11896,4 +12027,4 @@ diagnostics:
           sourceRow: 126
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
-semanticHash: cdb95040ab96a9608fcc173f456293e993f7a8a741a8ba5febf49fe9006942ae
+semanticHash: c21d2b0966f63e94def405529f951f648a107291c2e60af9fd6c922574c26032
