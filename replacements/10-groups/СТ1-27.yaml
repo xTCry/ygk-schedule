@@ -3001,7 +3001,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3051,8 +3051,75 @@ dates:
               rawReplacement: п/гр.2 Трубин А.В.
               rawRoom: А203
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-15
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
     replacements:
       - *a79
       - *a80
+  2026-12-15:
+    date: 2026-12-15
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-15
+        day: Вторник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
+          fetchedAt: 2026-12-14T12:03:38.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1fcfc6-8223"
+          lastModified: Mon, 14 Dec 2026 11:15:18 GMT
+        replacements:
+          - &a81
+            date: 2026-12-15
+            group: СТ1-27
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: Тех.механика
+            replacement:
+              raw: /теория Кощеев В.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 13
+              rawGroupName: СТ1-27
+              rawLessonNumbers: "2"
+              rawOriginal: Тех.механика
+              rawReplacement: /теория Кощеев В.В.
+              rawRoom: ДОТ
+          - &a82
+            date: 2026-12-15
+            group: СТ1-27
+            lessonNumbers:
+              - 5
+            type: replace
+            original:
+              raw: История Рос
+            replacement:
+              raw: Утешев В.В
+              room: ДОТ
+            source:
+              shift: first
+              row: 14
+              rawGroupName: СТ1-27
+              rawLessonNumbers: "5"
+              rawOriginal: История Рос
+              rawReplacement: Утешев В.В
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a81
+      - *a82
 diagnostics: []
-semanticHash: 638e22e97f37583418721bd1cf6ad280f37e5e26af7c1e305f9178e91bbacada
+semanticHash: e7ef6e8ef5c0ad879942697f9b36f7033491f08c3d442206230013639399c739

@@ -2000,7 +2000,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2033,7 +2033,93 @@ dates:
               rawReplacement: МДК 03.02 Грак А.М.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-15
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
     replacements:
       - *a56
+  2026-12-15:
+    date: 2026-12-15
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-15
+        day: Вторник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
+          fetchedAt: 2026-12-14T12:03:38.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1fcfc6-8223"
+          lastModified: Mon, 14 Dec 2026 11:15:18 GMT
+        replacements:
+          - &a57
+            date: 2026-12-15
+            group: ЮР1-35
+            lessonNumbers:
+              - 0
+              - 1
+            type: add
+            original: null
+            replacement:
+              raw: МДК 01.02 Грак А.М.
+              room: ДОТ
+            source:
+              shift: first
+              row: 124
+              rawGroupName: ЮР1-35
+              rawLessonNumbers: 0,1
+              rawOriginal: ""
+              rawReplacement: МДК 01.02 Грак А.М.
+              rawRoom: ДОТ
+          - &a58
+            date: 2026-12-15
+            group: ЮР1-35
+            lessonNumbers:
+              - 2
+              - 3
+            type: replace
+            original: null
+            replacement:
+              raw: по расписанию
+              room: Ф104,Ф107
+            source:
+              shift: first
+              row: 125
+              rawGroupName: ЮР1-35
+              rawLessonNumbers: 2,3
+              rawOriginal: ""
+              rawReplacement: по расписанию
+              rawRoom: Ф104,Ф107
+          - &a59
+            date: 2026-12-15
+            group: ЮР1-35
+            lessonNumbers:
+              - 4
+            type: cancel
+            original:
+              raw: МДК 03.01
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 126
+              rawGroupName: ЮР1-35
+              rawLessonNumbers: "4"
+              rawOriginal: МДК 03.01
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a57
+      - *a58
+      - *a59
 diagnostics: []
-semanticHash: 1a75221e0bdefc242582f8040abc6f3c6f097b79801f0173f940f01cf275da15
+semanticHash: 6a8bace94bf27d14c7d13053343d777382f3757219ce2c5d7fb5bda84247db79

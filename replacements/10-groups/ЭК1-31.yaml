@@ -2452,7 +2452,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2503,8 +2503,114 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-15
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
     replacements:
       - *a65
       - *a66
+  2026-12-15:
+    date: 2026-12-15
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-15
+        day: Вторник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
+          fetchedAt: 2026-12-14T12:03:38.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1fcfc6-8223"
+          lastModified: Mon, 14 Dec 2026 11:15:18 GMT
+        replacements:
+          - &a67
+            date: 2026-12-15
+            group: ЭК1-31
+            lessonNumbers:
+              - 0
+            type: cancel
+            original:
+              raw: Экол.осн.природ.
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 111
+              rawGroupName: ЭК1-31
+              rawLessonNumbers: "0"
+              rawOriginal: Экол.осн.природ.
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a68
+            date: 2026-12-15
+            group: ЭК1-31
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: Ин.язык
+            replacement:
+              raw: УП 01 п/гр 2 Ноева О.В
+              room: Ф205
+            source:
+              shift: first
+              row: 112
+              rawGroupName: ЭК1-31
+              rawLessonNumbers: "1"
+              rawOriginal: Ин.язык
+              rawReplacement: УП 01 п/гр 2 Ноева О.В
+              rawRoom: Ф205
+          - &a69
+            date: 2026-12-15
+            group: ЭК1-31
+            lessonNumbers:
+              - 2
+              - 3
+            type: replace
+            original:
+              raw: УП 01
+            replacement:
+              raw: Экол.осн.природ. Малявкина Н.А.
+              room: Ф205
+            source:
+              shift: first
+              row: 113
+              rawGroupName: ЭК1-31
+              rawLessonNumbers: 2,3
+              rawOriginal: УП 01
+              rawReplacement: Экол.осн.природ. Малявкина Н.А.
+              rawRoom: Ф205
+          - &a70
+            date: 2026-12-15
+            group: ЭК1-31
+            lessonNumbers:
+              - 4
+            type: add
+            original: null
+            replacement:
+              raw: Физкультура Калачик Н.И.
+              room: Сп.площ.
+            source:
+              shift: first
+              row: 114
+              rawGroupName: ЭК1-31
+              rawLessonNumbers: "4"
+              rawOriginal: ""
+              rawReplacement: Физкультура Калачик Н.И.
+              rawRoom: Сп.площ.
+        diagnostics: []
+    replacements:
+      - *a67
+      - *a68
+      - *a69
+      - *a70
 diagnostics: []
-semanticHash: 99386457056f61b1befff77ddc3b7b1a971bf4d5e1aa227a486fc1725d69c5e1
+semanticHash: 2c760ba1b240e13ca794fc7d641863cd5c90c5c8f5d0fd097ab66c84d7ad9fbd

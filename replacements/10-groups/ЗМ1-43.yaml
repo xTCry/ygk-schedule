@@ -2232,7 +2232,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2284,9 +2284,78 @@ dates:
               rawReplacement: МДК 04.02 Акиничева М.А.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-15
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
     replacements:
       - *a56
       - *a57
+  2026-12-15:
+    date: 2026-12-15
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-15
+        day: Вторник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
+          fetchedAt: 2026-12-14T12:03:38.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1fcfc6-8223"
+          lastModified: Mon, 14 Dec 2026 11:15:18 GMT
+        replacements:
+          - &a58
+            date: 2026-12-15
+            group: ЗМ1-43
+            lessonNumbers:
+              - 0
+              - 1
+            type: replace
+            original:
+              raw: МДК 03.02
+            replacement:
+              raw: МДК 03.01 Воробьева Н.Е.
+              room: ДОТ
+            source:
+              shift: first
+              row: 100
+              rawGroupName: ЗМ1-43
+              rawLessonNumbers: 0,1
+              rawOriginal: МДК 03.02
+              rawReplacement: МДК 03.01 Воробьева Н.Е.
+              rawRoom: ДОТ
+          - &a59
+            date: 2026-12-15
+            group: ЗМ1-43
+            lessonNumbers:
+              - 2
+              - 3
+            type: replace
+            original:
+              raw: Физк., ...
+            replacement:
+              raw: Прав.обесп Воробьева Н.Е.
+              room: ДОТ
+            source:
+              shift: first
+              row: 101
+              rawGroupName: ЗМ1-43
+              rawLessonNumbers: 2,3
+              rawOriginal: Физк., ...
+              rawReplacement: Прав.обесп Воробьева Н.Е.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a58
+      - *a59
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -2317,4 +2386,4 @@ diagnostics:
       date: 2026-09-24
       shift: first
       sourceSha256: 59aba044ceb48c892a6462d4525f673a8e97fa36bbde681d48ce2f72d067f051
-semanticHash: 1b8e19cacbdf6abe9536674e70744ad61f273790ae83e65c8c3d85b9353914a5
+semanticHash: d84dd808b0acd77fb019578d03e824e39a65bee9e68ea013bdc1f431dfa910d5

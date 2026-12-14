@@ -11708,7 +11708,7 @@ dates:
         date: 2026-12-14
         day: Понедельник
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -11718,6 +11718,10 @@ dates:
           shift: first
           etag: W/"6b1d28de-7743"
           lastModified: Sat, 12 Dec 2026 10:58:38 GMT
+        finalizedBy:
+          date: 2026-12-15
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
       second:
         date: 2026-12-14
         day: Понедельник
@@ -11818,7 +11822,247 @@ dates:
               description: "По расписанию: «Ист.России, Конст.пр.». По замене: «История
                 Россиии Новиков М.П.». Аудитория: «Ф404»."
               room: Ф404
+        frozenBase:
+          scheduleVersion: 0f4abf67a6bed9a0f3d953a58525057b40fbb1b8a97ce4c50686b2f5decc58df
+          dataRevision: d7a396b4c1e668e9940d28e0447eb7c08979c46b
+          lessons:
+            - number: 0
+              variants:
+                - subject: История России
+                  teacher: Вакансия
+                  room: Ф301
+                  weekType: both
+                  sourceRow: 3
+              source:
+                sheet: ЮР2-11
+                rowStart: 3
+                rowEnd: 4
+                rawGroupName: ЮР2-11
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+              status: scheduled
+              replacements: []
+            - number: 1
+              variants:
+                - subject: Конституционное право России
+                  teacher: Богданова В.В.
+                  room: Ф401
+                  weekType: both
+                  sourceRow: 5
+              source:
+                sheet: ЮР2-11
+                rowStart: 5
+                rowEnd: 6
+                rawGroupName: ЮР2-11
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+              status: scheduled
+              replacements: []
+  2026-12-15:
+    date: 2026-12-15
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-15
+        day: Вторник
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
+          fetchedAt: 2026-12-14T12:03:38.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1fcfc6-8223"
+          lastModified: Mon, 14 Dec 2026 11:15:18 GMT
+    groups:
+      ЮР2-11:
+        group: ЮР2-11
+        date: 2026-12-15
+        day: Вторник
+        lessons:
+          - number: 0
+            variants:
+              - subject: Иностранный язык в профессиональной деятельности
+                teacher: Абрамова К.В.
+                room: Ф403
+                weekType: both
+                rawSubject: "Иностранный язык в профессиональной деятельности "
+                sourceRow: 12
+            source:
+              sheet: ЮР2-11
+              rowStart: 12
+              rowEnd: 13
+              rawGroupName: ЮР2-11
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+            status: scheduled
+            replacements: []
+          - number: 1
+            variants: []
+            source:
+              sheet: ЮР2-11
+              rowStart: 14
+              rowEnd: 15
+              rawGroupName: ЮР2-11
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/out.xlsx
+            status: cancelled
+            replacements:
+              - replacement: &a33
+                  date: 2026-12-15
+                  group: ЮР2-11
+                  lessonNumbers:
+                    - 0
+                    - 1
+                  type: cancel
+                  original:
+                    raw: МДК 03.01
+                  replacement:
+                    raw: Снято
+                  source:
+                    shift: first
+                    row: 116
+                    rawGroupName: ЮР2-11
+                    rawLessonNumbers: 0,1
+                    rawOriginal: МДК 03.01
+                    rawReplacement: Снято
+                    rawRoom: ""
+                lessonNumber: 1
+                strategy: subject-module-code
+          - number: 2
+            variants:
+              - subject: Ин.язык
+                teacher: Абрамова К.В.
+                room: Ф403
+                weekType: both
+                rawSubject: Ин.язык Абрамова К.В.
+                rawTeacher: Абрамова К.В.
+                rawRoom: Ф403
+                sourceRow: 117
+            source: null
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-15
+                  group: ЮР2-11
+                  lessonNumbers:
+                    - 2
+                  type: add
+                  original: null
+                  replacement:
+                    raw: Ин.язык Абрамова К.В.
+                    room: Ф403
+                  source:
+                    shift: first
+                    row: 117
+                    rawGroupName: ЮР2-11
+                    rawLessonNumbers: "2"
+                    rawOriginal: ""
+                    rawReplacement: Ин.язык Абрамова К.В.
+                    rawRoom: Ф403
+                lessonNumber: 2
+                strategy: add
+          - number: 3
+            variants:
+              - subject: История России
+                teacher: Новиков М.П.
+                room: Ф301
+                weekType: both
+                rawSubject: История России Новиков М.П.
+                rawTeacher: Новиков М.П.
+                rawRoom: Ф301
+                sourceRow: 118
+            source: null
+            status: scheduled
+            replacements:
+              - replacement: &a32
+                  date: 2026-12-15
+                  group: ЮР2-11
+                  lessonNumbers:
+                    - 3
+                    - 4
+                    - 5
+                  type: add
+                  original: null
+                  replacement:
+                    raw: История России Новиков М.П.
+                    room: Ф301
+                  source:
+                    shift: first
+                    row: 118
+                    rawGroupName: ЮР2-11
+                    rawLessonNumbers: 3-5
+                    rawOriginal: ""
+                    rawReplacement: История России Новиков М.П.
+                    rawRoom: Ф301
+                lessonNumber: 3
+                strategy: add
+          - number: 4
+            variants:
+              - subject: История России
+                teacher: Новиков М.П.
+                room: Ф301
+                weekType: both
+                rawSubject: История России Новиков М.П.
+                rawTeacher: Новиков М.П.
+                rawRoom: Ф301
+                sourceRow: 118
+            source: null
+            status: scheduled
+            replacements:
+              - replacement: *a32
+                lessonNumber: 4
+                strategy: add
+          - number: 5
+            variants:
+              - subject: История России
+                teacher: Новиков М.П.
+                room: Ф301
+                weekType: both
+                rawSubject: История России Новиков М.П.
+                rawTeacher: Новиков М.П.
+                rawRoom: Ф301
+                sourceRow: 118
+            source: null
+            status: scheduled
+            replacements:
+              - replacement: *a32
+                lessonNumber: 5
+                strategy: add
+        unresolvedReplacements:
+          - replacement: *a33
+            lessonNumber: 0
+            reason: original-not-matched
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «МДК 03.01». По замене: «Снято»."
 diagnostics:
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Исходная дисциплина из замены не совпала с парой базового расписания
+    fingerprint: 0a1971e50f540613cd5478e6819f4b4f2b30111b70e7c498c86b2197d69eae1a
+    sheet: "Замены: Первая смена"
+    row: 116
+    normalizedGroup: ЮР2-11
+    rawValue: Снято
+    context:
+      date: 2026-12-15
+      shift: first
+      sourceSha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
+      lessonNumber: 0
+      type: cancel
+      reason: original-not-matched
+      baseGroup: ЮР2-11
+      baseSourceFiles:
+        - out.xlsx
+      requestedSubject: МДК 03.01
+      candidates:
+        - subject: Иностранный язык в профессиональной деятельности
+          teacher: Абрамова К.В.
+          room: Ф403
+          sourceRow: 12
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
     severity: error
@@ -12007,7 +12251,7 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: ЮР2-11
-      baseSourceFiles: &a32
+      baseSourceFiles: &a34
         - out.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
@@ -12028,7 +12272,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: ЮР2-11
-      baseSourceFiles: &a33
+      baseSourceFiles: &a35
         - out.xlsx
       requestedSubject: .. ДОУ,Рус.яз.
       candidates:
@@ -12082,7 +12326,7 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: ЮР2-11
-      baseSourceFiles: *a32
+      baseSourceFiles: *a34
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
   - provider: ygk
@@ -12177,7 +12421,7 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: ЮР2-11
-      baseSourceFiles: *a33
+      baseSourceFiles: *a35
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 2e486f51880984c3e98fddc7f333d8c58436409b3e04600124793666fb2d85ec
+semanticHash: 9d5c10a914607a67fd09d77b5de9f136b197a19775e2d7426fb6306d19d454f4

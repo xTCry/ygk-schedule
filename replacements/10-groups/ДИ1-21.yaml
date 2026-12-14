@@ -3824,7 +3824,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3892,9 +3892,76 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-15
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
     replacements:
       - *a110
       - *a111
       - *a112
+  2026-12-15:
+    date: 2026-12-15
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-15
+        day: Вторник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
+          fetchedAt: 2026-12-14T12:03:38.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1fcfc6-8223"
+          lastModified: Mon, 14 Dec 2026 11:15:18 GMT
+        replacements:
+          - &a113
+            date: 2026-12-15
+            group: ДИ1-21
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: МДК 05.01
+            replacement:
+              raw: Живопись /т. Тарасова Н.А
+              room: Б207Б208
+            source:
+              shift: first
+              row: 127
+              rawGroupName: ДИ1-21
+              rawLessonNumbers: "1"
+              rawOriginal: МДК 05.01
+              rawReplacement: Живопись /т. Тарасова Н.А
+              rawRoom: Б207Б208
+          - &a114
+            date: 2026-12-15
+            group: ДИ1-21
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: Физкультура
+            replacement:
+              raw: Осн.черч./теор Воронкевич Г.А.
+              room: Б508
+            source:
+              shift: first
+              row: 30
+              rawGroupName: ДИ1-21
+              rawLessonNumbers: "2"
+              rawOriginal: Физкультура
+              rawReplacement: Осн.черч./теор Воронкевич Г.А.
+              rawRoom: Б508
+        diagnostics: []
+    replacements:
+      - *a113
+      - *a114
 diagnostics: []
-semanticHash: 9354cf84055a996213e22ddaf27deb7a45326758b7baf170284ca1e3e0298cd4
+semanticHash: f36a2b248fa5f2a28fa162c2803d725d3bf041ae95cca0017f4e7e23823bcd3e

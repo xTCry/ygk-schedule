@@ -2028,7 +2028,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2096,9 +2096,77 @@ dates:
               rawReplacement: МДК 01.03 Вечера Л.А.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-15
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
     replacements:
       - *a59
       - *a60
       - *a61
+  2026-12-15:
+    date: 2026-12-15
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-15
+        day: Вторник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
+          fetchedAt: 2026-12-14T12:03:38.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1fcfc6-8223"
+          lastModified: Mon, 14 Dec 2026 11:15:18 GMT
+        replacements:
+          - &a62
+            date: 2026-12-15
+            group: ЮР1-31
+            lessonNumbers:
+              - 0
+              - 1
+            type: replace
+            original: null
+            replacement:
+              raw: по расписанию
+              room: Ф104
+            source:
+              shift: first
+              row: 123
+              rawGroupName: ЮР1-31
+              rawLessonNumbers: 0,1
+              rawOriginal: ""
+              rawReplacement: по расписанию
+              rawRoom: Ф104
+          - &a63
+            date: 2026-12-15
+            group: ЮР1-31
+            lessonNumbers:
+              - 2
+              - 3
+            type: replace
+            original:
+              raw: Мун.право МДК 03.02
+            replacement:
+              raw: МДК 01.04 Грак А.М.
+              room: ДОТ
+            source:
+              shift: first
+              row: 122
+              rawGroupName: ЮР1-31
+              rawLessonNumbers: 2,3
+              rawOriginal: Мун.право МДК 03.02
+              rawReplacement: МДК 01.04 Грак А.М.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a62
+      - *a63
 diagnostics: []
-semanticHash: 2a369eba4ab80513c7cd8a19ec15afedb0468ba4247b7665c4c8a935b29ac3cb
+semanticHash: 43deea6087284e087d3c9cb96341411d0ec63ffb85093bced22cb248691ed29f

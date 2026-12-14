@@ -2342,7 +2342,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2373,7 +2373,73 @@ dates:
               rawReplacement: Прав.обесп. Грак А.М.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-15
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
     replacements:
       - *a62
+  2026-12-15:
+    date: 2026-12-15
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-15
+        day: Вторник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
+          fetchedAt: 2026-12-14T12:03:38.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1fcfc6-8223"
+          lastModified: Mon, 14 Dec 2026 11:15:18 GMT
+        replacements:
+          - &a63
+            date: 2026-12-15
+            group: УД1-21
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: Осн.инж.гр
+            replacement:
+              raw: Осн.бер.произ Парамонов В.И.
+              room: Ф106
+            source:
+              shift: first
+              row: 84
+              rawGroupName: УД1-21
+              rawLessonNumbers: "2"
+              rawOriginal: Осн.инж.гр
+              rawReplacement: Осн.бер.произ Парамонов В.И.
+              rawRoom: Ф106
+          - &a64
+            date: 2026-12-15
+            group: УД1-21
+            lessonNumbers:
+              - 3
+            type: cancel
+            original:
+              raw: Здания и сооруж
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 85
+              rawGroupName: УД1-21
+              rawLessonNumbers: "3"
+              rawOriginal: Здания и сооруж
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a63
+      - *a64
 diagnostics: []
-semanticHash: ca7ca278f2f716ffe994110d7848c14d865587cf272c036666e06c6c1b144cb3
+semanticHash: a56dbd4dad242955f17d900f5ba797144c4d58d7b902af158631819d0b7d4091

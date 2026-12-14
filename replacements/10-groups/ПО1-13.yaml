@@ -3191,7 +3191,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3241,8 +3241,74 @@ dates:
               rawReplacement: Инд.проект п/гр. Харавинина Л.Н.
               rawRoom: Б403
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-15
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
     replacements:
       - *a89
       - *a90
+  2026-12-15:
+    date: 2026-12-15
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-15
+        day: Вторник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
+          fetchedAt: 2026-12-14T12:03:38.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1fcfc6-8223"
+          lastModified: Mon, 14 Dec 2026 11:15:18 GMT
+        replacements:
+          - &a91
+            date: 2026-12-15
+            group: ПО1-13
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: Математика
+            replacement:
+              raw: 1,2 п/гр Ин.язык Зубковская А.Е.
+              room: М106
+            source:
+              shift: first
+              row: 60
+              rawGroupName: ПО1-13
+              rawLessonNumbers: "1"
+              rawOriginal: Математика
+              rawReplacement: 1,2 п/гр Ин.язык Зубковская А.Е.
+              rawRoom: М106
+          - &a92
+            date: 2026-12-15
+            group: ПО1-13
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: Доп.проф. п/гр 1 Королева П.Д.
+              room: Б302
+            source:
+              shift: first
+              row: 61
+              rawGroupName: ПО1-13
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: Доп.проф. п/гр 1 Королева П.Д.
+              rawRoom: Б302
+        diagnostics: []
+    replacements:
+      - *a91
+      - *a92
 diagnostics: []
-semanticHash: e8f3bc52213e29790092031483fd563fecbd18e6e88ba8e0e0ea8237588df57f
+semanticHash: be72cdf77af30a7b6f290e05000db0d0b5a797d6f414286480ca3daf447209b5

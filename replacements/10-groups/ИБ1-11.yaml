@@ -2572,7 +2572,7 @@ dates:
         day: Понедельник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2621,8 +2621,75 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-15
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
     replacements:
       - *a69
       - *a70
+  2026-12-15:
+    date: 2026-12-15
+    day: Вторник
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-15
+        day: Вторник
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
+          fetchedAt: 2026-12-14T12:03:38.841Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b1fcfc6-8223"
+          lastModified: Mon, 14 Dec 2026 11:15:18 GMT
+        replacements:
+          - &a71
+            date: 2026-12-15
+            group: ИБ1-11
+            lessonNumbers:
+              - 0
+            type: replace
+            original:
+              raw: ОБиЗР
+            replacement:
+              raw: 1,2 п/гр Ин.язык Зубковская А.Е.
+              room: Б101
+            source:
+              shift: first
+              row: 59
+              rawGroupName: ИБ1-11
+              rawLessonNumbers: "0"
+              rawOriginal: ОБиЗР
+              rawReplacement: 1,2 п/гр Ин.язык Зубковская А.Е.
+              rawRoom: Б101
+          - &a72
+            date: 2026-12-15
+            group: ИБ1-11
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: Физкультура
+            replacement:
+              raw: Биология Козырева Д.А.
+              room: Б110
+            source:
+              shift: first
+              row: 58
+              rawGroupName: ИБ1-11
+              rawLessonNumbers: "2"
+              rawOriginal: Физкультура
+              rawReplacement: Биология Козырева Д.А.
+              rawRoom: Б110
+        diagnostics: []
+    replacements:
+      - *a71
+      - *a72
 diagnostics: []
-semanticHash: 63c47d464b3626d9c48b0fd4e93bb4ab46318f2cb9fbf6ed1889c4abf29f0493
+semanticHash: a9544ba781c3f1a3a687c7e2051293f610c7e3509505ce4b9bbd91a3f0b7a777
