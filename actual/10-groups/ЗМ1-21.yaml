@@ -5158,6 +5158,148 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
               status: scheduled
               replacements: []
+  2026-12-16:
+    date: 2026-12-16
+    day: Среда
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-16
+        day: Среда
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: fa0b2c7ece8d082f20478edd852ded09b4549c11e56c87e5fca756a813c3e632
+          fetchedAt: 2026-12-15T11:34:42.631Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b211f2f-5d78"
+          lastModified: Tue, 15 Dec 2026 11:06:23 GMT
+    groups:
+      ЗМ1-21:
+        group: ЗМ1-21
+        date: 2026-12-16
+        day: Среда
+        lessons:
+          - number: 3
+            variants:
+              - subject: Доп.проф.
+                teacher: Федорова А.А.
+                room: Б309,Б403
+                weekType: both
+                subgroup: "2"
+                rawSubject: Доп.проф.п/гр.2 Федорова А.А.
+                rawTeacher: Федорова А.А.
+                rawRoom: Б309,Б403
+                sourceRow: 68
+            source: null
+            status: scheduled
+            replacements:
+              - replacement: &a18
+                  date: 2026-12-16
+                  group: ЗМ1-21
+                  lessonNumbers:
+                    - 3
+                    - 4
+                  type: add
+                  original: null
+                  replacement:
+                    raw: Доп.проф.п/гр.2 Федорова А.А.
+                    room: Б309,Б403
+                  source:
+                    shift: first
+                    row: 68
+                    rawGroupName: ЗМ1-21
+                    rawLessonNumbers: 3,4
+                    rawOriginal: ""
+                    rawReplacement: Доп.проф.п/гр.2 Федорова А.А.
+                    rawRoom: Б309,Б403
+                lessonNumber: 3
+                strategy: add
+          - number: 4
+            variants:
+              - subject: Физическая культура
+                teacher: Кургузова М.С.
+                room: Сп.зал
+                weekType: both
+                sourceRow: 20
+              - subject: Доп.проф.
+                teacher: Федорова А.А.
+                room: Б309,Б403
+                weekType: both
+                subgroup: "2"
+                rawSubject: Доп.проф.п/гр.2 Федорова А.А.
+                rawTeacher: Федорова А.А.
+                rawRoom: Б309,Б403
+                sourceRow: 68
+            source:
+              sheet: ЗМ1-21 ЗМ1-23
+              rowStart: 20
+              rowEnd: 21
+              rawGroupName: ЗМ1-21/ЗМ1-22
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: scheduled
+            replacements:
+              - replacement: *a18
+                lessonNumber: 4
+                strategy: add
+          - number: 5
+            variants:
+              - subject: Физкультура
+                teacher: Кургузова М.С.
+                room: Сп.зал
+                weekType: both
+                rawSubject: Физкультура Кургузова М.С.
+                rawTeacher: Кургузова М.С.
+                rawRoom: Сп.зал
+                sourceRow: 67
+            source:
+              sheet: ЗМ1-21 ЗМ1-23
+              rowStart: 22
+              rowEnd: 23
+              rawGroupName: ЗМ1-21/ЗМ1-22
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-16
+                  group: ЗМ1-21
+                  lessonNumbers:
+                    - 5
+                  type: replace
+                  original:
+                    raw: Ин.язык
+                  replacement:
+                    raw: Физкультура Кургузова М.С.
+                    room: Сп.зал
+                  source:
+                    shift: first
+                    row: 67
+                    rawGroupName: ЗМ1-21
+                    rawLessonNumbers: "5"
+                    rawOriginal: Ин.язык
+                    rawReplacement: Физкультура Кургузова М.С.
+                    rawRoom: Сп.зал
+                lessonNumber: 5
+                strategy: subject-abbreviation
+          - number: 6
+            variants:
+              - subject: Основы финансовой грамотности
+                teacher: Ковалева С.В.
+                room: Б204
+                weekType: both
+                sourceRow: 24
+            source:
+              sheet: ЗМ1-21 ЗМ1-23
+              rowStart: 24
+              rowEnd: 25
+              rawGroupName: ЗМ1-21/ЗМ1-22
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: scheduled
+            replacements: []
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -5206,7 +5348,7 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: ЗМ1-21
-      baseSourceFiles: &a18
+      baseSourceFiles: &a19
         - oeis.xlsx
       requestedSubject: ... Инф.технол.
       candidates:
@@ -5233,7 +5375,7 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: ЗМ1-21
-      baseSourceFiles: *a18
+      baseSourceFiles: *a19
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
   - provider: ygk
@@ -5284,4 +5426,4 @@ diagnostics:
           sourceRow: 43
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 70a3759565259aa60f1b6197e48311275efc0856472aa001a8e45e9c2befb606
+semanticHash: 0a420312d41d86cd1cddf3e7c5ad2e163e61e4254838e58ea1f0153eee3fa8c7

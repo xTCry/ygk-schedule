@@ -3983,6 +3983,69 @@ dates:
           sourceSha256: b607699c71cedf08fbeee20782fbb38314261c634e9759a01fb6e0bb4f8a169d
     replacements:
       - *a111
+  2026-12-16:
+    date: 2026-12-16
+    day: Среда
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-16
+        day: Среда
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: fa0b2c7ece8d082f20478edd852ded09b4549c11e56c87e5fca756a813c3e632
+          fetchedAt: 2026-12-15T11:34:42.631Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b211f2f-5d78"
+          lastModified: Tue, 15 Dec 2026 11:06:23 GMT
+        replacements:
+          - &a112
+            date: 2026-12-16
+            group: СТ1-17
+            lessonNumbers: []
+            type: unknown
+            original: null
+            replacement:
+              raw: Экзамен Гаврилова М.А.
+              room: Б504
+            source:
+              shift: first
+              row: 38
+              rawGroupName: СТ1-17
+              rawLessonNumbers: "9.20"
+              rawOriginal: ""
+              rawReplacement: Экзамен Гаврилова М.А.
+              rawRoom: Б504
+        diagnostics:
+          - provider: ygk
+            code: UNKNOWN_REPLACEMENT_TYPE
+            severity: warning
+            message: Строка замен не содержит данных, достаточных для определения действия
+            fingerprint: 4b03e651ca377fadab67bd2f2778b58a7c7c52701bc2b64405f0a8152a2caebd
+            sheet: "Замены: Первая смена"
+            row: 38
+            normalizedGroup: СТ1-17
+            rawValue: СТ1-17 | 9.20 |  | Экзамен Гаврилова М.А.
+            sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+            sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          - provider: ygk
+            code: INVALID_REPLACEMENT_LESSON_NUMBER
+            severity: warning
+            message: Не удалось разобрать номер пары или диапазон из таблицы замен
+            fingerprint: 6b793774e62b3a9004cb943612a8b24b63a41fee5275f0d3df8cc334a776cbd0
+            sheet: "Замены: Первая смена"
+            row: 38
+            normalizedGroup: СТ1-17
+            rawValue: "9.20"
+            sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+            sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    replacements:
+      - *a112
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -4003,6 +4066,36 @@ diagnostics:
     code: UNKNOWN_REPLACEMENT_TYPE
     severity: warning
     message: Строка замен не содержит данных, достаточных для определения действия
+    fingerprint: 4b03e651ca377fadab67bd2f2778b58a7c7c52701bc2b64405f0a8152a2caebd
+    sheet: "Замены: Первая смена"
+    row: 38
+    normalizedGroup: СТ1-17
+    rawValue: СТ1-17 | 9.20 |  | Экзамен Гаврилова М.А.
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    context:
+      date: 2026-12-16
+      shift: first
+      sourceSha256: fa0b2c7ece8d082f20478edd852ded09b4549c11e56c87e5fca756a813c3e632
+  - provider: ygk
+    code: INVALID_REPLACEMENT_LESSON_NUMBER
+    severity: warning
+    message: Не удалось разобрать номер пары или диапазон из таблицы замен
+    fingerprint: 6b793774e62b3a9004cb943612a8b24b63a41fee5275f0d3df8cc334a776cbd0
+    sheet: "Замены: Первая смена"
+    row: 38
+    normalizedGroup: СТ1-17
+    rawValue: "9.20"
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    context:
+      date: 2026-12-16
+      shift: first
+      sourceSha256: fa0b2c7ece8d082f20478edd852ded09b4549c11e56c87e5fca756a813c3e632
+  - provider: ygk
+    code: UNKNOWN_REPLACEMENT_TYPE
+    severity: warning
+    message: Строка замен не содержит данных, достаточных для определения действия
     fingerprint: bb0df0e80a18a526704bcc2b4cc2497e863ab6573ef74c26fd8d804b1e42eccc
     sheet: "Замены: Первая смена"
     row: 37
@@ -4014,4 +4107,4 @@ diagnostics:
       date: 2026-12-14
       shift: first
       sourceSha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
-semanticHash: 5a4fd27873154c47b4eeba78e9e489d3048a8da57a301b5f43de3f66603a1a72
+semanticHash: 6b89cb27dea50220fb77af96705140197d6c5269f4eb10e983b5832b5c7a919c

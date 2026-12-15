@@ -12474,6 +12474,77 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
               status: scheduled
               replacements: []
+  2026-12-16:
+    date: 2026-12-16
+    day: Среда
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-16
+        day: Среда
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: fa0b2c7ece8d082f20478edd852ded09b4549c11e56c87e5fca756a813c3e632
+          fetchedAt: 2026-12-15T11:34:42.631Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b211f2f-5d78"
+          lastModified: Tue, 15 Dec 2026 11:06:23 GMT
+    groups:
+      СТ1-17:
+        group: СТ1-17
+        date: 2026-12-16
+        day: Среда
+        lessons:
+          - number: 0
+            variants:
+              - subject: Обществознание
+                teacher: Вакансия
+                room: Б504
+                weekType: both
+                sourceRow: 172
+            source:
+              sheet: CТ1-11СТ1-13СТ1-15СТ-17
+              rowStart: 172
+              rowEnd: 173
+              rawGroupName: СТ1-17/СТ1-18
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements: []
+          - number: 1
+            variants:
+              - subject: История
+                teacher: Вакансия
+                room: Б504
+                weekType: both
+                sourceRow: 174
+            source:
+              sheet: CТ1-11СТ1-13СТ1-15СТ-17
+              rowStart: 174
+              rowEnd: 175
+              rawGroupName: СТ1-17/СТ1-18
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements: []
+          - number: 2
+            variants:
+              - subject: Литература
+                teacher: Шалаева А.А.
+                room: А203
+                weekType: both
+                sourceRow: 176
+            source:
+              sheet: CТ1-11СТ1-13СТ1-15СТ-17
+              rowStart: 176
+              rowEnd: 177
+              rawGroupName: СТ1-17/СТ1-18
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements: []
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -12490,6 +12561,36 @@ diagnostics:
       date: 2026-12-14
       shift: first
       sourceSha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
+  - provider: ygk
+    code: UNKNOWN_REPLACEMENT_TYPE
+    severity: warning
+    message: Строка замен не содержит данных, достаточных для определения действия
+    fingerprint: 4b03e651ca377fadab67bd2f2778b58a7c7c52701bc2b64405f0a8152a2caebd
+    sheet: "Замены: Первая смена"
+    row: 38
+    normalizedGroup: СТ1-17
+    rawValue: СТ1-17 | 9.20 |  | Экзамен Гаврилова М.А.
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    context:
+      date: 2026-12-16
+      shift: first
+      sourceSha256: fa0b2c7ece8d082f20478edd852ded09b4549c11e56c87e5fca756a813c3e632
+  - provider: ygk
+    code: INVALID_REPLACEMENT_LESSON_NUMBER
+    severity: warning
+    message: Не удалось разобрать номер пары или диапазон из таблицы замен
+    fingerprint: 6b793774e62b3a9004cb943612a8b24b63a41fee5275f0d3df8cc334a776cbd0
+    sheet: "Замены: Первая смена"
+    row: 38
+    normalizedGroup: СТ1-17
+    rawValue: "9.20"
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    context:
+      date: 2026-12-16
+      shift: first
+      sourceSha256: fa0b2c7ece8d082f20478edd852ded09b4549c11e56c87e5fca756a813c3e632
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
     severity: warning
@@ -12526,4 +12627,4 @@ diagnostics:
         - so.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 425f2cb01181961aee1370a2f711db9a7260a677bcb55b334db6af5dea3cae61
+semanticHash: bef575e1f8fcd181ca1e9ec3d27da03bbbcdbf73480a156f9e2a7532d1ea3ea5

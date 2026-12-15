@@ -2354,7 +2354,7 @@ dates:
         day: Вторник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2442,10 +2442,96 @@ dates:
               rawReplacement: Снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-16
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: fa0b2c7ece8d082f20478edd852ded09b4549c11e56c87e5fca756a813c3e632
     replacements:
       - *a62
       - *a63
       - *a64
       - *a65
+  2026-12-16:
+    date: 2026-12-16
+    day: Среда
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-16
+        day: Среда
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: fa0b2c7ece8d082f20478edd852ded09b4549c11e56c87e5fca756a813c3e632
+          fetchedAt: 2026-12-15T11:34:42.631Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b211f2f-5d78"
+          lastModified: Tue, 15 Dec 2026 11:06:23 GMT
+        replacements:
+          - &a66
+            date: 2026-12-16
+            group: СТ1-23
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: История России Утешев В.В.
+              room: Б502
+            source:
+              shift: first
+              row: 5
+              rawGroupName: СТ1-23
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: История России Утешев В.В.
+              rawRoom: Б502
+          - &a67
+            date: 2026-12-16
+            group: СТ1-23
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: МДК 01.01 Т.1.2./т
+            replacement:
+              raw: 1,2 п/гр. Краснянская Е.В.
+              room: В102
+            source:
+              shift: first
+              row: 6
+              rawGroupName: СТ1-23
+              rawLessonNumbers: "4"
+              rawOriginal: МДК 01.01 Т.1.2./т
+              rawReplacement: 1,2 п/гр. Краснянская Е.В.
+              rawRoom: В102
+          - &a68
+            date: 2026-12-16
+            group: СТ1-23
+            lessonNumbers:
+              - 5
+              - 6
+            type: cancel
+            original:
+              raw: Инж.граф.
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 7
+              rawGroupName: СТ1-23
+              rawLessonNumbers: 5,6
+              rawOriginal: Инж.граф.
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a66
+      - *a67
+      - *a68
 diagnostics: []
-semanticHash: 6ecf9b7f9145c40733699167159bd8df09f209643ad891cb79b5234c110ab3eb
+semanticHash: 4d5afe9ac7a60a30b47fe66f7001dcd0fb3d0461f0a88f10904b708700b18417

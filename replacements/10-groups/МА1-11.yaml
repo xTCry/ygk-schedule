@@ -2842,7 +2842,7 @@ dates:
         day: Вторник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2892,8 +2892,96 @@ dates:
               rawReplacement: История Коровкина А.М
               rawRoom: Экскурсия
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-16
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: fa0b2c7ece8d082f20478edd852ded09b4549c11e56c87e5fca756a813c3e632
     replacements:
       - *a78
       - *a79
+  2026-12-16:
+    date: 2026-12-16
+    day: Среда
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-16
+        day: Среда
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: fa0b2c7ece8d082f20478edd852ded09b4549c11e56c87e5fca756a813c3e632
+          fetchedAt: 2026-12-15T11:34:42.631Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b211f2f-5d78"
+          lastModified: Tue, 15 Dec 2026 11:06:23 GMT
+        replacements:
+          - &a80
+            date: 2026-12-16
+            group: МА1-11
+            lessonNumbers:
+              - 0
+              - 1
+              - 2
+            type: cancel
+            original:
+              raw: ОБиЗР, Матем.,Рус.яз.
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 57
+              rawGroupName: МА1-11
+              rawLessonNumbers: 0-2
+              rawOriginal: ОБиЗР, Матем.,Рус.яз.
+              rawReplacement: снято
+              rawRoom: ""
+          - &a81
+            date: 2026-12-16
+            group: МА1-11
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: Инд.проект
+            replacement:
+              raw: МДК 0.01 Тепляков А.Б.
+              room: МТ106
+            source:
+              shift: first
+              row: 58
+              rawGroupName: МА1-11
+              rawLessonNumbers: "3"
+              rawOriginal: Инд.проект
+              rawReplacement: МДК 0.01 Тепляков А.Б.
+              rawRoom: МТ106
+          - &a82
+            date: 2026-12-16
+            group: МА1-11
+            lessonNumbers:
+              - 4
+              - 5
+            type: add
+            original: null
+            replacement:
+              raw: Слесар.дело Щеглов И.А.
+              room: МТ103
+            source:
+              shift: first
+              row: 59
+              rawGroupName: МА1-11
+              rawLessonNumbers: 4,5
+              rawOriginal: ""
+              rawReplacement: Слесар.дело Щеглов И.А.
+              rawRoom: МТ103
+        diagnostics: []
+    replacements:
+      - *a80
+      - *a81
+      - *a82
 diagnostics: []
-semanticHash: 8b2bf894a17ad1bc5bda81a7dda0987c1e7fc55916bcb0ca8db1d2a45cba68f5
+semanticHash: b3156d3d8e600b9d20a1e978b7308b1535b58a68f48590ef85889402f1ef56d7

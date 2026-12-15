@@ -2229,7 +2229,7 @@ dates:
         day: Вторник
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2297,9 +2297,76 @@ dates:
               rawReplacement: Инф.техп/гр 2 Сердцева О.Д МДК 01.01 п/гр 1 Краснянская Е.В.
               rawRoom: Б403 В102
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-16
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: fa0b2c7ece8d082f20478edd852ded09b4549c11e56c87e5fca756a813c3e632
     replacements:
       - *a60
       - *a61
       - *a62
+  2026-12-16:
+    date: 2026-12-16
+    day: Среда
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-16
+        day: Среда
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: fa0b2c7ece8d082f20478edd852ded09b4549c11e56c87e5fca756a813c3e632
+          fetchedAt: 2026-12-15T11:34:42.631Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b211f2f-5d78"
+          lastModified: Tue, 15 Dec 2026 11:06:23 GMT
+        replacements:
+          - &a63
+            date: 2026-12-16
+            group: СТ1-21
+            lessonNumbers:
+              - 5
+            type: replace
+            original:
+              raw: МДК 01.01 Т.1.2./т
+            replacement:
+              raw: 1,2 п/гр. Краснянская Е.В.
+              room: В102
+            source:
+              shift: first
+              row: 8
+              rawGroupName: СТ1-21
+              rawLessonNumbers: "5"
+              rawOriginal: МДК 01.01 Т.1.2./т
+              rawReplacement: 1,2 п/гр. Краснянская Е.В.
+              rawRoom: В102
+          - &a64
+            date: 2026-12-16
+            group: СТ1-21
+            lessonNumbers:
+              - 6
+            type: replace
+            original:
+              raw: МДК 02.02 Т.2.5./т
+            replacement:
+              raw: п/гр. Рангелова Н.М.
+              room: А202
+            source:
+              shift: first
+              row: 9
+              rawGroupName: СТ1-21
+              rawLessonNumbers: "6"
+              rawOriginal: МДК 02.02 Т.2.5./т
+              rawReplacement: п/гр. Рангелова Н.М.
+              rawRoom: А202
+        diagnostics: []
+    replacements:
+      - *a63
+      - *a64
 diagnostics: []
-semanticHash: cb209cbc1bec8780978e49cc902354675ba34fcea07c0f2cb2bfec22520e99f6
+semanticHash: d447409208bf5b838815da039779ce2ed89fe32afc06f58cfc33e241d6b9c1e5
