@@ -3581,7 +3581,7 @@ dates:
         day: Среда
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3630,8 +3630,95 @@ dates:
             normalizedGroup: СА1-41
             sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
             sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+        finalizedBy:
+          date: 2026-12-17
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 4a28f733a278b18709fac0688cee9f8afb9a38f3f23e9e8e4da98c9c84047126
     replacements:
       - *a103
+  2026-12-17:
+    date: 2026-12-17
+    day: Четверг
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-17
+        day: Четверг
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 4a28f733a278b18709fac0688cee9f8afb9a38f3f23e9e8e4da98c9c84047126
+          fetchedAt: 2026-12-16T19:25:43.013Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b229647-2607"
+          lastModified: Wed, 16 Dec 2026 13:46:47 GMT
+        replacements:
+          - &a104
+            date: 2026-12-17
+            group: СА1-41
+            lessonNumbers:
+              - 1
+              - 2
+            type: replace
+            original:
+              raw: МДК 02.01
+            replacement:
+              raw: МДК 02.01 Грехова Е.И.
+              room: Криста
+            source:
+              shift: second
+              row: 38
+              rawGroupName: СА1-41
+              rawLessonNumbers: 1,2
+              rawOriginal: МДК 02.01
+              rawReplacement: МДК 02.01 Грехова Е.И.
+              rawRoom: Криста
+          - &a105
+            date: 2026-12-17
+            group: СА1-41
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: МДК 03.02
+            replacement:
+              raw: МДК 02.01 Грехова Е.И.
+              room: ДОТ
+            source:
+              shift: second
+              row: 39
+              rawGroupName: СА1-41
+              rawLessonNumbers: "3"
+              rawOriginal: МДК 03.02
+              rawReplacement: МДК 02.01 Грехова Е.И.
+              rawRoom: ДОТ
+          - &a106
+            date: 2026-12-17
+            group: СА1-41
+            lessonNumbers:
+              - 4
+            type: cancel
+            original:
+              raw: УП 03
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 40
+              rawGroupName: СА1-41
+              rawLessonNumbers: "4"
+              rawOriginal: УП 03
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a104
+      - *a105
+      - *a106
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -3691,4 +3778,4 @@ diagnostics:
       date: 2026-09-23
       shift: second
       sourceSha256: de5024a8471bcc89243463615c019b8cbbdabecab5607001203f66bb38ddc4b4
-semanticHash: 11c3fb63029709314ac19b0447fede748ecd751b40874304955b7b87cd98cd6e
+semanticHash: e630c7da5b083af158fd90d0fef52c56d3f3ec3dc9e9e1252c5c55b98d537ac6

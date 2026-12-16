@@ -3411,7 +3411,7 @@ dates:
         day: Среда
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3442,7 +3442,93 @@ dates:
               rawReplacement: МДК 02.0 Т.2.5. Рангелова Н.М.Трубин А.В.
               rawRoom: Б101Б202
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-17
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 7c1bbadff607d4b991e9d78574c4b881a4beb5a645714d2a5ff56d1503820b71
     replacements:
       - *a97
+  2026-12-17:
+    date: 2026-12-17
+    day: Четверг
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-17
+        day: Четверг
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 7c1bbadff607d4b991e9d78574c4b881a4beb5a645714d2a5ff56d1503820b71
+          fetchedAt: 2026-12-16T19:25:43.014Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b226e40-7059"
+          lastModified: Wed, 16 Dec 2026 10:56:00 GMT
+        replacements:
+          - &a98
+            date: 2026-12-17
+            group: СТ1-25
+            lessonNumbers:
+              - 1
+              - 2
+            type: add
+            original: null
+            replacement:
+              raw: История России Утешев В.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 12
+              rawGroupName: СТ1-25
+              rawLessonNumbers: 1,2
+              rawOriginal: ""
+              rawReplacement: История России Утешев В.В.
+              rawRoom: ДОТ
+          - &a99
+            date: 2026-12-17
+            group: СТ1-25
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: Инж.граф.
+            replacement:
+              raw: 1,2 п/гр.Инф.технол. Сердцева О.Д.
+              room: ДОТ
+            source:
+              shift: first
+              row: 13
+              rawGroupName: СТ1-25
+              rawLessonNumbers: "4"
+              rawOriginal: Инж.граф.
+              rawReplacement: 1,2 п/гр.Инф.технол. Сердцева О.Д.
+              rawRoom: ДОТ
+          - &a100
+            date: 2026-12-17
+            group: СТ1-25
+            lessonNumbers:
+              - 5
+            type: cancel
+            original:
+              raw: МДК 02.02 Т.2.5.
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 14
+              rawGroupName: СТ1-25
+              rawLessonNumbers: "5"
+              rawOriginal: МДК 02.02 Т.2.5.
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a98
+      - *a99
+      - *a100
 diagnostics: []
-semanticHash: 1b55895b8b99226d4ea76765f50c02d88c63933eeb72deadc9489ef649717961
+semanticHash: ae959d43d2d9dd855c7085534bb96213652b967be68806f75e9290ff1848d836

@@ -3993,7 +3993,7 @@ dates:
         day: Среда
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -4044,8 +4044,76 @@ dates:
             rawValue: "9.20"
             sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
             sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+        finalizedBy:
+          date: 2026-12-17
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 7c1bbadff607d4b991e9d78574c4b881a4beb5a645714d2a5ff56d1503820b71
     replacements:
       - *a112
+  2026-12-17:
+    date: 2026-12-17
+    day: Четверг
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-17
+        day: Четверг
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 7c1bbadff607d4b991e9d78574c4b881a4beb5a645714d2a5ff56d1503820b71
+          fetchedAt: 2026-12-16T19:25:43.014Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b226e40-7059"
+          lastModified: Wed, 16 Dec 2026 10:56:00 GMT
+        replacements:
+          - &a113
+            date: 2026-12-17
+            group: СТ1-17
+            lessonNumbers:
+              - 0
+              - 2
+            type: replace
+            original:
+              raw: Математика...
+            replacement:
+              raw: Информ. Жданова Н.А.Лужина А.С.
+              room: ДОТ
+            source:
+              shift: first
+              row: 57
+              rawGroupName: СТ1-17
+              rawLessonNumbers: 0,2
+              rawOriginal: Математика...
+              rawReplacement: Информ. Жданова Н.А.Лужина А.С.
+              rawRoom: ДОТ
+          - &a114
+            date: 2026-12-17
+            group: СТ1-17
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: ОШИ
+            replacement:
+              raw: Физика л/р Овсова К.С.Галочкина Н.Н.
+              room: ДОТ
+            source:
+              shift: first
+              row: 58
+              rawGroupName: СТ1-17
+              rawLessonNumbers: "1"
+              rawOriginal: ОШИ
+              rawReplacement: Физика л/р Овсова К.С.Галочкина Н.Н.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a113
+      - *a114
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -4107,4 +4175,4 @@ diagnostics:
       date: 2026-12-14
       shift: first
       sourceSha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
-semanticHash: dc42ca7be2700e3c84ba9827872c63ed18fca226cccf9ae0f30f3d4ecbe6d3bd
+semanticHash: 7e585f84d5c2ed86db9aaccf55be31161a0d46a56d84b6a5ec788ab33dac0dca

@@ -4483,7 +4483,7 @@ dates:
         day: Среда
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -4533,8 +4533,76 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-17
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 7c1bbadff607d4b991e9d78574c4b881a4beb5a645714d2a5ff56d1503820b71
     replacements:
       - *a119
       - *a120
+  2026-12-17:
+    date: 2026-12-17
+    day: Четверг
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-17
+        day: Четверг
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 7c1bbadff607d4b991e9d78574c4b881a4beb5a645714d2a5ff56d1503820b71
+          fetchedAt: 2026-12-16T19:25:43.014Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b226e40-7059"
+          lastModified: Wed, 16 Dec 2026 10:56:00 GMT
+        replacements:
+          - &a121
+            date: 2026-12-17
+            group: 4 ИКС
+            lessonNumbers:
+              - 0
+              - 3
+            type: cancel
+            original:
+              raw: МДК 04.01 УП 06 п/гр.2
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 117
+              rawGroupName: 4 ИКС
+              rawLessonNumbers: 0,3
+              rawOriginal: МДК 04.01 УП 06 п/гр.2
+              rawReplacement: снято
+              rawRoom: ""
+          - &a122
+            date: 2026-12-17
+            group: 4 ИКС
+            lessonNumbers:
+              - 1
+              - 2
+            type: replace
+            original:
+              raw: МДК 04.02, УП 06 п/гр.2
+            replacement:
+              raw: Псих.общ. Царькова Н.А.
+              room: к.38,к.39
+            source:
+              shift: first
+              row: 118
+              rawGroupName: 4 ИКС
+              rawLessonNumbers: 1,2
+              rawOriginal: МДК 04.02, УП 06 п/гр.2
+              rawReplacement: Псих.общ. Царькова Н.А.
+              rawRoom: к.38,к.39
+        diagnostics: []
+    replacements:
+      - *a121
+      - *a122
 diagnostics: []
-semanticHash: b84666e1b5cf3909e499a15fbbb3ba9bf38bdc1406f8ad94ab887ee07f77c98e
+semanticHash: 7cb923377161d048c3777008038e907b4b20f0631fc002b688bb65afecab53a7

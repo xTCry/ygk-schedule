@@ -1991,7 +1991,7 @@ dates:
         day: Среда
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2041,8 +2041,105 @@ dates:
               rawReplacement: УП 04 Грехова Е.И.Зайцев Р.А.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-17
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 4a28f733a278b18709fac0688cee9f8afb9a38f3f23e9e8e4da98c9c84047126
     replacements:
       - *a51
       - *a52
-diagnostics: []
-semanticHash: 4b4861a505abb683acd5849c44b03c27b93a8f62467fd7869809afe44b8634a8
+  2026-12-17:
+    date: 2026-12-17
+    day: Четверг
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-17
+        day: Четверг
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 4a28f733a278b18709fac0688cee9f8afb9a38f3f23e9e8e4da98c9c84047126
+          fetchedAt: 2026-12-16T19:25:43.013Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b229647-2607"
+          lastModified: Wed, 16 Dec 2026 13:46:47 GMT
+        replacements:
+          - &a53
+            date: 2026-12-17
+            group: СА1-31
+            lessonNumbers: []
+            type: unknown
+            original: null
+            replacement:
+              raw: Консультация Вершинина Н.А.
+              room: Б301
+            source:
+              shift: second
+              row: 15
+              rawGroupName: СА1-31
+              rawLessonNumbers: "11.00"
+              rawOriginal: ""
+              rawReplacement: Консультация Вершинина Н.А.
+              rawRoom: Б301
+        diagnostics:
+          - provider: ygk
+            code: INVALID_REPLACEMENT_LESSON_NUMBER
+            severity: warning
+            message: Не удалось разобрать номер пары или диапазон из таблицы замен
+            fingerprint: f6c13912bf8cd5f1ebfcb36180500b7007698256ce9d92eab30fefd61072b538
+            sheet: "Замены: Вторая смена"
+            row: 15
+            normalizedGroup: СА1-31
+            rawValue: "11.00"
+            sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+            sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          - provider: ygk
+            code: UNKNOWN_REPLACEMENT_TYPE
+            severity: warning
+            message: Строка замен не содержит данных, достаточных для определения действия
+            fingerprint: f7dda6028a2fcd667a3b49cf14fb39523bff46fdc6227cb622b8f5451691c1b9
+            sheet: "Замены: Вторая смена"
+            row: 15
+            normalizedGroup: СА1-31
+            rawValue: СА1-31 | 11.00 |  | Консультация Вершинина Н.А.
+            sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+            sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    replacements:
+      - *a53
+diagnostics:
+  - provider: ygk
+    code: INVALID_REPLACEMENT_LESSON_NUMBER
+    severity: warning
+    message: Не удалось разобрать номер пары или диапазон из таблицы замен
+    fingerprint: f6c13912bf8cd5f1ebfcb36180500b7007698256ce9d92eab30fefd61072b538
+    sheet: "Замены: Вторая смена"
+    row: 15
+    normalizedGroup: СА1-31
+    rawValue: "11.00"
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    context:
+      date: 2026-12-17
+      shift: second
+      sourceSha256: 4a28f733a278b18709fac0688cee9f8afb9a38f3f23e9e8e4da98c9c84047126
+  - provider: ygk
+    code: UNKNOWN_REPLACEMENT_TYPE
+    severity: warning
+    message: Строка замен не содержит данных, достаточных для определения действия
+    fingerprint: f7dda6028a2fcd667a3b49cf14fb39523bff46fdc6227cb622b8f5451691c1b9
+    sheet: "Замены: Вторая смена"
+    row: 15
+    normalizedGroup: СА1-31
+    rawValue: СА1-31 | 11.00 |  | Консультация Вершинина Н.А.
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    context:
+      date: 2026-12-17
+      shift: second
+      sourceSha256: 4a28f733a278b18709fac0688cee9f8afb9a38f3f23e9e8e4da98c9c84047126
+semanticHash: 2a5432be45ecb68a20e3ee03f541cc073874e1379e7bd7658d8f83d2cfcedf3d

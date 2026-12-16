@@ -1909,7 +1909,7 @@ dates:
         day: Среда
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1960,8 +1960,75 @@ dates:
               rawReplacement: Эф.поведение Царькова Н.А.
               rawRoom: к.25
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-17
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 7c1bbadff607d4b991e9d78574c4b881a4beb5a645714d2a5ff56d1503820b71
     replacements:
       - *a48
       - *a49
+  2026-12-17:
+    date: 2026-12-17
+    day: Четверг
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-17
+        day: Четверг
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 7c1bbadff607d4b991e9d78574c4b881a4beb5a645714d2a5ff56d1503820b71
+          fetchedAt: 2026-12-16T19:25:43.014Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b226e40-7059"
+          lastModified: Wed, 16 Dec 2026 10:56:00 GMT
+        replacements:
+          - &a50
+            date: 2026-12-17
+            group: 7 МРТ
+            lessonNumbers:
+              - 1
+              - 2
+            type: cancel
+            original:
+              raw: МДК 03.01,03.02
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 125
+              rawGroupName: 7 МРТ
+              rawLessonNumbers: 1,2
+              rawOriginal: МДК 03.01,03.02
+              rawReplacement: снято
+              rawRoom: ""
+          - &a51
+            date: 2026-12-17
+            group: 7 МРТ
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: ОФГ
+            replacement:
+              raw: Эф.поведение Царькова Н.А.
+              room: к.25
+            source:
+              shift: first
+              row: 124
+              rawGroupName: 7 МРТ
+              rawLessonNumbers: "3"
+              rawOriginal: ОФГ
+              rawReplacement: Эф.поведение Царькова Н.А.
+              rawRoom: к.25
+        diagnostics: []
+    replacements:
+      - *a50
+      - *a51
 diagnostics: []
-semanticHash: e903446a978dd4e064a128900b3c036afcc85c451ed055306766f049200a8803
+semanticHash: d8bbf71ae32edcea975282e22d79134f7df1f166271663f04d3277a76bff77f5

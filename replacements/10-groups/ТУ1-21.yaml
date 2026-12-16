@@ -2498,7 +2498,7 @@ dates:
         day: Среда
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2549,8 +2549,76 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-17
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 4a28f733a278b18709fac0688cee9f8afb9a38f3f23e9e8e4da98c9c84047126
     replacements:
       - *a65
       - *a66
+  2026-12-17:
+    date: 2026-12-17
+    day: Четверг
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-17
+        day: Четверг
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 4a28f733a278b18709fac0688cee9f8afb9a38f3f23e9e8e4da98c9c84047126
+          fetchedAt: 2026-12-16T19:25:43.013Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b229647-2607"
+          lastModified: Wed, 16 Dec 2026 13:46:47 GMT
+        replacements:
+          - &a67
+            date: 2026-12-17
+            group: ТУ1-21
+            lessonNumbers:
+              - 1
+              - 2
+              - 3
+            type: replace
+            original:
+              raw: ...Инф.экс.
+            replacement:
+              raw: МДК 01.01 Мартынова С.В.
+              room: ДОТ
+            source:
+              shift: second
+              row: 7
+              rawGroupName: ТУ1-21
+              rawLessonNumbers: 1-3
+              rawOriginal: ...Инф.экс.
+              rawReplacement: МДК 01.01 Мартынова С.В.
+              rawRoom: ДОТ
+          - &a68
+            date: 2026-12-17
+            group: ТУ1-21
+            lessonNumbers:
+              - 4
+            type: cancel
+            original:
+              raw: Физкультура
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 8
+              rawGroupName: ТУ1-21
+              rawLessonNumbers: "4"
+              rawOriginal: Физкультура
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a67
+      - *a68
 diagnostics: []
-semanticHash: ed7994cb69567a126ac75c21578bee6c6442fd1417cd2662204f1c1ba4ded7a8
+semanticHash: f3d22967ffc128e03d2d50070a50a8ec20cd030cfa5d6084b092f650fe07de3d
