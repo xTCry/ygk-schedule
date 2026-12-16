@@ -6673,7 +6673,7 @@
           "day": "Вторник",
           "weekType": "denominator",
           "shift": "second",
-          "status": "mutable",
+          "status": "finalized",
           "source": {
             "id": "https://menu.sttec.yar.ru/timetable/rasp_second.html",
             "fileName": "rasp_second.html",
@@ -6735,7 +6735,12 @@
               }
             }
           ],
-          "diagnostics": []
+          "diagnostics": [],
+          "finalizedBy": {
+            "date": "2026-12-16",
+            "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_second.html",
+            "sourceSha256": "b4c0c559e22afb0194ae15e2cab0d35a6b8d506521b2ea4af5f969d01799a8ba"
+          }
         }
       },
       "replacements": [
@@ -6789,9 +6794,120 @@
           }
         }
       ]
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "day": "Среда",
+      "weekType": "denominator",
+      "shifts": {
+        "second": {
+          "date": "2026-12-16",
+          "day": "Среда",
+          "weekType": "denominator",
+          "shift": "second",
+          "status": "mutable",
+          "source": {
+            "id": "https://menu.sttec.yar.ru/timetable/rasp_second.html",
+            "fileName": "rasp_second.html",
+            "sha256": "b4c0c559e22afb0194ae15e2cab0d35a6b8d506521b2ea4af5f969d01799a8ba",
+            "fetchedAt": "2026-12-16T04:16:57.296Z",
+            "url": "https://menu.sttec.yar.ru/timetable/rasp_second.html",
+            "shift": "second",
+            "etag": "W/\"6b214071-2938\"",
+            "lastModified": "Tue, 15 Dec 2026 13:28:17 GMT"
+          },
+          "replacements": [
+            {
+              "date": "2026-12-16",
+              "group": "СА1-41",
+              "lessonNumbers": [],
+              "type": "unknown",
+              "original": null,
+              "replacement": {
+                "raw": "день самоподготовки"
+              },
+              "source": {
+                "shift": "second",
+                "row": 24,
+                "rawGroupName": "СА1-41",
+                "rawLessonNumbers": "",
+                "rawOriginal": "",
+                "rawReplacement": "день самоподготовки",
+                "rawRoom": ""
+              }
+            }
+          ],
+          "diagnostics": [
+            {
+              "provider": "ygk",
+              "code": "UNKNOWN_REPLACEMENT_TYPE",
+              "severity": "warning",
+              "message": "Строка замен не содержит данных, достаточных для определения действия",
+              "fingerprint": "045a6468cda164f383301341685d5bedeb22ec64eeb5bca9148e93d651c71d36",
+              "sheet": "Замены: Вторая смена",
+              "row": 24,
+              "normalizedGroup": "СА1-41",
+              "rawValue": "СА1-41 |  |  | день самоподготовки",
+              "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_second.html",
+              "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_second.html"
+            },
+            {
+              "provider": "ygk",
+              "code": "INVALID_REPLACEMENT_LESSON_NUMBER",
+              "severity": "warning",
+              "message": "Не удалось разобрать номер пары или диапазон из таблицы замен",
+              "fingerprint": "ba9f64ba37f32eda8b98c395064e80ec45051932ad0d4fb37e54691a44afc5e7",
+              "sheet": "Замены: Вторая смена",
+              "row": 24,
+              "normalizedGroup": "СА1-41",
+              "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_second.html",
+              "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_second.html"
+            }
+          ]
+        }
+      },
+      "replacements": [
+        {
+          "date": "2026-12-16",
+          "group": "СА1-41",
+          "lessonNumbers": [],
+          "type": "unknown",
+          "original": null,
+          "replacement": {
+            "raw": "день самоподготовки"
+          },
+          "source": {
+            "shift": "second",
+            "row": 24,
+            "rawGroupName": "СА1-41",
+            "rawLessonNumbers": "",
+            "rawOriginal": "",
+            "rawReplacement": "день самоподготовки",
+            "rawRoom": ""
+          }
+        }
+      ]
     }
   },
   "diagnostics": [
+    {
+      "provider": "ygk",
+      "code": "UNKNOWN_REPLACEMENT_TYPE",
+      "severity": "warning",
+      "message": "Строка замен не содержит данных, достаточных для определения действия",
+      "fingerprint": "045a6468cda164f383301341685d5bedeb22ec64eeb5bca9148e93d651c71d36",
+      "sheet": "Замены: Вторая смена",
+      "row": 24,
+      "normalizedGroup": "СА1-41",
+      "rawValue": "СА1-41 |  |  | день самоподготовки",
+      "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_second.html",
+      "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_second.html",
+      "context": {
+        "date": "2026-12-16",
+        "shift": "second",
+        "sourceSha256": "b4c0c559e22afb0194ae15e2cab0d35a6b8d506521b2ea4af5f969d01799a8ba"
+      }
+    },
     {
       "provider": "ygk",
       "code": "INVALID_REPLACEMENT_LESSON_NUMBER",
@@ -6807,6 +6923,23 @@
         "date": "2026-09-23",
         "shift": "second",
         "sourceSha256": "de5024a8471bcc89243463615c019b8cbbdabecab5607001203f66bb38ddc4b4"
+      }
+    },
+    {
+      "provider": "ygk",
+      "code": "INVALID_REPLACEMENT_LESSON_NUMBER",
+      "severity": "warning",
+      "message": "Не удалось разобрать номер пары или диапазон из таблицы замен",
+      "fingerprint": "ba9f64ba37f32eda8b98c395064e80ec45051932ad0d4fb37e54691a44afc5e7",
+      "sheet": "Замены: Вторая смена",
+      "row": 24,
+      "normalizedGroup": "СА1-41",
+      "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_second.html",
+      "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_second.html",
+      "context": {
+        "date": "2026-12-16",
+        "shift": "second",
+        "sourceSha256": "b4c0c559e22afb0194ae15e2cab0d35a6b8d506521b2ea4af5f969d01799a8ba"
       }
     },
     {
@@ -6828,5 +6961,5 @@
       }
     }
   ],
-  "semanticHash": "36474a43d3e7883961ab07dfcb52786e93f4b9c3c0948267f9f7c339ca452a1a"
+  "semanticHash": "11c3fb63029709314ac19b0447fede748ecd751b40874304955b7b87cd98cd6e"
 }

@@ -2452,7 +2452,7 @@ dates:
         day: Вторник
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2482,7 +2482,75 @@ dates:
               rawReplacement: МДК 01.01 Мартынова С.В.
               rawRoom: Ф206
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-16
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: b4c0c559e22afb0194ae15e2cab0d35a6b8d506521b2ea4af5f969d01799a8ba
     replacements:
       - *a64
+  2026-12-16:
+    date: 2026-12-16
+    day: Среда
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-16
+        day: Среда
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: b4c0c559e22afb0194ae15e2cab0d35a6b8d506521b2ea4af5f969d01799a8ba
+          fetchedAt: 2026-12-16T04:16:57.296Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b214071-2938"
+          lastModified: Tue, 15 Dec 2026 13:28:17 GMT
+        replacements:
+          - &a65
+            date: 2026-12-16
+            group: ТУ1-21
+            lessonNumbers:
+              - 0
+              - 1
+              - 2
+            type: add
+            original: null
+            replacement:
+              raw: Менеджмент Мартынова С.В.
+              room: Ф104
+            source:
+              shift: second
+              row: 3
+              rawGroupName: ТУ1-21
+              rawLessonNumbers: 0-2
+              rawOriginal: ""
+              rawReplacement: Менеджмент Мартынова С.В.
+              rawRoom: Ф104
+          - &a66
+            date: 2026-12-16
+            group: ТУ1-21
+            lessonNumbers:
+              - 4
+              - 5
+            type: cancel
+            original:
+              raw: Ин.яз.Пред.деят.
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 2
+              rawGroupName: ТУ1-21
+              rawLessonNumbers: 4,5
+              rawOriginal: Ин.яз.Пред.деят.
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a65
+      - *a66
 diagnostics: []
-semanticHash: b4c717b56c97627d82ce0f9eb42bee72aaf2836dc559ed3276c7357b6fd7e48a
+semanticHash: ed7994cb69567a126ac75c21578bee6c6442fd1417cd2662204f1c1ba4ded7a8

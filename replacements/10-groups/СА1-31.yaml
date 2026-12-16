@@ -1903,7 +1903,7 @@ dates:
         day: Вторник
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -1973,9 +1973,76 @@ dates:
               rawReplacement: УП 01.02 Хожайнова М.Г.Зайцев Р.А
               rawRoom: Б308Б309
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-16
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: b4c0c559e22afb0194ae15e2cab0d35a6b8d506521b2ea4af5f969d01799a8ba
     replacements:
       - *a48
       - *a49
       - *a50
+  2026-12-16:
+    date: 2026-12-16
+    day: Среда
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-16
+        day: Среда
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: b4c0c559e22afb0194ae15e2cab0d35a6b8d506521b2ea4af5f969d01799a8ba
+          fetchedAt: 2026-12-16T04:16:57.296Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b214071-2938"
+          lastModified: Tue, 15 Dec 2026 13:28:17 GMT
+        replacements:
+          - &a51
+            date: 2026-12-16
+            group: СА1-31
+            lessonNumbers:
+              - 5
+            type: replace
+            original:
+              raw: БЖ
+            replacement:
+              raw: УП 01.02 Хожайнова М.Г.Зайцев Р.А.
+              room: ДОТ
+            source:
+              shift: second
+              row: 25
+              rawGroupName: СА1-31
+              rawLessonNumbers: "5"
+              rawOriginal: БЖ
+              rawReplacement: УП 01.02 Хожайнова М.Г.Зайцев Р.А.
+              rawRoom: ДОТ
+          - &a52
+            date: 2026-12-16
+            group: СА1-31
+            lessonNumbers:
+              - 6
+            type: replace
+            original:
+              raw: Теор.вероят.
+            replacement:
+              raw: УП 04 Грехова Е.И.Зайцев Р.А.
+              room: ДОТ
+            source:
+              shift: second
+              row: 26
+              rawGroupName: СА1-31
+              rawLessonNumbers: "6"
+              rawOriginal: Теор.вероят.
+              rawReplacement: УП 04 Грехова Е.И.Зайцев Р.А.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a51
+      - *a52
 diagnostics: []
-semanticHash: daab6e27b9ad33b72f0f939ef30c4d05804e9daf62109944d1230707df997fd9
+semanticHash: 4b4861a505abb683acd5849c44b03c27b93a8f62467fd7869809afe44b8634a8

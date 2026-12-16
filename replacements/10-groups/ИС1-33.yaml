@@ -2992,7 +2992,7 @@ dates:
         day: Вторник
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3043,9 +3043,76 @@ dates:
               rawReplacement: МДК 06.02 /теор Королева П.Д.
               rawRoom: Б305
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-16
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: b4c0c559e22afb0194ae15e2cab0d35a6b8d506521b2ea4af5f969d01799a8ba
     replacements:
       - *a80
       - *a81
+  2026-12-16:
+    date: 2026-12-16
+    day: Среда
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-16
+        day: Среда
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: b4c0c559e22afb0194ae15e2cab0d35a6b8d506521b2ea4af5f969d01799a8ba
+          fetchedAt: 2026-12-16T04:16:57.296Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b214071-2938"
+          lastModified: Tue, 15 Dec 2026 13:28:17 GMT
+        replacements:
+          - &a82
+            date: 2026-12-16
+            group: ИС1-33
+            lessonNumbers:
+              - 1
+              - 2
+            type: add
+            original: null
+            replacement:
+              raw: МДК 08.02 Кербетова А.С.
+              room: ЯПЭК
+            source:
+              shift: second
+              row: 22
+              rawGroupName: ИС1-33
+              rawLessonNumbers: 1,2
+              rawOriginal: ""
+              rawReplacement: МДК 08.02 Кербетова А.С.
+              rawRoom: ЯПЭК
+          - &a83
+            date: 2026-12-16
+            group: ИС1-33
+            lessonNumbers:
+              - 4
+              - 5
+            type: cancel
+            original:
+              raw: МДК 08.02
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 23
+              rawGroupName: ИС1-33
+              rawLessonNumbers: 4,5
+              rawOriginal: МДК 08.02
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a82
+      - *a83
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3076,4 +3143,4 @@ diagnostics:
       date: 2026-12-12
       shift: second
       sourceSha256: bfceac1d102a53e72c4e4415cdf2506284a9e3187c01f502e22c993dcd6bec03
-semanticHash: fa822986f5a0473c4fa7b0fed10e47e2e1e510faca3bf1ab262706fabe9382f9
+semanticHash: de31f8414b1bb193735fcbedc02e16f423e63db286f917c0c0e9a25206c16bce
