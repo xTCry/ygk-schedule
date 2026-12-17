@@ -2547,7 +2547,7 @@ dates:
         day: Четверг
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2598,8 +2598,75 @@ dates:
               rawReplacement: История Росссии Утешев В.В.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-18
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 65e8de474868f9c9f26cc144ccda1b884793cc94df815149367d000b4f63a715
     replacements:
       - *a69
       - *a70
+  2026-12-18:
+    date: 2026-12-18
+    day: Пятница
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-18
+        day: Пятница
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 65e8de474868f9c9f26cc144ccda1b884793cc94df815149367d000b4f63a715
+          fetchedAt: 2026-12-17T15:44:53.632Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b23c24b-6b32"
+          lastModified: Thu, 17 Dec 2026 11:06:51 GMT
+        replacements:
+          - &a71
+            date: 2026-12-18
+            group: СТ1-23
+            lessonNumbers:
+              - 1
+              - 2
+            type: replace
+            original:
+              raw: ...Физкул.
+            replacement:
+              raw: История России Утешев В.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 6
+              rawGroupName: СТ1-23
+              rawLessonNumbers: 1,2
+              rawOriginal: ...Физкул.
+              rawReplacement: История России Утешев В.В.
+              rawRoom: ДОТ
+          - &a72
+            date: 2026-12-18
+            group: СТ1-23
+            lessonNumbers:
+              - 5
+            type: cancel
+            original:
+              raw: Тех.механика п/гр.1
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 7
+              rawGroupName: СТ1-23
+              rawLessonNumbers: "5"
+              rawOriginal: Тех.механика п/гр.1
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a71
+      - *a72
 diagnostics: []
-semanticHash: 5ae880e0784c582d071cc768283f4cfe5d09ef225cf2713c0ee1d1c5de7e49db
+semanticHash: 77c00ab9d1f8fe47a50a2a42e6129fe16bf14f348e14ffbea975477d32a40f54

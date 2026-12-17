@@ -4011,7 +4011,7 @@ dates:
         day: Четверг
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -4062,8 +4062,96 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-18
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 6fa2ffd4e7e765e71a98530d51a9374c3085b6e0578731475540664fa63922d6
     replacements:
       - *a122
       - *a123
+  2026-12-18:
+    date: 2026-12-18
+    day: Пятница
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-18
+        day: Пятница
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 6fa2ffd4e7e765e71a98530d51a9374c3085b6e0578731475540664fa63922d6
+          fetchedAt: 2026-12-17T15:44:53.631Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b23e239-25e1"
+          lastModified: Thu, 17 Dec 2026 13:23:05 GMT
+        replacements:
+          - &a124
+            date: 2026-12-18
+            group: АР1-31
+            lessonNumbers:
+              - 2
+              - 3
+            type: cancel
+            original:
+              raw: МДК 01.05 п/гр.1
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 35
+              rawGroupName: АР1-31
+              rawLessonNumbers: 2,3
+              rawOriginal: МДК 01.05 п/гр.1
+              rawReplacement: снято
+              rawRoom: ""
+          - &a125
+            date: 2026-12-18
+            group: АР1-31
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: МДК 01.05,01.02
+            replacement:
+              raw: МДК 01.05 Балина С.А.
+              room: ДОТ
+            source:
+              shift: second
+              row: 36
+              rawGroupName: АР1-31
+              rawLessonNumbers: "4"
+              rawOriginal: МДК 01.05,01.02
+              rawReplacement: МДК 01.05 Балина С.А.
+              rawRoom: ДОТ
+          - &a126
+            date: 2026-12-18
+            group: АР1-31
+            lessonNumbers:
+              - 5
+              - 6
+            type: replace
+            original:
+              raw: МДК 01.05 п/гр.2
+            replacement:
+              raw: 1,2 п/гр.МДК 01.05 Балина С.А.
+              room: ДОТ
+            source:
+              shift: second
+              row: 37
+              rawGroupName: АР1-31
+              rawLessonNumbers: 5,6
+              rawOriginal: МДК 01.05 п/гр.2
+              rawReplacement: 1,2 п/гр.МДК 01.05 Балина С.А.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a124
+      - *a125
+      - *a126
 diagnostics: []
-semanticHash: 93815f5f355870cbb56419ae53221f9334a77929b303267b988f486faf2fd494
+semanticHash: 7fe314949af606833bf9d0b7a1c83dfe1c51e76031de205bcc0c4eb43a18c667

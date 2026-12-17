@@ -2094,7 +2094,7 @@ dates:
         day: Четверг
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2125,7 +2125,73 @@ dates:
               rawReplacement: Литература Федорова А.А.
               rawRoom: к.31
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-18
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 65e8de474868f9c9f26cc144ccda1b884793cc94df815149367d000b4f63a715
     replacements:
       - *a51
+  2026-12-18:
+    date: 2026-12-18
+    day: Пятница
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-18
+        day: Пятница
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 65e8de474868f9c9f26cc144ccda1b884793cc94df815149367d000b4f63a715
+          fetchedAt: 2026-12-17T15:44:53.632Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b23c24b-6b32"
+          lastModified: Thu, 17 Dec 2026 11:06:51 GMT
+        replacements:
+          - &a52
+            date: 2026-12-18
+            group: 37 ЭМЕХ
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: Физика
+            replacement:
+              raw: Биология Царькова Н.А.
+              room: к.25
+            source:
+              shift: first
+              row: 106
+              rawGroupName: 37 ЭМЕХ
+              rawLessonNumbers: "1"
+              rawOriginal: Физика
+              rawReplacement: Биология Царькова Н.А.
+              rawRoom: к.25
+          - &a53
+            date: 2026-12-18
+            group: 37 ЭМЕХ
+            lessonNumbers:
+              - 3
+            type: cancel
+            original:
+              raw: Инд.проект
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 107
+              rawGroupName: 37 ЭМЕХ
+              rawLessonNumbers: "3"
+              rawOriginal: Инд.проект
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a52
+      - *a53
 diagnostics: []
-semanticHash: 959b5cbe2e3d5fc73cff198f6ad669550bb092eece9b073aa2114e8612d45970
+semanticHash: f4024eb08dc008cec0cd71acee560d712d06c5ec89ad23cd31489ba5eb5e281e

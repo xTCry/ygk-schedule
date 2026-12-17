@@ -7819,6 +7819,111 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
               status: scheduled
               replacements: []
+  2026-12-18:
+    date: 2026-12-18
+    day: Пятница
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-18
+        day: Пятница
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 65e8de474868f9c9f26cc144ccda1b884793cc94df815149367d000b4f63a715
+          fetchedAt: 2026-12-17T15:44:53.632Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b23c24b-6b32"
+          lastModified: Thu, 17 Dec 2026 11:06:51 GMT
+      second:
+        date: 2026-12-18
+        day: Пятница
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 6fa2ffd4e7e765e71a98530d51a9374c3085b6e0578731475540664fa63922d6
+          fetchedAt: 2026-12-17T15:44:53.631Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b23e239-25e1"
+          lastModified: Thu, 17 Dec 2026 13:23:05 GMT
+    groups:
+      СД2-31:
+        group: СД2-31
+        date: 2026-12-18
+        day: Пятница
+        lessons:
+          - number: 2
+            variants:
+              - subject: МДК.06.01 Т.1.1. Сметная документация п/гр2
+                teacher: Силантьева С.И.
+                room: Б406
+                weekType: denominator
+                subgroup: "2"
+                sourceRow: 188
+            source:
+              sheet: СД2-11 СД2-13 СД2-21 СД2-31
+              rowStart: 187
+              rowEnd: 188
+              rawGroupName: СД2-31/СД2-32
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements: []
+          - number: 3
+            variants:
+              - subject: МДК.06.01 Т.1.1. Сметная документация п/гр2
+                teacher: Силантьева С.И.
+                room: Б406
+                weekType: denominator
+                subgroup: "2"
+                sourceRow: 190
+            source:
+              sheet: СД2-11 СД2-13 СД2-21 СД2-31
+              rowStart: 189
+              rowEnd: 190
+              rawGroupName: СД2-31/СД2-32
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements: []
+          - number: 4
+            variants:
+              - subject: МДК.06.01 Т.1.1. Сметная документация
+                teacher: Силантьева С.И.
+                room: Б501
+                weekType: both
+                rawSubject: "МДК.06.01 Т.1.1. Сметная документация "
+                sourceRow: 191
+            source:
+              sheet: СД2-11 СД2-13 СД2-21 СД2-31
+              rowStart: 191
+              rowEnd: 192
+              rawGroupName: СД2-31/СД2-32
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements: []
+          - number: 5
+            variants:
+              - subject: Иностранный язык в профессиональной деятельности
+                teacher: |-
+                  Махрова Н.Н.
+                  Смирнова Е.Ф.
+                room: А203
+                weekType: both
+                sourceRow: 193
+            source:
+              sheet: СД2-11 СД2-13 СД2-21 СД2-31
+              rowStart: 193
+              rowEnd: 194
+              rawGroupName: СД2-31/СД2-32
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements: []
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -7845,6 +7950,21 @@ diagnostics:
     code: INVALID_REPLACEMENT_LESSON_NUMBER
     severity: warning
     message: Не удалось разобрать номер пары или диапазон из таблицы замен
+    fingerprint: 07b7b9bdb6cbaa9dd41c54bde060f8dd6a90d52650b3dd36540dc1db1d5dcd94
+    sheet: "Замены: Первая смена"
+    row: 18
+    normalizedGroup: СД2-31
+    rawValue: "17.05"
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    context:
+      date: 2026-12-18
+      shift: first
+      sourceSha256: 65e8de474868f9c9f26cc144ccda1b884793cc94df815149367d000b4f63a715
+  - provider: ygk
+    code: INVALID_REPLACEMENT_LESSON_NUMBER
+    severity: warning
+    message: Не удалось разобрать номер пары или диапазон из таблицы замен
     fingerprint: 481ba65a8dbd1a5608d5f22fbdb4a7238d6f5c96d338d3b964b91006d38fbd3b
     sheet: "Замены: Первая смена"
     row: 25
@@ -7855,6 +7975,21 @@ diagnostics:
       date: 2026-09-28
       shift: first
       sourceSha256: d7c285a2ac984e80bb095454160508f2224089ef27597a00f65cf5d29188abaf
+  - provider: ygk
+    code: UNKNOWN_REPLACEMENT_TYPE
+    severity: warning
+    message: Строка замен не содержит данных, достаточных для определения действия
+    fingerprint: 79942a5958c1e50e28bae3f10ccf0c4c7d019eb83e1d010d525710ed0fca5234
+    sheet: "Замены: Первая смена"
+    row: 18
+    normalizedGroup: СД2-31
+    rawValue: СД2-31 | 17.05 |  | Консультация Машкова Е.С.
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    context:
+      date: 2026-12-18
+      shift: first
+      sourceSha256: 65e8de474868f9c9f26cc144ccda1b884793cc94df815149367d000b4f63a715
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
     severity: warning
@@ -7891,4 +8026,4 @@ diagnostics:
         - so.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 8d531aa06588f0ca18031a9549dda9820a347d97cfa5101df696bbbfa93e13ae
+semanticHash: a5432d40082275c070ccf52e9b1385a7c6f169962eda4c8c4f9cc3e838db0e35

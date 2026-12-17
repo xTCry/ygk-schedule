@@ -4267,7 +4267,7 @@ dates:
         day: Четверг
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -4298,8 +4298,95 @@ dates:
               rawReplacement: Экон.организации Белогорская Я.В.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-18
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 6fa2ffd4e7e765e71a98530d51a9374c3085b6e0578731475540664fa63922d6
     replacements:
       - *a124
+  2026-12-18:
+    date: 2026-12-18
+    day: Пятница
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-18
+        day: Пятница
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 6fa2ffd4e7e765e71a98530d51a9374c3085b6e0578731475540664fa63922d6
+          fetchedAt: 2026-12-17T15:44:53.631Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b23e239-25e1"
+          lastModified: Thu, 17 Dec 2026 13:23:05 GMT
+        replacements:
+          - &a125
+            date: 2026-12-18
+            group: ДИ1-43
+            lessonNumbers:
+              - 2
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: Эф.поведение Малашкевич Д.А.
+              room: ДОТ
+            source:
+              shift: second
+              row: 25
+              rawGroupName: ДИ1-43
+              rawLessonNumbers: 2,3
+              rawOriginal: ""
+              rawReplacement: Эф.поведение Малашкевич Д.А.
+              rawRoom: ДОТ
+          - &a126
+            date: 2026-12-18
+            group: ДИ1-43
+            lessonNumbers:
+              - 4
+              - 5
+            type: replace
+            original:
+              raw: Рисунок Живопись
+            replacement:
+              raw: Рисунок Лапина А.А.Тарасова Н.А.
+              room: Б207Б208
+            source:
+              shift: second
+              row: 24
+              rawGroupName: ДИ1-43
+              rawLessonNumbers: 4,5
+              rawOriginal: Рисунок Живопись
+              rawReplacement: Рисунок Лапина А.А.Тарасова Н.А.
+              rawRoom: Б207Б208
+          - &a127
+            date: 2026-12-18
+            group: ДИ1-43
+            lessonNumbers:
+              - 6
+            type: cancel
+            original:
+              raw: Ин.язык
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 26
+              rawGroupName: ДИ1-43
+              rawLessonNumbers: "6"
+              rawOriginal: Ин.язык
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a125
+      - *a126
+      - *a127
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -4330,4 +4417,4 @@ diagnostics:
       date: 2026-09-21
       shift: second
       sourceSha256: 00b920491dafb9e694e89d8c0fb73c67d502fdb0a16cace4006b21219f372027
-semanticHash: c0975489c056d7f83b1231e13fc147b7dde332c44a8233d8f7134dd88750ae8a
+semanticHash: be2a5695b6cb5343eeeea006732de06b2f2e3064312fe2a81001969e0539381a

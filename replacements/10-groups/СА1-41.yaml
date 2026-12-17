@@ -3646,7 +3646,7 @@ dates:
         day: Четверг
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3715,10 +3715,75 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-18
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 6fa2ffd4e7e765e71a98530d51a9374c3085b6e0578731475540664fa63922d6
     replacements:
       - *a104
       - *a105
       - *a106
+  2026-12-18:
+    date: 2026-12-18
+    day: Пятница
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-18
+        day: Пятница
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 6fa2ffd4e7e765e71a98530d51a9374c3085b6e0578731475540664fa63922d6
+          fetchedAt: 2026-12-17T15:44:53.631Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b23e239-25e1"
+          lastModified: Thu, 17 Dec 2026 13:23:05 GMT
+        replacements:
+          - &a107
+            date: 2026-12-18
+            group: СА1-41
+            lessonNumbers: []
+            type: unknown
+            original: null
+            replacement:
+              raw: день самоподготовки
+            source:
+              shift: second
+              row: 19
+              rawGroupName: СА1-41
+              rawLessonNumbers: ""
+              rawOriginal: ""
+              rawReplacement: день самоподготовки
+              rawRoom: ""
+        diagnostics:
+          - provider: ygk
+            code: INVALID_REPLACEMENT_LESSON_NUMBER
+            severity: warning
+            message: Не удалось разобрать номер пары или диапазон из таблицы замен
+            fingerprint: 9fae6349ee91be1dcf5a648cea8f2a2381eaaa03a241df9eb8a2087e3b0ee3a1
+            sheet: "Замены: Вторая смена"
+            row: 19
+            normalizedGroup: СА1-41
+            sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+            sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          - provider: ygk
+            code: UNKNOWN_REPLACEMENT_TYPE
+            severity: warning
+            message: Строка замен не содержит данных, достаточных для определения действия
+            fingerprint: b5db9f675f313ebcf6b3c7d905bbee098d868b3a9680744f7f48d707912c81b7
+            sheet: "Замены: Вторая смена"
+            row: 19
+            normalizedGroup: СА1-41
+            rawValue: СА1-41 |  |  | день самоподготовки
+            sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+            sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    replacements:
+      - *a107
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -3753,6 +3818,35 @@ diagnostics:
     code: INVALID_REPLACEMENT_LESSON_NUMBER
     severity: warning
     message: Не удалось разобрать номер пары или диапазон из таблицы замен
+    fingerprint: 9fae6349ee91be1dcf5a648cea8f2a2381eaaa03a241df9eb8a2087e3b0ee3a1
+    sheet: "Замены: Вторая смена"
+    row: 19
+    normalizedGroup: СА1-41
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    context:
+      date: 2026-12-18
+      shift: second
+      sourceSha256: 6fa2ffd4e7e765e71a98530d51a9374c3085b6e0578731475540664fa63922d6
+  - provider: ygk
+    code: UNKNOWN_REPLACEMENT_TYPE
+    severity: warning
+    message: Строка замен не содержит данных, достаточных для определения действия
+    fingerprint: b5db9f675f313ebcf6b3c7d905bbee098d868b3a9680744f7f48d707912c81b7
+    sheet: "Замены: Вторая смена"
+    row: 19
+    normalizedGroup: СА1-41
+    rawValue: СА1-41 |  |  | день самоподготовки
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    context:
+      date: 2026-12-18
+      shift: second
+      sourceSha256: 6fa2ffd4e7e765e71a98530d51a9374c3085b6e0578731475540664fa63922d6
+  - provider: ygk
+    code: INVALID_REPLACEMENT_LESSON_NUMBER
+    severity: warning
+    message: Не удалось разобрать номер пары или диапазон из таблицы замен
     fingerprint: ba9f64ba37f32eda8b98c395064e80ec45051932ad0d4fb37e54691a44afc5e7
     sheet: "Замены: Вторая смена"
     row: 24
@@ -3778,4 +3872,4 @@ diagnostics:
       date: 2026-09-23
       shift: second
       sourceSha256: de5024a8471bcc89243463615c019b8cbbdabecab5607001203f66bb38ddc4b4
-semanticHash: e630c7da5b083af158fd90d0fef52c56d3f3ec3dc9e9e1252c5c55b98d537ac6
+semanticHash: 6903f418f69afada093b92385337b4566137ff512eaab2ea3ee6f65d0806808b

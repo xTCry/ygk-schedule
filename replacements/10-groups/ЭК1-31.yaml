@@ -2691,7 +2691,7 @@ dates:
         day: Четверг
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2742,9 +2742,106 @@ dates:
             rawValue: ЭК1-31 | 9.20 |  | Консультация Ноева О.В.
             sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
             sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+        finalizedBy:
+          date: 2026-12-18
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 65e8de474868f9c9f26cc144ccda1b884793cc94df815149367d000b4f63a715
     replacements:
       - *a72
+  2026-12-18:
+    date: 2026-12-18
+    day: Пятница
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-18
+        day: Пятница
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 65e8de474868f9c9f26cc144ccda1b884793cc94df815149367d000b4f63a715
+          fetchedAt: 2026-12-17T15:44:53.632Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b23c24b-6b32"
+          lastModified: Thu, 17 Dec 2026 11:06:51 GMT
+        replacements:
+          - &a73
+            date: 2026-12-18
+            group: ЭК1-31
+            lessonNumbers: []
+            type: unknown
+            original: null
+            replacement:
+              raw: Экзамен Ноева О.В.
+              room: Ф205
+            source:
+              shift: first
+              row: 83
+              rawGroupName: ЭК1-31
+              rawLessonNumbers: "9.20"
+              rawOriginal: ""
+              rawReplacement: Экзамен Ноева О.В.
+              rawRoom: Ф205
+        diagnostics:
+          - provider: ygk
+            code: INVALID_REPLACEMENT_LESSON_NUMBER
+            severity: warning
+            message: Не удалось разобрать номер пары или диапазон из таблицы замен
+            fingerprint: 0201938a566ebf1ad8b7940a33a796d95b372ee2645fa2bbb28461c809e2dbc4
+            sheet: "Замены: Первая смена"
+            row: 83
+            normalizedGroup: ЭК1-31
+            rawValue: "9.20"
+            sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+            sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          - provider: ygk
+            code: UNKNOWN_REPLACEMENT_TYPE
+            severity: warning
+            message: Строка замен не содержит данных, достаточных для определения действия
+            fingerprint: 04a3188a50192b593f36cd4021c89c1a3b54195af4f64deaf4af36375a4a000f
+            sheet: "Замены: Первая смена"
+            row: 83
+            normalizedGroup: ЭК1-31
+            rawValue: ЭК1-31 | 9.20 |  | Экзамен Ноева О.В.
+            sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+            sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    replacements:
+      - *a73
 diagnostics:
+  - provider: ygk
+    code: INVALID_REPLACEMENT_LESSON_NUMBER
+    severity: warning
+    message: Не удалось разобрать номер пары или диапазон из таблицы замен
+    fingerprint: 0201938a566ebf1ad8b7940a33a796d95b372ee2645fa2bbb28461c809e2dbc4
+    sheet: "Замены: Первая смена"
+    row: 83
+    normalizedGroup: ЭК1-31
+    rawValue: "9.20"
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    context:
+      date: 2026-12-18
+      shift: first
+      sourceSha256: 65e8de474868f9c9f26cc144ccda1b884793cc94df815149367d000b4f63a715
+  - provider: ygk
+    code: UNKNOWN_REPLACEMENT_TYPE
+    severity: warning
+    message: Строка замен не содержит данных, достаточных для определения действия
+    fingerprint: 04a3188a50192b593f36cd4021c89c1a3b54195af4f64deaf4af36375a4a000f
+    sheet: "Замены: Первая смена"
+    row: 83
+    normalizedGroup: ЭК1-31
+    rawValue: ЭК1-31 | 9.20 |  | Экзамен Ноева О.В.
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    context:
+      date: 2026-12-18
+      shift: first
+      sourceSha256: 65e8de474868f9c9f26cc144ccda1b884793cc94df815149367d000b4f63a715
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
     severity: warning
@@ -2804,4 +2901,4 @@ diagnostics:
       date: 2026-12-17
       shift: first
       sourceSha256: 7c1bbadff607d4b991e9d78574c4b881a4beb5a645714d2a5ff56d1503820b71
-semanticHash: b461a6c65c8ea7a4a69541ea5c4dcf20bdcbd9fd2346624cb4eb48abcc01eb8b
+semanticHash: 2f9d8feba23632e931be0f0486527c9f9a18d7d6cff37f48c6fa8c92a9d74d44

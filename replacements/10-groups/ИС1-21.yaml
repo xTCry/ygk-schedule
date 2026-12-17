@@ -3589,7 +3589,7 @@ dates:
         day: Четверг
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3658,10 +3658,96 @@ dates:
               rawReplacement: История Свободина Н.В.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-18
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 65e8de474868f9c9f26cc144ccda1b884793cc94df815149367d000b4f63a715
     replacements:
       - *a99
       - *a100
       - *a101
+  2026-12-18:
+    date: 2026-12-18
+    day: Пятница
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-18
+        day: Пятница
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 65e8de474868f9c9f26cc144ccda1b884793cc94df815149367d000b4f63a715
+          fetchedAt: 2026-12-17T15:44:53.632Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b23c24b-6b32"
+          lastModified: Thu, 17 Dec 2026 11:06:51 GMT
+        replacements:
+          - &a102
+            date: 2026-12-18
+            group: ИС1-21
+            lessonNumbers:
+              - 0
+            type: cancel
+            original:
+              raw: МДК 06.01
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 11
+              rawGroupName: ИС1-21
+              rawLessonNumbers: "0"
+              rawOriginal: МДК 06.01
+              rawReplacement: снято
+              rawRoom: ""
+          - &a103
+            date: 2026-12-18
+            group: ИС1-21
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: МДК 06.01
+            replacement:
+              raw: ОФГ Белогорская Я.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 10
+              rawGroupName: ИС1-21
+              rawLessonNumbers: "1"
+              rawOriginal: МДК 06.01
+              rawReplacement: ОФГ Белогорская Я.В.
+              rawRoom: ДОТ
+          - &a104
+            date: 2026-12-18
+            group: ИС1-21
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: ААС
+            replacement:
+              raw: /теория Груздев В.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 9
+              rawGroupName: ИС1-21
+              rawLessonNumbers: "2"
+              rawOriginal: ААС
+              rawReplacement: /теория Груздев В.В.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a102
+      - *a103
+      - *a104
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3723,4 +3809,4 @@ diagnostics:
       date: 2026-11-26
       shift: first
       sourceSha256: 5f3d2503e22acd3bfcadd83eafa36e63f63155cb66d58f1c5bfdf93302e1775f
-semanticHash: 7c9ad93339af278237bd754d675735619e25685849b8b2e4d837366783a4c8bd
+semanticHash: fe3fa186970cb6647071d8f64ea676e57c775df84d00c741e147e9021e81ba96

@@ -3731,7 +3731,7 @@ dates:
         day: Четверг
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3764,8 +3764,76 @@ dates:
               rawReplacement: Осн.электр. Овсова К.С.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-18
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 6fa2ffd4e7e765e71a98530d51a9374c3085b6e0578731475540664fa63922d6
     replacements:
       - *a102
+  2026-12-18:
+    date: 2026-12-18
+    day: Пятница
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-18
+        day: Пятница
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: 6fa2ffd4e7e765e71a98530d51a9374c3085b6e0578731475540664fa63922d6
+          fetchedAt: 2026-12-17T15:44:53.631Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b23e239-25e1"
+          lastModified: Thu, 17 Dec 2026 13:23:05 GMT
+        replacements:
+          - &a103
+            date: 2026-12-18
+            group: СТ1-31
+            lessonNumbers:
+              - 3
+              - 4
+              - 5
+            type: replace
+            original:
+              raw: МДК 01.01 Осн.фил.
+            replacement:
+              raw: Осн.электр. Овсова К.С.
+              room: ДОТ
+            source:
+              shift: second
+              row: 14
+              rawGroupName: СТ1-31
+              rawLessonNumbers: 3-5
+              rawOriginal: МДК 01.01 Осн.фил.
+              rawReplacement: Осн.электр. Овсова К.С.
+              rawRoom: ДОТ
+          - &a104
+            date: 2026-12-18
+            group: СТ1-31
+            lessonNumbers:
+              - 6
+            type: cancel
+            original:
+              raw: МДК 01.01 п/гр.2
+            replacement:
+              raw: снято
+            source:
+              shift: second
+              row: 15
+              rawGroupName: СТ1-31
+              rawLessonNumbers: "6"
+              rawOriginal: МДК 01.01 п/гр.2
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a103
+      - *a104
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3782,4 +3850,4 @@ diagnostics:
       date: 2026-12-07
       shift: second
       sourceSha256: eaf0b0114e20db7ede4cb956a7812ac328dcfd458ad8a302b8af37458322e23e
-semanticHash: 10f0182fc3ee82ba78d8a94e5db6cf58b062fb88e1ac1ac9b426b34608606ba6
+semanticHash: 3a61c33a1908f3d99bdc8f34fd8aaa56a3eefb256ca6aa2404d329fa9d208906
