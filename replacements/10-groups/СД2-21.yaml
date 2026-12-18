@@ -3566,7 +3566,7 @@ dates:
         day: Пятница
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3598,7 +3598,94 @@ dates:
               rawReplacement: МДК 01.01 Т.2.1.п/гр.2 Балина С.А.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-19
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: d5db8ce2fe86e886bdc953746a278fe3f230d0172f0452c4f7547662f9e84069
     replacements:
       - *a100
+  2026-12-19:
+    date: 2026-12-19
+    day: Суббота
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-19
+        day: Суббота
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: d5db8ce2fe86e886bdc953746a278fe3f230d0172f0452c4f7547662f9e84069
+          fetchedAt: 2026-12-18T15:43:50.453Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b25270a-2a64"
+          lastModified: Fri, 18 Dec 2026 12:28:58 GMT
+        replacements:
+          - &a101
+            date: 2026-12-19
+            group: СД2-21
+            lessonNumbers:
+              - 1
+              - 2
+            type: replace
+            original:
+              raw: МДК 02.03
+            replacement:
+              raw: 1,2 п/гр МДК 01.01 Балина С.А.
+              room: ДОТ
+            source:
+              shift: second
+              row: 8
+              rawGroupName: СД2-21
+              rawLessonNumbers: 1,2
+              rawOriginal: МДК 02.03
+              rawReplacement: 1,2 п/гр МДК 01.01 Балина С.А.
+              rawRoom: ДОТ
+          - &a102
+            date: 2026-12-19
+            group: СД2-21
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: МДК 02.02
+            replacement:
+              raw: МДК 02.03 Лапин И.В.
+              room: ДОТ
+            source:
+              shift: second
+              row: 9
+              rawGroupName: СД2-21
+              rawLessonNumbers: "3"
+              rawOriginal: МДК 02.02
+              rawReplacement: МДК 02.03 Лапин И.В.
+              rawRoom: ДОТ
+          - &a103
+            date: 2026-12-19
+            group: СД2-21
+            lessonNumbers:
+              - 4
+            type: add
+            original: null
+            replacement:
+              raw: 1,2 п/гр ИНф.тех. Кузьменко Е.В
+              room: ДОТ
+            source:
+              shift: second
+              row: 10
+              rawGroupName: СД2-21
+              rawLessonNumbers: "4"
+              rawOriginal: ""
+              rawReplacement: 1,2 п/гр ИНф.тех. Кузьменко Е.В
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a101
+      - *a102
+      - *a103
 diagnostics: []
-semanticHash: 5ac19a5ecd9ced0644fd6f51a683fb60555d62120369c32ddc19c77c7c3324b3
+semanticHash: dc411bfcab5ba34496e43b64831524dba027caae034274bd0826b34f512b2a37

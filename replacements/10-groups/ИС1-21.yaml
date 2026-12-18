@@ -3676,7 +3676,7 @@ dates:
         day: Пятница
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3744,10 +3744,57 @@ dates:
               rawReplacement: /теория Груздев В.В.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-19
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 13491e3434b9c8242573fd790ae14536e03b2db3734a59a08bc947e0c8efb1be
     replacements:
       - *a102
       - *a103
       - *a104
+  2026-12-19:
+    date: 2026-12-19
+    day: Суббота
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-19
+        day: Суббота
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 13491e3434b9c8242573fd790ae14536e03b2db3734a59a08bc947e0c8efb1be
+          fetchedAt: 2026-12-18T15:43:50.452Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b24fe8a-51bf"
+          lastModified: Fri, 18 Dec 2026 09:36:10 GMT
+        replacements:
+          - &a105
+            date: 2026-12-19
+            group: ИС1-21
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: МДК 02.01
+            replacement:
+              raw: Дискр.математика Холманова В.М.
+              room: М102
+            source:
+              shift: first
+              row: 24
+              rawGroupName: ИС1-21
+              rawLessonNumbers: "2"
+              rawOriginal: МДК 02.01
+              rawReplacement: Дискр.математика Холманова В.М.
+              rawRoom: М102
+        diagnostics: []
+    replacements:
+      - *a105
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3809,4 +3856,4 @@ diagnostics:
       date: 2026-11-26
       shift: first
       sourceSha256: 5f3d2503e22acd3bfcadd83eafa36e63f63155cb66d58f1c5bfdf93302e1775f
-semanticHash: fe3fa186970cb6647071d8f64ea676e57c775df84d00c741e147e9021e81ba96
+semanticHash: bc82c1ceb96ee6ce889131c2a0ac54ef3a733c4b858f15ba4240b92ad4946e80

@@ -13860,6 +13860,125 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
               status: scheduled
               replacements: []
+  2026-12-19:
+    date: 2026-12-19
+    day: Суббота
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-19
+        day: Суббота
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 13491e3434b9c8242573fd790ae14536e03b2db3734a59a08bc947e0c8efb1be
+          fetchedAt: 2026-12-18T15:43:50.452Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b24fe8a-51bf"
+          lastModified: Fri, 18 Dec 2026 09:36:10 GMT
+      second:
+        date: 2026-12-19
+        day: Суббота
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: d5db8ce2fe86e886bdc953746a278fe3f230d0172f0452c4f7547662f9e84069
+          fetchedAt: 2026-12-18T15:43:50.453Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b25270a-2a64"
+          lastModified: Fri, 18 Dec 2026 12:28:58 GMT
+    groups:
+      ДИ1-21:
+        group: ДИ1-21
+        date: 2026-12-19
+        day: Суббота
+        lessons:
+          - number: 1
+            variants:
+              - subject: История
+                teacher: Смирнов Б.Е.
+                room: ДОТ
+                weekType: both
+                rawSubject: История Смирнов Б.Е.
+                rawTeacher: Смирнов Б.Е.
+                rawRoom: ДОТ
+                sourceRow: 27
+            source:
+              sheet: "ДИ-2 курс ДИ-3 курс "
+              rowStart: 47
+              rowEnd: 48
+              rawGroupName: ДИ1-21/1-22
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a15
+                  date: 2026-12-19
+                  group: ДИ1-21
+                  lessonNumbers:
+                    - 0
+                    - 1
+                  type: replace
+                  original:
+                    raw: Ист.диз.ОФГ
+                  replacement:
+                    raw: История Смирнов Б.Е.
+                    room: ДОТ
+                  source:
+                    shift: first
+                    row: 27
+                    rawGroupName: ДИ1-21
+                    rawLessonNumbers: 0,1
+                    rawOriginal: Ист.диз.ОФГ
+                    rawReplacement: История Смирнов Б.Е.
+                    rawRoom: ДОТ
+                lessonNumber: 1
+                strategy: subject-word-mention
+          - number: 2
+            variants:
+              - subject: Основы финансовой грамотности
+                teacher: Ковалева С.В.
+                room: ДОТ
+                weekType: both
+                sourceRow: 49
+            source:
+              sheet: "ДИ-2 курс ДИ-3 курс "
+              rowStart: 49
+              rowEnd: 50
+              rawGroupName: ДИ1-21/1-22
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+          - number: 3
+            variants:
+              - subject: Рисунок с основами перспективы п/гр.1
+                teacher: Вакансия
+                room: ДОТ
+                weekType: denominator
+                subgroup: "1"
+                sourceRow: 52
+            source:
+              sheet: "ДИ-2 курс ДИ-3 курс "
+              rowStart: 51
+              rowEnd: 52
+              rawGroupName: ДИ1-21/1-22
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+        unresolvedReplacements:
+          - replacement: *a15
+            lessonNumber: 0
+            reason: lesson-not-found
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «Ист.диз.ОФГ». По замене: «История Смирнов Б.Е.».
+                Аудитория: «ДОТ»."
+              room: ДОТ
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -13889,6 +14008,27 @@ diagnostics:
           room: Б207
           subgroup: "2"
           sourceRow: 7
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Пара из замены отсутствует в базовом расписании
+    fingerprint: 25eae0891f8e64b01ffadd36cc7d245807b7fe51941e04f45a14a265dbf742e1
+    sheet: "Замены: Первая смена"
+    row: 27
+    normalizedGroup: ДИ1-21
+    rawValue: История Смирнов Б.Е.
+    context:
+      date: 2026-12-19
+      shift: first
+      sourceSha256: 13491e3434b9c8242573fd790ae14536e03b2db3734a59a08bc947e0c8efb1be
+      lessonNumber: 0
+      type: replace
+      reason: lesson-not-found
+      baseGroup: ДИ1-21
+      baseSourceFiles:
+        - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
   - provider: ygk
@@ -14099,4 +14239,4 @@ diagnostics:
           sourceRow: 31
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 44dc73afc4457a39d55e314f786e3124d66a1abbbc8bbc380757bb63b6d1bc87
+semanticHash: f278472210fac76ebde291396711d62605da5144ecafcf6e70ef9b02da516e35

@@ -4504,7 +4504,7 @@ dates:
         day: Пятница
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -4535,8 +4535,77 @@ dates:
               rawReplacement: Эф.поведение Малашкевич Д.А.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-19
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: d5db8ce2fe86e886bdc953746a278fe3f230d0172f0452c4f7547662f9e84069
     replacements:
       - *a135
+  2026-12-19:
+    date: 2026-12-19
+    day: Суббота
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-19
+        day: Суббота
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: d5db8ce2fe86e886bdc953746a278fe3f230d0172f0452c4f7547662f9e84069
+          fetchedAt: 2026-12-18T15:43:50.453Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b25270a-2a64"
+          lastModified: Fri, 18 Dec 2026 12:28:58 GMT
+        replacements:
+          - &a136
+            date: 2026-12-19
+            group: ДИ1-41
+            lessonNumbers:
+              - 2
+              - 3
+            type: replace
+            original:
+              raw: МДК 01.01 МДк 02.01
+            replacement:
+              raw: Рис.Живоп Тарасова Н.А Иванов Ю.А
+              room: ДОТ
+            source:
+              shift: second
+              row: 29
+              rawGroupName: ДИ1-41
+              rawLessonNumbers: 2,3
+              rawOriginal: МДК 01.01 МДк 02.01
+              rawReplacement: Рис.Живоп Тарасова Н.А Иванов Ю.А
+              rawRoom: ДОТ
+          - &a137
+            date: 2026-12-19
+            group: ДИ1-41
+            lessonNumbers:
+              - 4
+              - 5
+            type: replace
+            original:
+              raw: МДК 04.01, ..
+            replacement:
+              raw: Эф.поведение Малашкевич Д.А.
+              room: ДОТ
+            source:
+              shift: second
+              row: 28
+              rawGroupName: ДИ1-41
+              rawLessonNumbers: 4,5
+              rawOriginal: МДК 04.01, ..
+              rawReplacement: Эф.поведение Малашкевич Д.А.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a136
+      - *a137
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -4567,4 +4636,4 @@ diagnostics:
       date: 2026-09-24
       shift: second
       sourceSha256: c010be2f64b020fa9d32f1d921acb38625c8a539e424db58d6c571c9d5322602
-semanticHash: f07e075817b6852f3f43a2e9316d54e4fe72127bd93f942d45b261bd4070ef07
+semanticHash: 5ce1dd5cf19b1bdf6eceaf34cbb555ce0d004573f001a303b621980685dfcc63

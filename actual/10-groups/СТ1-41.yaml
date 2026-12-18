@@ -4615,6 +4615,138 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
               status: scheduled
               replacements: []
+  2026-12-19:
+    date: 2026-12-19
+    day: Суббота
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-19
+        day: Суббота
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 13491e3434b9c8242573fd790ae14536e03b2db3734a59a08bc947e0c8efb1be
+          fetchedAt: 2026-12-18T15:43:50.452Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b24fe8a-51bf"
+          lastModified: Fri, 18 Dec 2026 09:36:10 GMT
+      second:
+        date: 2026-12-19
+        day: Суббота
+        weekType: denominator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: d5db8ce2fe86e886bdc953746a278fe3f230d0172f0452c4f7547662f9e84069
+          fetchedAt: 2026-12-18T15:43:50.453Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b25270a-2a64"
+          lastModified: Fri, 18 Dec 2026 12:28:58 GMT
+    groups:
+      СТ1-41:
+        group: СТ1-41
+        date: 2026-12-19
+        day: Суббота
+        lessons:
+          - number: 2
+            variants:
+              - subject: МДК 03.01 Т.1.2.
+                teacher: Девятаева Н.Ф.
+                room: Б309
+                weekType: both
+                rawSubject: МДК 03.01 Т.1.2. Девятаева Н.Ф.
+                rawTeacher: Девятаева Н.Ф.
+                rawRoom: Б309
+                sourceRow: 25
+            source: null
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-19
+                  group: СТ1-41
+                  lessonNumbers:
+                    - 2
+                  type: add
+                  original: null
+                  replacement:
+                    raw: МДК 03.01 Т.1.2. Девятаева Н.Ф.
+                    room: Б309
+                  source:
+                    shift: first
+                    row: 25
+                    rawGroupName: СТ1-41
+                    rawLessonNumbers: "2"
+                    rawOriginal: ""
+                    rawReplacement: МДК 03.01 Т.1.2. Девятаева Н.Ф.
+                    rawRoom: Б309
+                lessonNumber: 2
+                strategy: add
+          - number: 3
+            variants:
+              - subject: МДК.03.01Т.1.2. Менеджмент организации
+                teacher: Девятаева Н.Ф.
+                room: В102
+                weekType: denominator
+                sourceRow: 44
+            source:
+              sheet: СТ 4 курс
+              rowStart: 43
+              rowEnd: 44
+              rawGroupName: СТ1-41/СТ1-42
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements: []
+          - number: 4
+            variants: []
+            source:
+              sheet: СТ 4 курс
+              rowStart: 45
+              rowEnd: 46
+              rawGroupName: СТ1-41/СТ1-42
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: cancelled
+            replacements:
+              - replacement: &a3
+                  date: 2026-12-19
+                  group: СТ1-41
+                  lessonNumbers:
+                    - 4
+                    - 5
+                  type: cancel
+                  original:
+                    raw: МДК 01.02
+                  replacement:
+                    raw: снято
+                  source:
+                    shift: first
+                    row: 26
+                    rawGroupName: СТ1-41
+                    rawLessonNumbers: 4,5
+                    rawOriginal: МДК 01.02
+                    rawReplacement: снято
+                    rawRoom: ""
+                lessonNumber: 4
+                strategy: subject-module-code
+          - number: 5
+            variants: []
+            source:
+              sheet: СТ 4 курс
+              rowStart: 47
+              rowEnd: 48
+              rawGroupName: СТ1-41/СТ1-42
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: cancelled
+            replacements:
+              - replacement: *a3
+                lessonNumber: 5
+                strategy: subject-module-code
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -4695,4 +4827,4 @@ diagnostics:
           sourceRow: 45
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 462e47e4f74e1a09d363c2ed4933405ee9277f418b7c64be8b1966acc0feeef8
+semanticHash: e44c7145fe6d6e75beb9bdf59625f10a4a025cb5f0a8d15c0eb0287b1e20c968

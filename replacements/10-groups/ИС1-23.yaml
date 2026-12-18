@@ -4178,7 +4178,7 @@ dates:
         day: Пятница
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -4227,9 +4227,55 @@ dates:
               rawReplacement: 1,2 п/гр.Ин.язык Зубковская А.Е.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-19
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 13491e3434b9c8242573fd790ae14536e03b2db3734a59a08bc947e0c8efb1be
     replacements:
       - *a121
       - *a122
+  2026-12-19:
+    date: 2026-12-19
+    day: Суббота
+    weekType: denominator
+    shifts:
+      first:
+        date: 2026-12-19
+        day: Суббота
+        weekType: denominator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 13491e3434b9c8242573fd790ae14536e03b2db3734a59a08bc947e0c8efb1be
+          fetchedAt: 2026-12-18T15:43:50.452Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b24fe8a-51bf"
+          lastModified: Fri, 18 Dec 2026 09:36:10 GMT
+        replacements:
+          - &a123
+            date: 2026-12-19
+            group: ИС1-23
+            lessonNumbers:
+              - 3
+            type: cancel
+            original:
+              raw: ОФГ
+            replacement:
+              raw: снято
+            source:
+              shift: first
+              row: 23
+              rawGroupName: ИС1-23
+              rawLessonNumbers: "3"
+              rawOriginal: ОФГ
+              rawReplacement: снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a123
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -4291,4 +4337,4 @@ diagnostics:
       date: 2026-11-21
       shift: first
       sourceSha256: dc986ad12f73fb8764d622ee5c2863a43e92d3af797c981be9a88d82325c9cc1
-semanticHash: 05b1d6fa30b6c825f779c107d1d8215db3f5ee3b7aec28b30dcabfa6fb6967d1
+semanticHash: 80af6881f232be2064827beb3dc1a59af94d8fb5d1fc2f27a54b831ea5cc101d

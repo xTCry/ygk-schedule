@@ -2648,7 +2648,7 @@ dates:
         day: Пятница
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -2698,8 +2698,94 @@ dates:
               rawReplacement: Ин.язык Петрова У.В.Абрамова К.В.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-19
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: d5db8ce2fe86e886bdc953746a278fe3f230d0172f0452c4f7547662f9e84069
     replacements:
       - *a72
       - *a73
+  2026-12-19:
+    date: 2026-12-19
+    day: Суббота
+    weekType: denominator
+    shifts:
+      second:
+        date: 2026-12-19
+        day: Суббота
+        weekType: denominator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: d5db8ce2fe86e886bdc953746a278fe3f230d0172f0452c4f7547662f9e84069
+          fetchedAt: 2026-12-18T15:43:50.453Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b25270a-2a64"
+          lastModified: Fri, 18 Dec 2026 12:28:58 GMT
+        replacements:
+          - &a74
+            date: 2026-12-19
+            group: ЭК1-21
+            lessonNumbers:
+              - 1
+            type: add
+            original: null
+            replacement:
+              raw: Налоги и налогооб Бежина М.И.
+              room: Ф206
+            source:
+              shift: second
+              row: 45
+              rawGroupName: ЭК1-21
+              rawLessonNumbers: "1"
+              rawOriginal: ""
+              rawReplacement: Налоги и налогооб Бежина М.И.
+              rawRoom: Ф206
+          - &a75
+            date: 2026-12-19
+            group: ЭК1-21
+            lessonNumbers:
+              - 2
+            type: add
+            original: null
+            replacement:
+              raw: Доп.проф. Пугачева С.В
+              room: Ф205
+            source:
+              shift: second
+              row: 44
+              rawGroupName: ЭК1-21
+              rawLessonNumbers: "2"
+              rawOriginal: ""
+              rawReplacement: Доп.проф. Пугачева С.В
+              rawRoom: Ф205
+          - &a76
+            date: 2026-12-19
+            group: ЭК1-21
+            lessonNumbers:
+              - 3
+              - 4
+              - 5
+            type: cancel
+            original:
+              raw: Матем Налоги ФДОиК
+            replacement:
+              raw: Снято
+            source:
+              shift: second
+              row: 46
+              rawGroupName: ЭК1-21
+              rawLessonNumbers: 3-5
+              rawOriginal: Матем Налоги ФДОиК
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a74
+      - *a75
+      - *a76
 diagnostics: []
-semanticHash: a0f6e4301ab32db54f11f510b0bd49683f73d2d8efc3de5865f614bbecd25110
+semanticHash: df0ef4293ef678b3c085388bf7fb65a0e88e6114af0ad8b8d5dbb5d40daa464b
