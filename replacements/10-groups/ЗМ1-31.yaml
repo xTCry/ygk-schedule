@@ -1660,7 +1660,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1710,8 +1710,75 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-21
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
     replacements:
       - *a39
       - *a40
+  2026-12-21:
+    date: 2026-12-21
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
+          fetchedAt: 2026-12-19T14:58:39.784Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b267ffb-700c"
+          lastModified: Sat, 19 Dec 2026 13:00:43 GMT
+        replacements:
+          - &a41
+            date: 2026-12-21
+            group: ЗМ1-31
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: Осн.бер.пр
+            replacement:
+              raw: Охрана труда Зевахина О.Б.
+              room: ДОТ
+            source:
+              shift: first
+              row: 107
+              rawGroupName: ЗМ1-31
+              rawLessonNumbers: "3"
+              rawOriginal: Осн.бер.пр
+              rawReplacement: Охрана труда Зевахина О.Б.
+              rawRoom: ДОТ
+          - &a42
+            date: 2026-12-21
+            group: ЗМ1-31
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: УП 02
+            replacement:
+              raw: Осн.эконом. Белогорская Я.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 106
+              rawGroupName: ЗМ1-31
+              rawLessonNumbers: "4"
+              rawOriginal: УП 02
+              rawReplacement: Осн.эконом. Белогорская Я.В.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a41
+      - *a42
 diagnostics: []
-semanticHash: 50c5ba4ba02071986cd46240e4d74c92a6ad2bfb09f201bd62833670ccd8070a
+semanticHash: 64d949c4fb9438f140eef94ec872decde878084f1ddc06c5722aff7331ac999f

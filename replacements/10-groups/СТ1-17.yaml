@@ -4195,7 +4195,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -4265,10 +4265,77 @@ dates:
               rawReplacement: Обществ. Утешев В.В.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-21
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
     replacements:
       - *a117
       - *a118
       - *a119
+  2026-12-21:
+    date: 2026-12-21
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
+          fetchedAt: 2026-12-19T14:58:39.784Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b267ffb-700c"
+          lastModified: Sat, 19 Dec 2026 13:00:43 GMT
+        replacements:
+          - &a120
+            date: 2026-12-21
+            group: СТ1-17
+            lessonNumbers:
+              - 0
+              - 1
+            type: replace
+            original:
+              raw: Разг. о важном Матем
+            replacement:
+              raw: История Утешев В.В
+              room: Б204
+            source:
+              shift: first
+              row: 92
+              rawGroupName: СТ1-17
+              rawLessonNumbers: 0,1
+              rawOriginal: Разг. о важном Матем
+              rawReplacement: История Утешев В.В
+              rawRoom: Б204
+          - &a121
+            date: 2026-12-21
+            group: СТ1-17
+            lessonNumbers:
+              - 2
+            type: cancel
+            original:
+              raw: Физика
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 93
+              rawGroupName: СТ1-17
+              rawLessonNumbers: "2"
+              rawOriginal: Физика
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a120
+      - *a121
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -4330,4 +4397,4 @@ diagnostics:
       date: 2026-12-14
       shift: first
       sourceSha256: f4fee6bbcc6c73ee02304f4815f2066ea253c3fdb40d87f6a3b068c4da4c1627
-semanticHash: 6940d6da36f8fc0f873440a9234108d6cf07f274f6933c73c212c2da43d9b4f1
+semanticHash: 8eb821d5ebbeb51e17c0ec29aa066dc393e1db625bee61d917b6194c4c895c30

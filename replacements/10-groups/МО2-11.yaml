@@ -1581,7 +1581,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1613,7 +1613,54 @@ dates:
               rawReplacement: МДК 01.01 Попов Д.М.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-21
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
     replacements:
       - *a36
+  2026-12-21:
+    date: 2026-12-21
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
+          fetchedAt: 2026-12-19T14:58:39.784Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b267ffb-700c"
+          lastModified: Sat, 19 Dec 2026 13:00:43 GMT
+        replacements:
+          - &a37
+            date: 2026-12-21
+            group: МО2-11
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: Осн.строит.матер
+            replacement:
+              raw: Строит.машины Попов Д.М.
+              room: ДОТ
+            source:
+              shift: first
+              row: 37
+              rawGroupName: МО2-11
+              rawLessonNumbers: "3"
+              rawOriginal: Осн.строит.матер
+              rawReplacement: Строит.машины Попов Д.М.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a37
 diagnostics: []
-semanticHash: fc1ba0fd840827805ba09d584f1040e80c34d1a157c84b424a6d30cb1021de9f
+semanticHash: 4d1845b70cb9778afeb7c61d68aa62cb58f673bedd6f234e33c1365d04ba8027

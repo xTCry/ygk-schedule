@@ -8862,7 +8862,7 @@ dates:
         date: 2026-12-19
         day: Суббота
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -8872,11 +8872,15 @@ dates:
           shift: first
           etag: W/"6b24fe8a-51bf"
           lastModified: Fri, 18 Dec 2026 09:36:10 GMT
+        finalizedBy:
+          date: 2026-12-21
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
       second:
         date: 2026-12-19
         day: Суббота
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -8886,6 +8890,10 @@ dates:
           shift: second
           etag: W/"6b25270a-2a64"
           lastModified: Fri, 18 Dec 2026 12:28:58 GMT
+        finalizedBy:
+          date: 2026-12-21
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: bdbb3efb75a251b1d6a38bd7e1238448cb2e932a48030999e80af334cf9d3f11
     groups:
       СТ1-21:
         group: СТ1-21
@@ -8946,6 +8954,40 @@ dates:
                 lessonNumber: 4
                 strategy: subject-abbreviation
         unresolvedReplacements: []
+        frozenBase:
+          scheduleVersion: 0f4abf67a6bed9a0f3d953a58525057b40fbb1b8a97ce4c50686b2f5decc58df
+          dataRevision: d7a396b4c1e668e9940d28e0447eb7c08979c46b
+          lessons:
+            - number: 3
+              variants:
+                - subject: История России
+                  teacher: Смирнов Б.Е.
+                  room: А201
+                  weekType: denominator
+                  sourceRow: 48
+              source:
+                sheet: СТ 2 курс
+                rowStart: 47
+                rowEnd: 48
+                rawGroupName: СТ1-21/СТ1-22
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+              status: scheduled
+              replacements: []
+            - number: 4
+              variants:
+                - subject: Математические методы решения прикладных профессиональных задач
+                  teacher: Гаврилова М. А.
+                  room: М102
+                  weekType: both
+                  sourceRow: 49
+              source:
+                sheet: СТ 2 курс
+                rowStart: 49
+                rowEnd: 50
+                rawGroupName: СТ1-21/СТ1-22
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+              status: scheduled
+              replacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -8977,4 +9019,4 @@ diagnostics:
           sourceRow: 38
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: d88b1f445a2699fc6907438102e26664cc75ed97d06533466169b4fbf987c083
+semanticHash: 3e83a90deea65c32813bdfb1513f03ed5a738b84b451c861548f98c4524c65f3

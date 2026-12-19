@@ -1863,7 +1863,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1913,9 +1913,77 @@ dates:
               rawReplacement: Осн.экол.пр. Петрова Е.В.
               rawRoom: Ф404
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-21
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
     replacements:
       - *a44
       - *a45
+  2026-12-21:
+    date: 2026-12-21
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
+          fetchedAt: 2026-12-19T14:58:39.784Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b267ffb-700c"
+          lastModified: Sat, 19 Dec 2026 13:00:43 GMT
+        replacements:
+          - &a46
+            date: 2026-12-21
+            group: ЮС1-41
+            lessonNumbers:
+              - 1
+              - 2
+              - 3
+            type: cancel
+            original:
+              raw: МДК 04.01 Правоох
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 14
+              rawGroupName: ЮС1-41
+              rawLessonNumbers: 1-3
+              rawOriginal: МДК 04.01 Правоох
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a47
+            date: 2026-12-21
+            group: ЮС1-41
+            lessonNumbers:
+              - 4
+              - 5
+            type: add
+            original: null
+            replacement:
+              raw: Уголов.право Малышева Н.А.
+              room: Ф401
+            source:
+              shift: first
+              row: 13
+              rawGroupName: ЮС1-41
+              rawLessonNumbers: 4,5
+              rawOriginal: ""
+              rawReplacement: Уголов.право Малышева Н.А.
+              rawRoom: Ф401
+        diagnostics: []
+    replacements:
+      - *a46
+      - *a47
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -1946,4 +2014,4 @@ diagnostics:
       date: 2026-09-25
       shift: first
       sourceSha256: 9de4232229dd55a601b1918f1030d6d80842ae4b201f3cb9b7b333ab1955b12f
-semanticHash: f417476d96d1251b94521769a90133617fbd4ac9ef402942862d4830f1c97b20
+semanticHash: 624ce10c9062c891a62306dfb30d6b2050364325ea37df10ec1c0e036c4815fc

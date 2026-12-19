@@ -3762,7 +3762,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3793,8 +3793,113 @@ dates:
               rawReplacement: Дискр.математика Холманова В.М.
               rawRoom: М102
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-21
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
     replacements:
       - *a105
+  2026-12-21:
+    date: 2026-12-21
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
+          fetchedAt: 2026-12-19T14:58:39.784Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b267ffb-700c"
+          lastModified: Sat, 19 Dec 2026 13:00:43 GMT
+        replacements:
+          - &a106
+            date: 2026-12-21
+            group: ИС1-21
+            lessonNumbers:
+              - 0
+            type: cancel
+            original:
+              raw: МДК 06.01
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 15
+              rawGroupName: ИС1-21
+              rawLessonNumbers: "0"
+              rawOriginal: МДК 06.01
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a107
+            date: 2026-12-21
+            group: ИС1-21
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: Осн.алгорит.
+            replacement:
+              raw: ОФГ Белогорская Я.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 16
+              rawGroupName: ИС1-21
+              rawLessonNumbers: "1"
+              rawOriginal: Осн.алгорит.
+              rawReplacement: ОФГ Белогорская Я.В.
+              rawRoom: ДОТ
+          - &a108
+            date: 2026-12-21
+            group: ИС1-21
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: Психол.общ.
+            replacement:
+              raw: Физкультура Куликова А.А.
+              room: ДОТ
+            source:
+              shift: first
+              row: 17
+              rawGroupName: ИС1-21
+              rawLessonNumbers: "2"
+              rawOriginal: Психол.общ.
+              rawReplacement: Физкультура Куликова А.А.
+              rawRoom: ДОТ
+          - &a109
+            date: 2026-12-21
+            group: ИС1-21
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: Арх.апп.сред Груздев В.В.
+              room: ДОТ
+            source:
+              shift: first
+              row: 18
+              rawGroupName: ИС1-21
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: Арх.апп.сред Груздев В.В.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a106
+      - *a107
+      - *a108
+      - *a109
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -3856,4 +3961,4 @@ diagnostics:
       date: 2026-11-26
       shift: first
       sourceSha256: 5f3d2503e22acd3bfcadd83eafa36e63f63155cb66d58f1c5bfdf93302e1775f
-semanticHash: bc82c1ceb96ee6ce889131c2a0ac54ef3a733c4b858f15ba4240b92ad4946e80
+semanticHash: f79082bb4ec9824a7fc979a4668628380c679afcdfd53429c07003779e4c1ad4

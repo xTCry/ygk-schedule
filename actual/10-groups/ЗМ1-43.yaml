@@ -8419,6 +8419,147 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
               status: scheduled
               replacements: []
+  2026-12-21:
+    date: 2026-12-21
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
+          fetchedAt: 2026-12-19T14:58:39.784Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b267ffb-700c"
+          lastModified: Sat, 19 Dec 2026 13:00:43 GMT
+      second:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: bdbb3efb75a251b1d6a38bd7e1238448cb2e932a48030999e80af334cf9d3f11
+          fetchedAt: 2026-12-19T14:58:39.776Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b267915-1612"
+          lastModified: Sat, 19 Dec 2026 12:31:17 GMT
+    groups:
+      ЗМ1-43:
+        group: ЗМ1-43
+        date: 2026-12-21
+        day: Понедельник
+        lessons:
+          - number: 2
+            variants:
+              - subject: МДК 03.01
+                teacher: Воробьева Н.Е.
+                room: Ф306
+                weekType: both
+                rawSubject: МДК 03.01 Воробьева Н.Е.
+                rawTeacher: Воробьева Н.Е.
+                rawRoom: Ф306
+                sourceRow: 114
+            source:
+              sheet: ЗМ1-41 ЗМ1-43
+              rowStart: 50
+              rowEnd: 51
+              rawGroupName: ЗМ1-43/ЗМ1-44
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a40
+                  date: 2026-12-21
+                  group: ЗМ1-43
+                  lessonNumbers:
+                    - 0
+                    - 1
+                    - 2
+                  type: replace
+                  original:
+                    raw: ... МДК 03.02
+                  replacement:
+                    raw: МДК 03.01 Воробьева Н.Е.
+                    room: Ф306
+                  source:
+                    shift: first
+                    row: 114
+                    rawGroupName: ЗМ1-43
+                    rawLessonNumbers: 0-2
+                    rawOriginal: ... МДК 03.02
+                    rawReplacement: МДК 03.01 Воробьева Н.Е.
+                    rawRoom: Ф306
+                lessonNumber: 2
+                strategy: subject-module-code
+          - number: 3
+            variants: []
+            source:
+              sheet: ЗМ1-41 ЗМ1-43
+              rowStart: 52
+              rowEnd: 53
+              rawGroupName: ЗМ1-43/ЗМ1-44
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: cancelled
+            replacements:
+              - replacement: &a39
+                  date: 2026-12-21
+                  group: ЗМ1-43
+                  lessonNumbers:
+                    - 3
+                    - 4
+                  type: cancel
+                  original:
+                    raw: МДК 03.02
+                  replacement:
+                    raw: Снято
+                  source:
+                    shift: first
+                    row: 115
+                    rawGroupName: ЗМ1-43
+                    rawLessonNumbers: 3,4
+                    rawOriginal: МДК 03.02
+                    rawReplacement: Снято
+                    rawRoom: ""
+                lessonNumber: 3
+                strategy: subject-module-code
+          - number: 4
+            variants: []
+            source:
+              sheet: ЗМ1-41 ЗМ1-43
+              rowStart: 54
+              rowEnd: 55
+              rawGroupName: ЗМ1-43/ЗМ1-44
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: cancelled
+            replacements:
+              - replacement: *a39
+                lessonNumber: 4
+                strategy: subject-module-code
+        unresolvedReplacements:
+          - replacement: *a40
+            lessonNumber: 0
+            reason: lesson-not-found
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «... МДК 03.02». По замене: «МДК 03.01 Воробьева
+                Н.Е.». Аудитория: «Ф306»."
+              room: Ф306
+          - replacement: *a40
+            lessonNumber: 1
+            reason: lesson-not-found
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «... МДК 03.02». По замене: «МДК 03.01 Воробьева
+                Н.Е.». Аудитория: «Ф306»."
+              room: Ф306
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -8491,7 +8632,7 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: ЗМ1-43
-      baseSourceFiles: &a39
+      baseSourceFiles: &a41
         - oeis.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
@@ -8512,7 +8653,7 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: ЗМ1-43
-      baseSourceFiles: &a40
+      baseSourceFiles: &a42
         - oeis.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
@@ -8548,13 +8689,34 @@ diagnostics:
       type: replace
       reason: original-not-matched
       baseGroup: ЗМ1-43
-      baseSourceFiles: *a39
+      baseSourceFiles: *a41
       requestedSubject: Физк., ...
       candidates:
         - subject: Физическая культура
           teacher: Кургузова М.С.
           room: Сп.зал
           sourceRow: 61
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Пара из замены отсутствует в базовом расписании
+    fingerprint: 62c2dbabf0f93b04602d572ed3cdc33636cd966de88bc3df040d802ce3d7fc0b
+    sheet: "Замены: Первая смена"
+    row: 114
+    normalizedGroup: ЗМ1-43
+    rawValue: МДК 03.01 Воробьева Н.Е.
+    context:
+      date: 2026-12-21
+      shift: first
+      sourceSha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
+      lessonNumber: 0
+      type: replace
+      reason: lesson-not-found
+      baseGroup: ЗМ1-43
+      baseSourceFiles: &a43
+        - oeis.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
   - provider: ygk
@@ -8574,7 +8736,7 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: ЗМ1-43
-      baseSourceFiles: *a40
+      baseSourceFiles: *a42
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
   - provider: ygk
@@ -8595,6 +8757,26 @@ diagnostics:
     code: UNRESOLVED_REPLACEMENT
     severity: error
     message: Пара из замены отсутствует в базовом расписании
+    fingerprint: a02060c882194643ef6529f6f9600bcd9a4952e53d09dcdcf683f442f490008a
+    sheet: "Замены: Первая смена"
+    row: 114
+    normalizedGroup: ЗМ1-43
+    rawValue: МДК 03.01 Воробьева Н.Е.
+    context:
+      date: 2026-12-21
+      shift: first
+      sourceSha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
+      lessonNumber: 1
+      type: replace
+      reason: lesson-not-found
+      baseGroup: ЗМ1-43
+      baseSourceFiles: *a43
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Пара из замены отсутствует в базовом расписании
     fingerprint: b9fa59c47e87933c9955f46abcd0c5208da462199c2462417c396e9dbb247325
     sheet: "Замены: Первая смена"
     row: 51
@@ -8608,7 +8790,7 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: ЗМ1-43
-      baseSourceFiles: &a41
+      baseSourceFiles: &a44
         - oeis.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
@@ -8629,7 +8811,7 @@ diagnostics:
       type: replace
       reason: lesson-not-found
       baseGroup: ЗМ1-43
-      baseSourceFiles: *a41
+      baseSourceFiles: *a44
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
   - provider: ygk
@@ -8653,4 +8835,4 @@ diagnostics:
         - oeis.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: e472f18e89d25e05e62d2f5d21a0bbae717d8f5a061af8e5a41648e6b1504a53
+semanticHash: ba03a17cabe85a9d4ea9e0d884978d526756a02bbbcb4d3c1d4a3139d12d13d9

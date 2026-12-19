@@ -3073,7 +3073,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3103,7 +3103,74 @@ dates:
               rawReplacement: снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-21
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
     replacements:
       - *a79
+  2026-12-21:
+    date: 2026-12-21
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
+          fetchedAt: 2026-12-19T14:58:39.784Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b267ffb-700c"
+          lastModified: Sat, 19 Dec 2026 13:00:43 GMT
+        replacements:
+          - &a80
+            date: 2026-12-21
+            group: УД1-11
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: Биология
+            replacement:
+              raw: Физкультура Червякова А.В.
+              room: Сп.зал
+            source:
+              shift: first
+              row: 112
+              rawGroupName: УД1-11
+              rawLessonNumbers: "2"
+              rawOriginal: Биология
+              rawReplacement: Физкультура Червякова А.В.
+              rawRoom: Сп.зал
+          - &a81
+            date: 2026-12-21
+            group: УД1-11
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: История
+            replacement:
+              raw: Литература Андрокович М.В.
+              room: Б402
+            source:
+              shift: first
+              row: 113
+              rawGroupName: УД1-11
+              rawLessonNumbers: "3"
+              rawOriginal: История
+              rawReplacement: Литература Андрокович М.В.
+              rawRoom: Б402
+        diagnostics: []
+    replacements:
+      - *a80
+      - *a81
 diagnostics: []
-semanticHash: 069d70b862eb4b37c36ab6306b89aa75be9c2658c2356be801e2b44601968315
+semanticHash: 16cfa120ad25d12c0bdfd62079d288640002d94c487a5c267720a51aa0b2485f

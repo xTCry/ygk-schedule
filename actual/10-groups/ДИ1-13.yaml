@@ -9408,7 +9408,7 @@ dates:
         date: 2026-12-19
         day: Суббота
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -9418,11 +9418,15 @@ dates:
           shift: first
           etag: W/"6b24fe8a-51bf"
           lastModified: Fri, 18 Dec 2026 09:36:10 GMT
+        finalizedBy:
+          date: 2026-12-21
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
       second:
         date: 2026-12-19
         day: Суббота
         weekType: denominator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -9432,6 +9436,10 @@ dates:
           shift: second
           etag: W/"6b25270a-2a64"
           lastModified: Fri, 18 Dec 2026 12:28:58 GMT
+        finalizedBy:
+          date: 2026-12-21
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: bdbb3efb75a251b1d6a38bd7e1238448cb2e932a48030999e80af334cf9d3f11
     groups:
       ДИ1-13:
         group: ДИ1-13
@@ -9465,6 +9473,228 @@ dates:
               description: "По расписанию: «Математика». По замене: «Физкультура Чупрова
                 П.А.». Аудитория: «Сп.зал»."
               room: Сп.зал
+  2026-12-21:
+    date: 2026-12-21
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
+          fetchedAt: 2026-12-19T14:58:39.784Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b267ffb-700c"
+          lastModified: Sat, 19 Dec 2026 13:00:43 GMT
+      second:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: bdbb3efb75a251b1d6a38bd7e1238448cb2e932a48030999e80af334cf9d3f11
+          fetchedAt: 2026-12-19T14:58:39.776Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b267915-1612"
+          lastModified: Sat, 19 Dec 2026 12:31:17 GMT
+    groups:
+      ДИ1-13:
+        group: ДИ1-13
+        date: 2026-12-21
+        day: Понедельник
+        lessons:
+          - number: 0
+            variants: []
+            source:
+              sheet: 1 курс
+              rowStart: 158
+              rowEnd: 159
+              rawGroupName: ДИ1-13/ДИ1-14
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: cancelled
+            replacements:
+              - replacement:
+                  date: 2026-12-21
+                  group: ДИ1-13
+                  lessonNumbers:
+                    - 0
+                  type: cancel
+                  original:
+                    raw: ОБиЗР
+                  replacement:
+                    raw: Снято
+                  source:
+                    shift: first
+                    row: 60
+                    rawGroupName: ДИ1-13
+                    rawLessonNumbers: "0"
+                    rawOriginal: ОБиЗР
+                    rawReplacement: Снято
+                    rawRoom: ""
+                lessonNumber: 0
+                strategy: subject-word-mention
+          - number: 1
+            variants:
+              - subject: Основы профессиональной деятельности
+                teacher: Сосновских А.Л.
+                room: Б204
+                weekType: both
+                sourceRow: 160
+            source:
+              sheet: 1 курс
+              rowStart: 160
+              rowEnd: 161
+              rawGroupName: ДИ1-13/ДИ1-14
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements: []
+          - number: 2
+            variants:
+              - subject: Физика
+                teacher: Галочкина Н.Н.
+                room: М101
+                weekType: both
+                rawSubject: Физика Галочкина Н.Н.
+                rawTeacher: Галочкина Н.Н.
+                rawRoom: М101
+                sourceRow: 62
+            source:
+              sheet: 1 курс
+              rowStart: 162
+              rowEnd: 163
+              rawGroupName: ДИ1-13/ДИ1-14
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-21
+                  group: ДИ1-13
+                  lessonNumbers:
+                    - 2
+                  type: replace
+                  original:
+                    raw: Ин.язык
+                  replacement:
+                    raw: Физика Галочкина Н.Н.
+                    room: М101
+                  source:
+                    shift: first
+                    row: 62
+                    rawGroupName: ДИ1-13
+                    rawLessonNumbers: "2"
+                    rawOriginal: Ин.язык
+                    rawReplacement: Физика Галочкина Н.Н.
+                    rawRoom: М101
+                lessonNumber: 2
+                strategy: subject-abbreviation
+          - number: 3
+            variants:
+              - subject: Математика
+                teacher: Климова А.А.
+                room: М101
+                weekType: both
+                rawSubject: Математика Климова А.А.
+                rawTeacher: Климова А.А.
+                rawRoom: М101
+                sourceRow: 63
+            source:
+              sheet: 1 курс
+              rowStart: 164
+              rowEnd: 165
+              rawGroupName: ДИ1-13/ДИ1-14
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-21
+                  group: ДИ1-13
+                  lessonNumbers:
+                    - 3
+                  type: replace
+                  original:
+                    raw: Разг. о важном
+                  replacement:
+                    raw: Математика Климова А.А.
+                    room: М101
+                  source:
+                    shift: first
+                    row: 63
+                    rawGroupName: ДИ1-13
+                    rawLessonNumbers: "3"
+                    rawOriginal: Разг. о важном
+                    rawReplacement: Математика Климова А.А.
+                    rawRoom: М101
+                lessonNumber: 3
+                strategy: subject-word-mention
+          - number: 4
+            variants:
+              - subject: История
+                teacher: Смирнов Б.Е.
+                room: А201
+                weekType: both
+                rawSubject: История Смирнов Б.Е.
+                rawTeacher: Смирнов Б.Е.
+                rawRoom: А201
+                sourceRow: 64
+            source: null
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-21
+                  group: ДИ1-13
+                  lessonNumbers:
+                    - 4
+                  type: add
+                  original: null
+                  replacement:
+                    raw: История Смирнов Б.Е.
+                    room: А201
+                  source:
+                    shift: first
+                    row: 64
+                    rawGroupName: ДИ1-13
+                    rawLessonNumbers: "4"
+                    rawOriginal: ""
+                    rawReplacement: История Смирнов Б.Е.
+                    rawRoom: А201
+                lessonNumber: 4
+                strategy: add
+        unresolvedReplacements:
+          - replacement:
+              date: 2026-12-21
+              group: ДИ1-13
+              lessonNumbers:
+                - 1
+              type: replace
+              original:
+                raw: Осп.проф.деят
+              replacement:
+                raw: Разг. о важном Соломенникова Ф.Я
+                room: Б504
+              source:
+                shift: first
+                row: 61
+                rawGroupName: ДИ1-13
+                rawLessonNumbers: "1"
+                rawOriginal: Осп.проф.деят
+                rawReplacement: Разг. о важном Соломенникова Ф.Я
+                rawRoom: Б504
+            lessonNumber: 1
+            reason: original-not-matched
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «Осп.проф.деят». По замене: «Разг. о важном
+                Соломенникова Ф.Я». Аудитория: «Б504»."
+              room: Б504
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -9626,6 +9856,33 @@ diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
     severity: error
+    message: Исходная дисциплина из замены не совпала с парой базового расписания
+    fingerprint: 7a67e06143e9fbebe6da5fc9aa46e4bfd246be99769f805a4f899bab8ccc8ffc
+    sheet: "Замены: Первая смена"
+    row: 61
+    normalizedGroup: ДИ1-13
+    rawValue: Разг. о важном Соломенникова Ф.Я
+    context:
+      date: 2026-12-21
+      shift: first
+      sourceSha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
+      lessonNumber: 1
+      type: replace
+      reason: original-not-matched
+      baseGroup: ДИ1-13
+      baseSourceFiles:
+        - oar.xlsx
+      requestedSubject: Осп.проф.деят
+      candidates:
+        - subject: Основы профессиональной деятельности
+          teacher: Сосновских А.Л.
+          room: Б204
+          sourceRow: 160
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
     message: День замены отсутствует в базовом расписании группы
     fingerprint: 7ec07be308e31a036d959bd760f5010dedc5ecc981478d206e6bf9d526bf5916
     sheet: "Замены: Первая смена"
@@ -9712,4 +9969,4 @@ diagnostics:
       baseSourceFiles: *a14
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 63369b0d93e07c8454b5852af26e5894bb798cced5cc4038763969fc14cf6d6e
+semanticHash: 2d41873c4b3426fa185ba45270aab2a02b21cd3c8aa25e77cd92bbc69eedb542

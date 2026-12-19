@@ -8180,6 +8180,137 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
               status: scheduled
               replacements: []
+  2026-12-21:
+    date: 2026-12-21
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
+          fetchedAt: 2026-12-19T14:58:39.784Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b267ffb-700c"
+          lastModified: Sat, 19 Dec 2026 13:00:43 GMT
+      second:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: bdbb3efb75a251b1d6a38bd7e1238448cb2e932a48030999e80af334cf9d3f11
+          fetchedAt: 2026-12-19T14:58:39.776Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b267915-1612"
+          lastModified: Sat, 19 Dec 2026 12:31:17 GMT
+    groups:
+      ТТ1-21:
+        group: ТТ1-21
+        date: 2026-12-21
+        day: Понедельник
+        lessons:
+          - number: 4
+            variants:
+              - subject: Осн.философии
+                teacher: Новиков М.П.
+                room: ДОТ
+                weekType: both
+                rawSubject: Осн.философии Новиков М.П.
+                rawTeacher: Новиков М.П.
+                rawRoom: ДОТ
+                sourceRow: 101
+            source:
+              sheet: ТТ1-11 ТТ1-21 ТТ1-31 ТТ1-41
+              rowStart: 54
+              rowEnd: 55
+              rawGroupName: ТТ1-21\ТТ2-11
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a24
+                  date: 2026-12-21
+                  group: ТТ1-21
+                  lessonNumbers:
+                    - 4
+                    - 5
+                  type: replace
+                  original:
+                    raw: Матер. Инж.гр
+                  replacement:
+                    raw: Осн.философии Новиков М.П.
+                    room: ДОТ
+                  source:
+                    shift: first
+                    row: 101
+                    rawGroupName: ТТ1-21
+                    rawLessonNumbers: 4,5
+                    rawOriginal: Матер. Инж.гр
+                    rawReplacement: Осн.философии Новиков М.П.
+                    rawRoom: ДОТ
+                lessonNumber: 4
+                strategy: subject-word-mention
+          - number: 5
+            variants:
+              - subject: Осн.философии
+                teacher: Новиков М.П.
+                room: ДОТ
+                weekType: both
+                rawSubject: Осн.философии Новиков М.П.
+                rawTeacher: Новиков М.П.
+                rawRoom: ДОТ
+                sourceRow: 101
+            source:
+              sheet: ТТ1-11 ТТ1-21 ТТ1-31 ТТ1-41
+              rowStart: 56
+              rowEnd: 57
+              rawGroupName: ТТ1-21\ТТ2-11
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: scheduled
+            replacements:
+              - replacement: *a24
+                lessonNumber: 5
+                strategy: subject-word-mention
+          - number: 6
+            variants: []
+            source:
+              sheet: ТТ1-11 ТТ1-21 ТТ1-31 ТТ1-41
+              rowStart: 58
+              rowEnd: 59
+              rawGroupName: ТТ1-21\ТТ2-11
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+            status: cancelled
+            replacements:
+              - replacement:
+                  date: 2026-12-21
+                  group: ТТ1-21
+                  lessonNumbers:
+                    - 6
+                  type: cancel
+                  original:
+                    raw: ОФГ
+                  replacement:
+                    raw: Снято
+                  source:
+                    shift: first
+                    row: 102
+                    rawGroupName: ТТ1-21
+                    rawLessonNumbers: "6"
+                    rawOriginal: ОФГ
+                    rawReplacement: Снято
+                    rawRoom: ""
+                lessonNumber: 6
+                strategy: subject-word-mention
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -8199,7 +8330,7 @@ diagnostics:
       type: replace
       reason: lesson-not-scheduled-for-week
       baseGroup: ТТ1-21
-      baseSourceFiles: &a24
+      baseSourceFiles: &a25
         - oeis.xlsx
       replacementWeekType: denominator
       availableWeekTypes:
@@ -8295,7 +8426,7 @@ diagnostics:
       type: replace
       reason: lesson-not-scheduled-for-week
       baseGroup: ТТ1-21
-      baseSourceFiles: *a24
+      baseSourceFiles: *a25
       replacementWeekType: denominator
       availableWeekTypes:
         - denominator
@@ -8309,4 +8440,4 @@ diagnostics:
           sourceRow: 78
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 8688d57fede7d4f177dc686863ca085a82f05440da7fa177f59f461ff6397163
+semanticHash: 8b0caa54e89aeb6c25581a8b5fc6bacea19b231d9cdfcb3f9566260dcea5c31b

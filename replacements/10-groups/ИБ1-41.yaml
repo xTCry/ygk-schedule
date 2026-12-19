@@ -4696,7 +4696,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -4764,10 +4764,98 @@ dates:
               rawReplacement: Снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-21
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: bdbb3efb75a251b1d6a38bd7e1238448cb2e932a48030999e80af334cf9d3f11
     replacements:
       - *a137
       - *a138
       - *a139
+  2026-12-21:
+    date: 2026-12-21
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: bdbb3efb75a251b1d6a38bd7e1238448cb2e932a48030999e80af334cf9d3f11
+          fetchedAt: 2026-12-19T14:58:39.776Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b267915-1612"
+          lastModified: Sat, 19 Dec 2026 12:31:17 GMT
+        replacements:
+          - &a140
+            date: 2026-12-21
+            group: ИБ1-41
+            lessonNumbers:
+              - 2
+            type: cancel
+            original:
+              raw: УП 02
+            replacement:
+              raw: Снято
+            source:
+              shift: second
+              row: 2
+              rawGroupName: ИБ1-41
+              rawLessonNumbers: "2"
+              rawOriginal: УП 02
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a141
+            date: 2026-12-21
+            group: ИБ1-41
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: МДК 02.01
+            replacement:
+              raw: МДК 03.01 Грехова Е.И.
+              room: ДОТ
+            source:
+              shift: second
+              row: 3
+              rawGroupName: ИБ1-41
+              rawLessonNumbers: "3"
+              rawOriginal: МДК 02.01
+              rawReplacement: МДК 03.01 Грехова Е.И.
+              rawRoom: ДОТ
+          - &a142
+            date: 2026-12-21
+            group: ИБ1-41
+            lessonNumbers:
+              - 4
+              - 5
+              - 6
+            type: replace
+            original:
+              raw: МДК 02.01, ..
+            replacement:
+              raw: МДК 03.01 Грехова Е.И. Зайцев Р.А
+              room: ДОТ
+            source:
+              shift: second
+              row: 4
+              rawGroupName: ИБ1-41
+              rawLessonNumbers: 4-6
+              rawOriginal: МДК 02.01, ..
+              rawReplacement: МДК 03.01 Грехова Е.И. Зайцев Р.А
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a140
+      - *a141
+      - *a142
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -4798,4 +4886,4 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-semanticHash: d9fbf78438215f3182b5ae98fa58d585e2e0928de4f72ab02adc75a39c954c3b
+semanticHash: 76827a03d5f7745e53491a70d5cd5b72efc47d160907c21740a22bba55b8bc0c

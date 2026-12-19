@@ -3502,7 +3502,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3552,8 +3552,75 @@ dates:
               rawReplacement: ОПД Королева П.Д.
               rawRoom: Б308
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-21
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
     replacements:
       - *a98
       - *a99
+  2026-12-21:
+    date: 2026-12-21
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
+          fetchedAt: 2026-12-19T14:58:39.784Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b267ffb-700c"
+          lastModified: Sat, 19 Dec 2026 13:00:43 GMT
+        replacements:
+          - &a100
+            date: 2026-12-21
+            group: ПО1-13
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: Физкультура
+            replacement:
+              raw: Осн.проф. деят Королева П.Д.
+              room: Б301
+            source:
+              shift: first
+              row: 80
+              rawGroupName: ПО1-13
+              rawLessonNumbers: "1"
+              rawOriginal: Физкультура
+              rawReplacement: Осн.проф. деят Королева П.Д.
+              rawRoom: Б301
+          - &a101
+            date: 2026-12-21
+            group: ПО1-13
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: Информ.
+            replacement:
+              raw: Осн.проф. деят Королева П.Д.
+              room: Экскурсия
+            source:
+              shift: first
+              row: 81
+              rawGroupName: ПО1-13
+              rawLessonNumbers: "2"
+              rawOriginal: Информ.
+              rawReplacement: Осн.проф. деят Королева П.Д.
+              rawRoom: Экскурсия
+        diagnostics: []
+    replacements:
+      - *a100
+      - *a101
 diagnostics: []
-semanticHash: c313a3758f6f4bfb700d9852288b49bd4285785f22dfece04ebae71e995efa3b
+semanticHash: f47ea8c922079d37cbdb11ab38ffd4342fa0999a407ba3d486a96310d2e01154

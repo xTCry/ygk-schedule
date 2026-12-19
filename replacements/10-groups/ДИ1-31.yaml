@@ -3709,7 +3709,7 @@ dates:
         day: Суббота
         weekType: denominator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3759,8 +3759,73 @@ dates:
               rawReplacement: МДК 02.02 Амерханова К.А.
               rawRoom: Б504
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-21
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: bdbb3efb75a251b1d6a38bd7e1238448cb2e932a48030999e80af334cf9d3f11
     replacements:
       - *a95
       - *a96
+  2026-12-21:
+    date: 2026-12-21
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: bdbb3efb75a251b1d6a38bd7e1238448cb2e932a48030999e80af334cf9d3f11
+          fetchedAt: 2026-12-19T14:58:39.776Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b267915-1612"
+          lastModified: Sat, 19 Dec 2026 12:31:17 GMT
+        replacements:
+          - &a97
+            date: 2026-12-21
+            group: ДИ1-31
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: МДК 03.01 Масленникова Т.Л.
+              room: Б309
+            source:
+              shift: second
+              row: 15
+              rawGroupName: ДИ1-31
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: МДК 03.01 Масленникова Т.Л.
+              rawRoom: Б309
+          - &a98
+            date: 2026-12-21
+            group: ДИ1-31
+            lessonNumbers:
+              - 6
+            type: cancel
+            original:
+              raw: МДК 01.02
+            replacement:
+              raw: Снято
+            source:
+              shift: second
+              row: 16
+              rawGroupName: ДИ1-31
+              rawLessonNumbers: "6"
+              rawOriginal: МДК 01.02
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a97
+      - *a98
 diagnostics: []
-semanticHash: 212cb468883e7112b9baf4ed9642aa09defb4e1b6f67c4e5796f642cdf0d0397
+semanticHash: 78ed5cdb5067db4061934dbc7d879bc1f71184d037051f74ccdee11eeb7ddccc

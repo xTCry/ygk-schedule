@@ -2513,6 +2513,71 @@ dates:
       - *a62
       - *a63
       - *a64
+  2026-12-21:
+    date: 2026-12-21
+    day: Понедельник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-21
+        day: Понедельник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 24d3831030ae7bbcba86ca02db622cb6559e22f82a4f37cbe0a6da35433a26fe
+          fetchedAt: 2026-12-19T14:58:39.784Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b267ffb-700c"
+          lastModified: Sat, 19 Dec 2026 13:00:43 GMT
+        replacements:
+          - &a65
+            date: 2026-12-21
+            group: ЗМ1-43
+            lessonNumbers:
+              - 0
+              - 1
+              - 2
+            type: replace
+            original:
+              raw: ... МДК 03.02
+            replacement:
+              raw: МДК 03.01 Воробьева Н.Е.
+              room: Ф306
+            source:
+              shift: first
+              row: 114
+              rawGroupName: ЗМ1-43
+              rawLessonNumbers: 0-2
+              rawOriginal: ... МДК 03.02
+              rawReplacement: МДК 03.01 Воробьева Н.Е.
+              rawRoom: Ф306
+          - &a66
+            date: 2026-12-21
+            group: ЗМ1-43
+            lessonNumbers:
+              - 3
+              - 4
+            type: cancel
+            original:
+              raw: МДК 03.02
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 115
+              rawGroupName: ЗМ1-43
+              rawLessonNumbers: 3,4
+              rawOriginal: МДК 03.02
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a65
+      - *a66
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -2543,4 +2608,4 @@ diagnostics:
       date: 2026-09-24
       shift: first
       sourceSha256: 59aba044ceb48c892a6462d4525f673a8e97fa36bbde681d48ce2f72d067f051
-semanticHash: e269e1cace27de9ffc1f87f857ebd76018fa3c7497b1daa559c33457d209ef6f
+semanticHash: b2c67011de7fa6d2c7000f2a74d9e6a55719435debaf3ec03d05f9df084a2ba4
