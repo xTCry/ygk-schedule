@@ -3257,6 +3257,71 @@ dates:
     replacements:
       - *a81
       - *a82
+  2026-12-22:
+    date: 2026-12-22
+    day: Вторник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-22
+        day: Вторник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
+          fetchedAt: 2026-12-21T18:51:53.229Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2903c0-6a70"
+          lastModified: Mon, 21 Dec 2026 10:47:28 GMT
+        replacements:
+          - &a83
+            date: 2026-12-22
+            group: ЗМ1-41
+            lessonNumbers:
+              - 3
+              - 4
+            type: replace
+            original:
+              raw: ... Физкульт.
+            replacement:
+              raw: МДК 04.01 Акиничева М.А.
+              room: Б101
+            source:
+              shift: first
+              row: 92
+              rawGroupName: ЗМ1-41
+              rawLessonNumbers: 3,4
+              rawOriginal: ... Физкульт.
+              rawReplacement: МДК 04.01 Акиничева М.А.
+              rawRoom: Б101
+          - &a84
+            date: 2026-12-22
+            group: ЗМ1-41
+            lessonNumbers:
+              - 5
+              - 6
+            type: replace
+            original:
+              raw: МДК 04.01 МДК 04.02
+            replacement:
+              raw: МДК 03.01 Прав.об Воробьева Н.Е.
+              room: М208
+            source:
+              shift: first
+              row: 93
+              rawGroupName: ЗМ1-41
+              rawLessonNumbers: 5,6
+              rawOriginal: МДК 04.01 МДК 04.02
+              rawReplacement: МДК 03.01 Прав.об Воробьева Н.Е.
+              rawRoom: М208
+        diagnostics: []
+    replacements:
+      - *a83
+      - *a84
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -3287,4 +3352,4 @@ diagnostics:
       date: 2026-09-25
       shift: first
       sourceSha256: 9de4232229dd55a601b1918f1030d6d80842ae4b201f3cb9b7b333ab1955b12f
-semanticHash: db97542de2cf1d0b4074ce73072b985a84be5616b2a787de96f999c515f552f6
+semanticHash: d96ab877c00ed199ddf0e31be420088ae45dd7056fac1c03bc9508c8f51212a2

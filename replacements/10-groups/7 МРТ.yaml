@@ -2132,7 +2132,7 @@ dates:
         day: Понедельник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2200,9 +2200,77 @@ dates:
               rawReplacement: Снято ()
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-22
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
     replacements:
       - *a55
       - *a56
       - *a57
+  2026-12-22:
+    date: 2026-12-22
+    day: Вторник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-22
+        day: Вторник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
+          fetchedAt: 2026-12-21T18:51:53.229Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2903c0-6a70"
+          lastModified: Mon, 21 Dec 2026 10:47:28 GMT
+        replacements:
+          - &a58
+            date: 2026-12-22
+            group: 7 МРТ
+            lessonNumbers:
+              - 0
+              - 1
+            type: replace
+            original:
+              raw: МДк 03.01 ()
+            replacement:
+              raw: Снято ()
+            source:
+              shift: first
+              row: 116
+              rawGroupName: 7 МРТ
+              rawLessonNumbers: 0,1
+              rawOriginal: МДк 03.01 ()
+              rawReplacement: Снято ()
+              rawRoom: ""
+          - &a59
+            date: 2026-12-22
+            group: 7 МРТ
+            lessonNumbers:
+              - 2
+              - 3
+            type: replace
+            original:
+              raw: МДк 03.01 МДК 03.02 ()
+            replacement:
+              raw: Психол.общ. (Царькова Н.А.)
+              room: к.25
+            source:
+              shift: first
+              row: 117
+              rawGroupName: 7 МРТ
+              rawLessonNumbers: 2,3
+              rawOriginal: МДк 03.01 МДК 03.02 ()
+              rawReplacement: Психол.общ. (Царькова Н.А.)
+              rawRoom: К.25
+        diagnostics: []
+    replacements:
+      - *a58
+      - *a59
 diagnostics: []
-semanticHash: f14fc5a2d69c9e3c3d475f9125b62d22491329f4051dadfd3f4e05b86c88a6a7
+semanticHash: 8983e6a67d9518fe2ab902354d1965a75dd65b47f8855ac3545472ef852d63ca

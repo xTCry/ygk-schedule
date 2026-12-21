@@ -3119,7 +3119,7 @@ dates:
         day: Понедельник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3169,8 +3169,75 @@ dates:
               rawReplacement: Литература Андрокович М.В.
               rawRoom: Б402
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-22
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
     replacements:
       - *a80
       - *a81
+  2026-12-22:
+    date: 2026-12-22
+    day: Вторник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-22
+        day: Вторник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
+          fetchedAt: 2026-12-21T18:51:53.229Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2903c0-6a70"
+          lastModified: Mon, 21 Dec 2026 10:47:28 GMT
+        replacements:
+          - &a82
+            date: 2026-12-22
+            group: УД1-11
+            lessonNumbers:
+              - 0
+              - 1
+            type: replace
+            original:
+              raw: Ин.язык История
+            replacement:
+              raw: Литература Андрокович М.В.
+              room: Б409
+            source:
+              shift: first
+              row: 90
+              rawGroupName: УД1-11
+              rawLessonNumbers: 0,1
+              rawOriginal: Ин.язык История
+              rawReplacement: Литература Андрокович М.В.
+              rawRoom: Б409
+          - &a83
+            date: 2026-12-22
+            group: УД1-11
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: Доп.проф. Подковкин А.Г.
+              room: Б309
+            source:
+              shift: first
+              row: 91
+              rawGroupName: УД1-11
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: Доп.проф. Подковкин А.Г.
+              rawRoom: Б309
+        diagnostics: []
+    replacements:
+      - *a82
+      - *a83
 diagnostics: []
-semanticHash: 16cfa120ad25d12c0bdfd62079d288640002d94c487a5c267720a51aa0b2485f
+semanticHash: c39d4ace65f45326de0d58623f295320855bb7ab09585af7135c3e9eeb546961

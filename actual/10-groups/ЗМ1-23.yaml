@@ -6814,7 +6814,7 @@ dates:
         date: 2026-12-21
         day: Понедельник
         weekType: numerator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -6824,11 +6824,15 @@ dates:
           shift: first
           etag: W/"6b267ffb-700c"
           lastModified: Sat, 19 Dec 2026 13:00:43 GMT
+        finalizedBy:
+          date: 2026-12-22
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
       second:
         date: 2026-12-21
         day: Понедельник
         weekType: numerator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -6838,6 +6842,10 @@ dates:
           shift: second
           etag: W/"6b267915-1612"
           lastModified: Sat, 19 Dec 2026 12:31:17 GMT
+        finalizedBy:
+          date: 2026-12-22
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: 50768e0e2bd79ad5f4f9248deea1318985318a85a1bf2d53c0929a6648485594
     groups:
       ЗМ1-23:
         group: ЗМ1-23
@@ -6947,6 +6955,55 @@ dates:
               description: "По расписанию: «Инф.технол.». По замене: «п/гр 1 Яковлева Е.Н.».
                 Аудитория: «Б403»."
               room: Б403
+        frozenBase:
+          scheduleVersion: 0f4abf67a6bed9a0f3d953a58525057b40fbb1b8a97ce4c50686b2f5decc58df
+          dataRevision: d7a396b4c1e668e9940d28e0447eb7c08979c46b
+          lessons:
+            - number: 0
+              variants:
+                - subject: Основы геодезии и картографии, торографическая графика
+                  teacher: Сивачева М.С.
+                  room: Б507
+                  weekType: both
+                  sourceRow: 50
+              source:
+                sheet: ЗМ1-21 ЗМ1-23
+                rowStart: 50
+                rowEnd: 51
+                rawGroupName: ЗМ1-23/ЗМ1-24
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+              status: scheduled
+              replacements: []
+            - number: 1
+              variants:
+                - subject: Основы геодезии и картографии, торографическая графика
+                  teacher: Сивачева М.С.
+                  room: Б407
+                  weekType: numerator
+                  sourceRow: 52
+              source:
+                sheet: ЗМ1-21 ЗМ1-23
+                rowStart: 52
+                rowEnd: 53
+                rawGroupName: ЗМ1-23/ЗМ1-24
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+              status: scheduled
+              replacements: []
+            - number: 2
+              variants:
+                - subject: Иформационные технологии в профессиональной деятельности
+                  teacher: Яковлева Е.Н.
+                  room: Б403
+                  weekType: both
+                  sourceRow: 54
+              source:
+                sheet: ЗМ1-21 ЗМ1-23
+                rowStart: 54
+                rowEnd: 55
+                rawGroupName: ЗМ1-23/ЗМ1-24
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oeis.xlsx
+              status: scheduled
+              replacements: []
 diagnostics:
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
@@ -7151,4 +7208,4 @@ diagnostics:
           sourceRow: 54
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 96b34c698ee86eede314591b080be487c2d53a10cda02d7115b08ef63e1fb5a6
+semanticHash: cdb17588ccf71a99eac4a3a96aef1f7253da18a7f66eef67b2eb2333173e4a7c

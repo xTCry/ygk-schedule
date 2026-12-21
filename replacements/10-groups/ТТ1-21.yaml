@@ -2696,7 +2696,7 @@ dates:
         day: Понедельник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2746,8 +2746,102 @@ dates:
               rawReplacement: Снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-22
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
     replacements:
       - *a75
       - *a76
-diagnostics: []
-semanticHash: 0d56a848456d5966af0f9a4766906f6ba282a73884936f875cda6d1d438e92e1
+  2026-12-22:
+    date: 2026-12-22
+    day: Вторник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-22
+        day: Вторник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
+          fetchedAt: 2026-12-21T18:51:53.229Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2903c0-6a70"
+          lastModified: Mon, 21 Dec 2026 10:47:28 GMT
+        replacements:
+          - &a77
+            date: 2026-12-22
+            group: ТТ1-21
+            lessonNumbers: []
+            type: unknown
+            original: null
+            replacement:
+              raw: День самоподготовки
+            source:
+              shift: first
+              row: 76
+              rawGroupName: ТТ1-21
+              rawLessonNumbers: ""
+              rawOriginal: ""
+              rawReplacement: День самоподготовки
+              rawRoom: ""
+        diagnostics:
+          - provider: ygk
+            code: INVALID_REPLACEMENT_LESSON_NUMBER
+            severity: warning
+            message: Не удалось разобрать номер пары или диапазон из таблицы замен
+            fingerprint: 95eaf7dcbcdfd9ee04d11b3c7d7b57a5254bded214823c60ef6edb72fc23881b
+            sheet: "Замены: Первая смена"
+            row: 76
+            normalizedGroup: ТТ1-21
+            sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+            sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          - provider: ygk
+            code: UNKNOWN_REPLACEMENT_TYPE
+            severity: warning
+            message: Строка замен не содержит данных, достаточных для определения действия
+            fingerprint: de933bc743dfa89151eec5e71a064f13274b8a85a597ea0ee281a121238aa43f
+            sheet: "Замены: Первая смена"
+            row: 76
+            normalizedGroup: ТТ1-21
+            rawValue: ТТ1-21 |  |  | День самоподготовки
+            sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+            sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    replacements:
+      - *a77
+diagnostics:
+  - provider: ygk
+    code: INVALID_REPLACEMENT_LESSON_NUMBER
+    severity: warning
+    message: Не удалось разобрать номер пары или диапазон из таблицы замен
+    fingerprint: 95eaf7dcbcdfd9ee04d11b3c7d7b57a5254bded214823c60ef6edb72fc23881b
+    sheet: "Замены: Первая смена"
+    row: 76
+    normalizedGroup: ТТ1-21
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    context:
+      date: 2026-12-22
+      shift: first
+      sourceSha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
+  - provider: ygk
+    code: UNKNOWN_REPLACEMENT_TYPE
+    severity: warning
+    message: Строка замен не содержит данных, достаточных для определения действия
+    fingerprint: de933bc743dfa89151eec5e71a064f13274b8a85a597ea0ee281a121238aa43f
+    sheet: "Замены: Первая смена"
+    row: 76
+    normalizedGroup: ТТ1-21
+    rawValue: ТТ1-21 |  |  | День самоподготовки
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    context:
+      date: 2026-12-22
+      shift: first
+      sourceSha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
+semanticHash: e088cf0dfcf5ce8c81375460f48b9f4360c83cde2497841a321974fd957ab36a

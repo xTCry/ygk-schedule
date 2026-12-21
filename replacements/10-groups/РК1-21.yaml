@@ -2584,7 +2584,7 @@ dates:
         day: Понедельник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2615,7 +2615,95 @@ dates:
               rawReplacement: БЖ Зевахина О.Б.
               rawRoom: Б310
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-22
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
     replacements:
       - *a68
+  2026-12-22:
+    date: 2026-12-22
+    day: Вторник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-22
+        day: Вторник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
+          fetchedAt: 2026-12-21T18:51:53.229Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2903c0-6a70"
+          lastModified: Mon, 21 Dec 2026 10:47:28 GMT
+        replacements:
+          - &a69
+            date: 2026-12-22
+            group: РК1-21
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: МДК 04.03
+            replacement:
+              raw: 1,2 п/гр.МДК 03.01 Вепрева Ю.Ю.
+              room: Б305
+            source:
+              shift: first
+              row: 38
+              rawGroupName: РК1-21
+              rawLessonNumbers: "1"
+              rawOriginal: МДК 04.03
+              rawReplacement: 1,2 п/гр.МДК 03.01 Вепрева Ю.Ю.
+              rawRoom: Б305
+          - &a70
+            date: 2026-12-22
+            group: РК1-21
+            lessonNumbers:
+              - 2
+            type: replace
+            original:
+              raw: МДК 04.03
+            replacement:
+              raw: Осн.комп. Сосновских А.Л Махоткина Д.Е
+              room: Б409
+            source:
+              shift: first
+              row: 36
+              rawGroupName: РК1-21
+              rawLessonNumbers: "2"
+              rawOriginal: МДК 04.03
+              rawReplacement: Осн.комп. Сосновских А.Л Махоткина Д.Е
+              rawRoom: Б409
+          - &a71
+            date: 2026-12-22
+            group: РК1-21
+            lessonNumbers:
+              - 3
+              - 4
+            type: replace
+            original:
+              raw: Инф.обесп, ...
+            replacement:
+              raw: Физкультура Чупрова П.А.
+              room: Сп.зал
+            source:
+              shift: first
+              row: 37
+              rawGroupName: РК1-21
+              rawLessonNumbers: 3,4
+              rawOriginal: Инф.обесп, ...
+              rawReplacement: Физкультура Чупрова П.А.
+              rawRoom: Сп.зал
+        diagnostics: []
+    replacements:
+      - *a69
+      - *a70
+      - *a71
 diagnostics: []
-semanticHash: 086e1310d0c531e8d1315a01627d3b9082d0feba2a71600af41b6ae6f6f88f41
+semanticHash: f31079c69a6c03bf2444ae27d8613a166f4b38299bb6154d4a8bb0fd1e29553b

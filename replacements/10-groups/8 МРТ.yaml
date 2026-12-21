@@ -2776,7 +2776,7 @@ dates:
         day: Понедельник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2863,10 +2863,77 @@ dates:
               rawReplacement: Снято ()
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-22
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
     replacements:
       - *a75
       - *a76
       - *a77
       - *a78
+  2026-12-22:
+    date: 2026-12-22
+    day: Вторник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-22
+        day: Вторник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
+          fetchedAt: 2026-12-21T18:51:53.229Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2903c0-6a70"
+          lastModified: Mon, 21 Dec 2026 10:47:28 GMT
+        replacements:
+          - &a79
+            date: 2026-12-22
+            group: 8 МРТ
+            lessonNumbers:
+              - 0
+              - 3
+            type: cancel
+            original:
+              raw: МДК 02.02 Матем.
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 109
+              rawGroupName: 8 МРТ
+              rawLessonNumbers: 0,3
+              rawOriginal: МДК 02.02 Матем.
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a80
+            date: 2026-12-22
+            group: 8 МРТ
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: МДК 02.01
+            replacement:
+              raw: Ин.язык Петрушенко Е.Е.
+              room: к.35
+            source:
+              shift: first
+              row: 110
+              rawGroupName: 8 МРТ
+              rawLessonNumbers: "1"
+              rawOriginal: МДК 02.01
+              rawReplacement: Ин.язык Петрушенко Е.Е.
+              rawRoom: к.35
+        diagnostics: []
+    replacements:
+      - *a79
+      - *a80
 diagnostics: []
-semanticHash: d5a0c8a118d980d3ced053f358d8c0a58d4db968fc6ebab1403f2868d649efac
+semanticHash: 963258efc2cc7cd54cb0f465cc8aa2037cf02c753347a215c47ffcb33290a659

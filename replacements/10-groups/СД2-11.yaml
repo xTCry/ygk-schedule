@@ -3946,7 +3946,7 @@ dates:
         day: Понедельник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -4033,10 +4033,98 @@ dates:
               rawReplacement: МДК 01.01 п/гр 1 Краснянская Е.В.
               rawRoom: В102
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-22
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
     replacements:
       - *a112
       - *a113
       - *a114
       - *a115
+  2026-12-22:
+    date: 2026-12-22
+    day: Вторник
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-22
+        day: Вторник
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: da572dea9efad617cd0b58633bedca95b4680940101e2776c5499c8fde204625
+          fetchedAt: 2026-12-21T18:51:53.229Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2903c0-6a70"
+          lastModified: Mon, 21 Dec 2026 10:47:28 GMT
+        replacements:
+          - &a116
+            date: 2026-12-22
+            group: СД2-11
+            lessonNumbers:
+              - 2
+              - 3
+            type: cancel
+            original:
+              raw: Физкультура
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 23
+              rawGroupName: СД2-11
+              rawLessonNumbers: 2,3
+              rawOriginal: Физкультура
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a117
+            date: 2026-12-22
+            group: СД2-11
+            lessonNumbers:
+              - 4
+            type: replace
+            original:
+              raw: Тех.механика
+            replacement:
+              raw: Физкультура Червякова А.В
+              room: Сп.зал
+            source:
+              shift: first
+              row: 21
+              rawGroupName: СД2-11
+              rawLessonNumbers: "4"
+              rawOriginal: Тех.механика
+              rawReplacement: Физкультура Червякова А.В
+              rawRoom: Сп.зал
+          - &a118
+            date: 2026-12-22
+            group: СД2-11
+            lessonNumbers:
+              - 5
+              - 6
+            type: replace
+            original:
+              raw: Тех.механика , ...
+            replacement:
+              raw: Истори Россия Утешев В.В.
+              room: А202
+            source:
+              shift: first
+              row: 22
+              rawGroupName: СД2-11
+              rawLessonNumbers: 5,6
+              rawOriginal: Тех.механика , ...
+              rawReplacement: Истори Россия Утешев В.В.
+              rawRoom: А202
+        diagnostics: []
+    replacements:
+      - *a116
+      - *a117
+      - *a118
 diagnostics: []
-semanticHash: 9a24648d5010556f03a52d587847a2cc4d09e70d31fb363e4be8bc664238decf
+semanticHash: 63e6f99ce5db02ea2c6277b2fa71cabeadd1a1ca6b09f5ae50ac78d41b01e5d7
