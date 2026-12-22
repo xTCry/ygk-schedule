@@ -5393,7 +5393,7 @@
           "day": "Вторник",
           "weekType": "numerator",
           "shift": "first",
-          "status": "mutable",
+          "status": "finalized",
           "source": {
             "id": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
             "fileName": "rasp_first.html",
@@ -5454,7 +5454,12 @@
               }
             }
           ],
-          "diagnostics": []
+          "diagnostics": [],
+          "finalizedBy": {
+            "date": "2026-12-23",
+            "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+            "sourceSha256": "1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481"
+          }
         }
       },
       "replacements": [
@@ -5507,8 +5512,141 @@
           }
         }
       ]
+    },
+    "2026-12-23": {
+      "date": "2026-12-23",
+      "day": "Среда",
+      "weekType": "numerator",
+      "shifts": {
+        "first": {
+          "date": "2026-12-23",
+          "day": "Среда",
+          "weekType": "numerator",
+          "shift": "first",
+          "status": "mutable",
+          "source": {
+            "id": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+            "fileName": "rasp_first.html",
+            "sha256": "1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481",
+            "fetchedAt": "2026-12-22T16:38:58.329Z",
+            "url": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+            "shift": "first",
+            "etag": "W/\"6b2a6e01-64ab\"",
+            "lastModified": "Tue, 22 Dec 2026 12:33:05 GMT"
+          },
+          "replacements": [
+            {
+              "date": "2026-12-23",
+              "group": "8 МРТ",
+              "lessonNumbers": [],
+              "type": "unknown",
+              "original": {
+                "raw": "()"
+              },
+              "replacement": {
+                "raw": "День самоподготовки ()"
+              },
+              "source": {
+                "shift": "first",
+                "row": 113,
+                "rawGroupName": "8 МРТ",
+                "rawLessonNumbers": "",
+                "rawOriginal": "()",
+                "rawReplacement": "День самоподготовки ()",
+                "rawRoom": ""
+              }
+            }
+          ],
+          "diagnostics": [
+            {
+              "provider": "ygk",
+              "code": "INVALID_REPLACEMENT_LESSON_NUMBER",
+              "severity": "warning",
+              "message": "Не удалось разобрать номер пары или диапазон из таблицы замен",
+              "fingerprint": "c66a64f6fd95ff995b138dc9ea60ed0727c4de30f68625832b1b94ea857d53ea",
+              "sheet": "Замены: Первая смена",
+              "row": 113,
+              "normalizedGroup": "8 МРТ",
+              "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+              "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_first.html"
+            },
+            {
+              "provider": "ygk",
+              "code": "UNKNOWN_REPLACEMENT_TYPE",
+              "severity": "warning",
+              "message": "Строка замен не содержит данных, достаточных для определения действия",
+              "fingerprint": "e463afc0cdaf2cd0250ae1b34f25b2becdc43f270802a8c7dc329f6020bf46ca",
+              "sheet": "Замены: Первая смена",
+              "row": 113,
+              "normalizedGroup": "8 МРТ",
+              "rawValue": "8 МРТ |  | () | День самоподготовки ()",
+              "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+              "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_first.html"
+            }
+          ]
+        }
+      },
+      "replacements": [
+        {
+          "date": "2026-12-23",
+          "group": "8 МРТ",
+          "lessonNumbers": [],
+          "type": "unknown",
+          "original": {
+            "raw": "()"
+          },
+          "replacement": {
+            "raw": "День самоподготовки ()"
+          },
+          "source": {
+            "shift": "first",
+            "row": 113,
+            "rawGroupName": "8 МРТ",
+            "rawLessonNumbers": "",
+            "rawOriginal": "()",
+            "rawReplacement": "День самоподготовки ()",
+            "rawRoom": ""
+          }
+        }
+      ]
     }
   },
-  "diagnostics": [],
-  "semanticHash": "963258efc2cc7cd54cb0f465cc8aa2037cf02c753347a215c47ffcb33290a659"
+  "diagnostics": [
+    {
+      "provider": "ygk",
+      "code": "INVALID_REPLACEMENT_LESSON_NUMBER",
+      "severity": "warning",
+      "message": "Не удалось разобрать номер пары или диапазон из таблицы замен",
+      "fingerprint": "c66a64f6fd95ff995b138dc9ea60ed0727c4de30f68625832b1b94ea857d53ea",
+      "sheet": "Замены: Первая смена",
+      "row": 113,
+      "normalizedGroup": "8 МРТ",
+      "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+      "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+      "context": {
+        "date": "2026-12-23",
+        "shift": "first",
+        "sourceSha256": "1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481"
+      }
+    },
+    {
+      "provider": "ygk",
+      "code": "UNKNOWN_REPLACEMENT_TYPE",
+      "severity": "warning",
+      "message": "Строка замен не содержит данных, достаточных для определения действия",
+      "fingerprint": "e463afc0cdaf2cd0250ae1b34f25b2becdc43f270802a8c7dc329f6020bf46ca",
+      "sheet": "Замены: Первая смена",
+      "row": 113,
+      "normalizedGroup": "8 МРТ",
+      "rawValue": "8 МРТ |  | () | День самоподготовки ()",
+      "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+      "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+      "context": {
+        "date": "2026-12-23",
+        "shift": "first",
+        "sourceSha256": "1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481"
+      }
+    }
+  ],
+  "semanticHash": "9da2d83a53bb82a458c68591d54ddaa182c1dc4e785544cdcbd7a5c82471a49b"
 }

@@ -3267,7 +3267,7 @@ dates:
         day: Вторник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3319,9 +3319,74 @@ dates:
               rawReplacement: МДК 03.01 Прав.об Воробьева Н.Е.
               rawRoom: М208
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-23
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
     replacements:
       - *a83
       - *a84
+  2026-12-23:
+    date: 2026-12-23
+    day: Среда
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-23
+        day: Среда
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
+          fetchedAt: 2026-12-22T16:38:58.329Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2a6e01-64ab"
+          lastModified: Tue, 22 Dec 2026 12:33:05 GMT
+        replacements:
+          - &a85
+            date: 2026-12-23
+            group: ЗМ1-41
+            lessonNumbers:
+              - 0
+            type: cancel
+            original:
+              raw: МДК 03.02
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 71
+              rawGroupName: ЗМ1-41
+              rawLessonNumbers: "0"
+              rawOriginal: МДК 03.02
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a86
+            date: 2026-12-23
+            group: ЗМ1-41
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: МДК 03.02 Федорова А.А.
+              room: Б407
+            source:
+              shift: first
+              row: 72
+              rawGroupName: ЗМ1-41
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: МДК 03.02 Федорова А.А.
+              rawRoom: Б407
+        diagnostics: []
+    replacements:
+      - *a85
+      - *a86
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -3352,4 +3417,4 @@ diagnostics:
       date: 2026-09-25
       shift: first
       sourceSha256: 9de4232229dd55a601b1918f1030d6d80842ae4b201f3cb9b7b333ab1955b12f
-semanticHash: d96ab877c00ed199ddf0e31be420088ae45dd7056fac1c03bc9508c8f51212a2
+semanticHash: 35eba30a943e4f3423405cd8346febbb545cf5cb960632f845cb905f870db1c5

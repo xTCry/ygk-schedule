@@ -10266,7 +10266,7 @@ dates:
         date: 2026-12-22
         day: Вторник
         weekType: numerator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -10276,11 +10276,15 @@ dates:
           shift: first
           etag: W/"6b2903c0-6a70"
           lastModified: Mon, 21 Dec 2026 10:47:28 GMT
+        finalizedBy:
+          date: 2026-12-23
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
       second:
         date: 2026-12-22
         day: Вторник
         weekType: numerator
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -10290,6 +10294,10 @@ dates:
           shift: second
           etag: W/"6b292e0f-1ca7"
           lastModified: Mon, 21 Dec 2026 13:47:59 GMT
+        finalizedBy:
+          date: 2026-12-23
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: c45d2774b4bfcad98cdb520b24fce8ef5c19e50296bd05b58a5450cfffe61b9d
     groups:
       РК1-12:
         group: РК1-12
@@ -10401,7 +10409,238 @@ dates:
               description: "По расписанию: «.. Физика». По замене: «Математика Пухова Ю.Г.».
                 Аудитория: «ДОТ»."
               room: ДОТ
+        frozenBase:
+          scheduleVersion: 0f4abf67a6bed9a0f3d953a58525057b40fbb1b8a97ce4c50686b2f5decc58df
+          dataRevision: d7a396b4c1e668e9940d28e0447eb7c08979c46b
+          lessons:
+            - number: 1
+              variants:
+                - subject: Физика
+                  teacher: Овсова К.С.
+                  room: М101
+                  weekType: both
+                  sourceRow: 267
+              source:
+                sheet: 1 курс
+                rowStart: 267
+                rowEnd: 268
+                rawGroupName: РК1-12
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+              status: scheduled
+              replacements: []
+            - number: 2
+              variants:
+                - subject: Русский язык
+                  teacher: Новикова М.А.
+                  room: Б504
+                  weekType: both
+                  sourceRow: 269
+              source:
+                sheet: 1 курс
+                rowStart: 269
+                rowEnd: 270
+                rawGroupName: РК1-12
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+              status: scheduled
+              replacements: []
+            - number: 3
+              variants:
+                - subject: Индивидуальный проект
+                  teacher: Новикова М.А.
+                  room: Акт.зал
+                  weekType: numerator
+                  sourceRow: 271
+              source:
+                sheet: 1 курс
+                rowStart: 271
+                rowEnd: 272
+                rawGroupName: РК1-12
+                sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+              status: scheduled
+              replacements: []
+  2026-12-23:
+    date: 2026-12-23
+    day: Среда
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-23
+        day: Среда
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
+          fetchedAt: 2026-12-22T16:38:58.329Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2a6e01-64ab"
+          lastModified: Tue, 22 Dec 2026 12:33:05 GMT
+      second:
+        date: 2026-12-23
+        day: Среда
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: c45d2774b4bfcad98cdb520b24fce8ef5c19e50296bd05b58a5450cfffe61b9d
+          fetchedAt: 2026-12-22T16:38:58.328Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b2a6b67-1aff"
+          lastModified: Tue, 22 Dec 2026 12:21:59 GMT
+    groups:
+      РК1-12:
+        group: РК1-12
+        date: 2026-12-23
+        day: Среда
+        lessons:
+          - number: 0
+            variants: []
+            source:
+              sheet: 1 курс
+              rowStart: 276
+              rowEnd: 277
+              rawGroupName: РК1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: cancelled
+            replacements:
+              - replacement: &a14
+                  date: 2026-12-23
+                  group: РК1-12
+                  lessonNumbers:
+                    - 0
+                    - 1
+                  type: cancel
+                  original:
+                    raw: Литер. Матем.
+                  replacement:
+                    raw: Снято
+                  source:
+                    shift: first
+                    row: 59
+                    rawGroupName: РК1-12
+                    rawLessonNumbers: 0,1
+                    rawOriginal: Литер. Матем.
+                    rawReplacement: Снято
+                    rawRoom: ""
+                lessonNumber: 0
+                strategy: subject-word-mention
+          - number: 1
+            variants: []
+            source:
+              sheet: 1 курс
+              rowStart: 278
+              rowEnd: 279
+              rawGroupName: РК1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: cancelled
+            replacements:
+              - replacement: *a14
+                lessonNumber: 1
+                strategy: subject-word-mention
+          - number: 2
+            variants:
+              - subject: Математика
+                teacher: Пухова Ю.Г.
+                room: М208
+                weekType: both
+                rawSubject: Математика Пухова Ю.Г.
+                rawTeacher: Пухова Ю.Г.
+                rawRoom: М208
+                sourceRow: 58
+            source:
+              sheet: 1 курс
+              rowStart: 280
+              rowEnd: 281
+              rawGroupName: РК1-12
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/oar.xlsx
+            status: scheduled
+            replacements:
+              - replacement: &a15
+                  date: 2026-12-23
+                  group: РК1-12
+                  lessonNumbers:
+                    - 2
+                    - 3
+                    - 4
+                  type: replace
+                  original:
+                    raw: Осн.шахм.игры , ...
+                  replacement:
+                    raw: Математика Пухова Ю.Г.
+                    room: М208
+                  source:
+                    shift: first
+                    row: 58
+                    rawGroupName: РК1-12
+                    rawLessonNumbers: 2-4
+                    rawOriginal: Осн.шахм.игры , ...
+                    rawReplacement: Математика Пухова Ю.Г.
+                    rawRoom: М208
+                lessonNumber: 2
+                strategy: subject-abbreviation
+        unresolvedReplacements:
+          - replacement: *a15
+            lessonNumber: 3
+            reason: lesson-not-found
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «Осн.шахм.игры , ...». По замене: «Математика
+                Пухова Ю.Г.». Аудитория: «М208»."
+              room: М208
+          - replacement: *a15
+            lessonNumber: 4
+            reason: lesson-not-found
+            event:
+              summary: Необработанная замена
+              description: "По расписанию: «Осн.шахм.игры , ...». По замене: «Математика
+                Пухова Ю.Г.». Аудитория: «М208»."
+              room: М208
 diagnostics:
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Пара из замены отсутствует в базовом расписании
+    fingerprint: 08493310aa5ba09f98311452e27bd1fb6812cf10a3a4566051d5db0cc57002ba
+    sheet: "Замены: Первая смена"
+    row: 58
+    normalizedGroup: РК1-12
+    rawValue: Математика Пухова Ю.Г.
+    context:
+      date: 2026-12-23
+      shift: first
+      sourceSha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
+      lessonNumber: 4
+      type: replace
+      reason: lesson-not-found
+      baseGroup: РК1-12
+      baseSourceFiles: &a16
+        - oar.xlsx
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Пара из замены отсутствует в базовом расписании
+    fingerprint: 0b4d1b3b2e3f6a320e505404fccbcb85aa3cb7213d8069d17251b45fb206f8ee
+    sheet: "Замены: Первая смена"
+    row: 58
+    normalizedGroup: РК1-12
+    rawValue: Математика Пухова Ю.Г.
+    context:
+      date: 2026-12-23
+      shift: first
+      sourceSha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
+      lessonNumber: 3
+      type: replace
+      reason: lesson-not-found
+      baseGroup: РК1-12
+      baseSourceFiles: *a16
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
   - provider: ygk
     code: UNRESOLVED_REPLACEMENT
     severity: error
@@ -10444,4 +10683,4 @@ diagnostics:
         - oar.xlsx
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: d525dc93861487c4d89916aae406bdeb1588c68d211455c31a680a80bcd1edee
+semanticHash: 57e66815e2f64af3165245289ac955cd0a9e87f29c5ab38cbffefc6cb7fa7042

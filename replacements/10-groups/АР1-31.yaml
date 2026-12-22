@@ -4304,7 +4304,7 @@ dates:
         day: Вторник
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -4356,8 +4356,102 @@ dates:
               rawReplacement: Снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-23
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: c45d2774b4bfcad98cdb520b24fce8ef5c19e50296bd05b58a5450cfffe61b9d
     replacements:
       - *a131
       - *a132
-diagnostics: []
-semanticHash: cbc393482b549d4a970a6387d2d2dde4b43daa9fa2cb9974935efd01651ccf4c
+  2026-12-23:
+    date: 2026-12-23
+    day: Среда
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-23
+        day: Среда
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: c45d2774b4bfcad98cdb520b24fce8ef5c19e50296bd05b58a5450cfffe61b9d
+          fetchedAt: 2026-12-22T16:38:58.328Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b2a6b67-1aff"
+          lastModified: Tue, 22 Dec 2026 12:21:59 GMT
+        replacements:
+          - &a133
+            date: 2026-12-23
+            group: АР1-31
+            lessonNumbers: []
+            type: unknown
+            original: null
+            replacement:
+              raw: День самоподготовки
+            source:
+              shift: second
+              row: 6
+              rawGroupName: АР1-31
+              rawLessonNumbers: ""
+              rawOriginal: ""
+              rawReplacement: День самоподготовки
+              rawRoom: ""
+        diagnostics:
+          - provider: ygk
+            code: INVALID_REPLACEMENT_LESSON_NUMBER
+            severity: warning
+            message: Не удалось разобрать номер пары или диапазон из таблицы замен
+            fingerprint: 208448291e1f60a7dccb539b619aeda6f293c23bf1e063225dbd743b011e644a
+            sheet: "Замены: Вторая смена"
+            row: 6
+            normalizedGroup: АР1-31
+            sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+            sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          - provider: ygk
+            code: UNKNOWN_REPLACEMENT_TYPE
+            severity: warning
+            message: Строка замен не содержит данных, достаточных для определения действия
+            fingerprint: fe4610227229fd71163bb6fef8c5296ff2914ceb8cd392022aa8ef5cbb60b81c
+            sheet: "Замены: Вторая смена"
+            row: 6
+            normalizedGroup: АР1-31
+            rawValue: АР1-31 |  |  | День самоподготовки
+            sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+            sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    replacements:
+      - *a133
+diagnostics:
+  - provider: ygk
+    code: INVALID_REPLACEMENT_LESSON_NUMBER
+    severity: warning
+    message: Не удалось разобрать номер пары или диапазон из таблицы замен
+    fingerprint: 208448291e1f60a7dccb539b619aeda6f293c23bf1e063225dbd743b011e644a
+    sheet: "Замены: Вторая смена"
+    row: 6
+    normalizedGroup: АР1-31
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    context:
+      date: 2026-12-23
+      shift: second
+      sourceSha256: c45d2774b4bfcad98cdb520b24fce8ef5c19e50296bd05b58a5450cfffe61b9d
+  - provider: ygk
+    code: UNKNOWN_REPLACEMENT_TYPE
+    severity: warning
+    message: Строка замен не содержит данных, достаточных для определения действия
+    fingerprint: fe4610227229fd71163bb6fef8c5296ff2914ceb8cd392022aa8ef5cbb60b81c
+    sheet: "Замены: Вторая смена"
+    row: 6
+    normalizedGroup: АР1-31
+    rawValue: АР1-31 |  |  | День самоподготовки
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_second.html
+    context:
+      date: 2026-12-23
+      shift: second
+      sourceSha256: c45d2774b4bfcad98cdb520b24fce8ef5c19e50296bd05b58a5450cfffe61b9d
+semanticHash: 11e9417ae611be5c2431b3ae32fd6d449bc9652eabba195d169562994f47685a

@@ -1794,7 +1794,7 @@ dates:
         day: Вторник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -1825,7 +1825,93 @@ dates:
               rawReplacement: 1,2 п/гр. Ткаченко Г.А.
               rawRoom: Ф204Ф403
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-23
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
     replacements:
       - *a43
+  2026-12-23:
+    date: 2026-12-23
+    day: Среда
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-23
+        day: Среда
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
+          fetchedAt: 2026-12-22T16:38:58.329Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2a6e01-64ab"
+          lastModified: Tue, 22 Dec 2026 12:33:05 GMT
+        replacements:
+          - &a44
+            date: 2026-12-23
+            group: ЗМ1-31
+            lessonNumbers:
+              - 0
+            type: cancel
+            original:
+              raw: МДК 05.01
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 66
+              rawGroupName: ЗМ1-31
+              rawLessonNumbers: "0"
+              rawOriginal: МДК 05.01
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a45
+            date: 2026-12-23
+            group: ЗМ1-31
+            lessonNumbers:
+              - 1
+            type: replace
+            original:
+              raw: МДК 05.01
+            replacement:
+              raw: Охрана труда Зевахина О.Б.
+              room: Б501
+            source:
+              shift: first
+              row: 67
+              rawGroupName: ЗМ1-31
+              rawLessonNumbers: "1"
+              rawOriginal: МДК 05.01
+              rawReplacement: Охрана труда Зевахина О.Б.
+              rawRoom: Б501
+          - &a46
+            date: 2026-12-23
+            group: ЗМ1-31
+            lessonNumbers:
+              - 3
+              - 4
+            type: add
+            original: null
+            replacement:
+              raw: Осн.эконом. Белогорская Я.В.
+              room: Б305
+            source:
+              shift: first
+              row: 68
+              rawGroupName: ЗМ1-31
+              rawLessonNumbers: 3,4
+              rawOriginal: ""
+              rawReplacement: Осн.эконом. Белогорская Я.В.
+              rawRoom: Б305
+        diagnostics: []
+    replacements:
+      - *a44
+      - *a45
+      - *a46
 diagnostics: []
-semanticHash: f2c6559d1632b504ae2cc33a8cbc1292c0db2f8c6e4ca002835deaac6dd62eb1
+semanticHash: 55f83f0c543d40ebb812ef76e9ea70b287a079a2556c7b3a9be016a6a9d611a3

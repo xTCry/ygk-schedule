@@ -1,0 +1,67 @@
+schemaVersion: 2
+issue:
+  key: f7020187058af12091586533380ce2c122f798bba19e2bc64fe5de87691eeb4b
+  familyKey: 802451be328c910a1e9435f9bef72ad8569933439e44b1dc3c87ea2a34c51fb3
+  fingerprint: 2405466c33e8dfcb3bfc56bf7485e414094a8ffad5f10eae585637ca69ef4383
+  scope: actual
+  lifecycle: dated
+  observedDate: 2026-12-23
+  title: "[schedule][actual][error] UNRESOLVED_REPLACEMENT /
+    lesson-not-scheduled-for-week — 2026-12-23, первая смена"
+  labels:
+    - area:resolver
+    - diagnostic:error
+    - diagnostic:unresolved-replacement
+    - reason:lesson-not-scheduled-for-week
+    - schedule-diagnostic
+    - scope:actual
+    - shift:first
+  occurrenceCount: 1
+  observationKeys:
+    - 01ee7f718fa29b6a84a2fea271b92ac9b33f9e8b1bb04c011d8807f0ab106af3
+diagnosticsReport:
+  diagnosticsJsonPath: actual/90-diagnostics.json
+  diagnosticsYamlPath: actual/90-diagnostics.yaml
+diagnostics:
+  - provider: ygk
+    code: UNRESOLVED_REPLACEMENT
+    severity: error
+    message: Пара из замены есть в базовом расписании, но не проводится в указанную
+      неделю
+    fingerprint: e08430392fc598a2ab3c117c2526261c3705cc9267391f7c9455baf237bc2890
+    sheet: "Замены: Первая смена"
+    row: 11
+    normalizedGroup: СТ1-43
+    rawValue: МДК 01.02 п/гр 1 Шалопьева Е.Н. МДК 01.01 п/гр 2 Ткачев М.С.
+    context:
+      date: 2026-12-23
+      shift: first
+      sourceSha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
+      lessonNumber: 4
+      type: replace
+      reason: lesson-not-scheduled-for-week
+      baseGroup: СТ1-43
+      baseSourceFiles:
+        - so.xlsx
+      replacementWeekType: numerator
+      availableWeekTypes:
+        - denominator
+      requestedSubject: МДК 01.01, ...
+      candidates:
+        - subject: МДК.03.01 Т.1.2. Менеджмент организации
+          teacher: Малашкевич Д.А.
+          room: ДОТ
+          sourceRow: 76
+    sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
+    source:
+      id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+      fileName: rasp_first.html
+      sha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
+      fetchedAt: 2026-12-22T16:38:58.329Z
+      url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+      shift: first
+      etag: W/"6b2a6e01-64ab"
+      lastModified: Tue, 22 Dec 2026 12:33:05 GMT
+    issueFingerprint: 2405466c33e8dfcb3bfc56bf7485e414094a8ffad5f10eae585637ca69ef4383
+    issueKey: f7020187058af12091586533380ce2c122f798bba19e2bc64fe5de87691eeb4b

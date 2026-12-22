@@ -3564,7 +3564,7 @@ dates:
         day: Вторник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3596,7 +3596,75 @@ dates:
               rawReplacement: МДК 01.02 Шатрова М.П.Иванов Ю.А
               rawRoom: Б508Б208
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-23
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
     replacements:
       - *a100
+  2026-12-23:
+    date: 2026-12-23
+    day: Среда
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-23
+        day: Среда
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
+          fetchedAt: 2026-12-22T16:38:58.329Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2a6e01-64ab"
+          lastModified: Tue, 22 Dec 2026 12:33:05 GMT
+        replacements:
+          - &a101
+            date: 2026-12-23
+            group: АР1-21
+            lessonNumbers:
+              - 0
+            type: replace
+            original:
+              raw: Типол.зданий
+            replacement:
+              raw: Ин.язык Мишуринская Е.ЮТкаченко Г.А
+              room: ДОТ
+            source:
+              shift: first
+              row: 14
+              rawGroupName: АР1-21
+              rawLessonNumbers: "0"
+              rawOriginal: Типол.зданий
+              rawReplacement: Ин.язык Мишуринская Е.ЮТкаченко Г.А
+              rawRoom: ДОТ
+          - &a102
+            date: 2026-12-23
+            group: АР1-21
+            lessonNumbers:
+              - 1
+              - 2
+            type: replace
+            original:
+              raw: Типол.зданий
+            replacement:
+              raw: МДК01.02 Шатрова М.П.Иванов Ю.А
+              room: ДОТ
+            source:
+              shift: first
+              row: 15
+              rawGroupName: АР1-21
+              rawLessonNumbers: 1,2
+              rawOriginal: Типол.зданий
+              rawReplacement: МДК01.02 Шатрова М.П.Иванов Ю.А
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a101
+      - *a102
 diagnostics: []
-semanticHash: 037bce9d46f02acb1262d9cfd3d04f4196f6551003f8508e1d78c339411f6bd5
+semanticHash: 6d694aa9276a82bebe5e0c4aa5b86da836dbcbe48803e6137ebf47d06bc11a27

@@ -3083,7 +3083,7 @@ dates:
         day: Вторник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3151,9 +3151,77 @@ dates:
               rawReplacement: Инд.проект п/гр Харавинина Л.Н.
               rawRoom: Б204
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-23
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
     replacements:
       - *a81
       - *a82
       - *a83
+  2026-12-23:
+    date: 2026-12-23
+    day: Среда
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-23
+        day: Среда
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
+          fetchedAt: 2026-12-22T16:38:58.329Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2a6e01-64ab"
+          lastModified: Tue, 22 Dec 2026 12:33:05 GMT
+        replacements:
+          - &a84
+            date: 2026-12-23
+            group: СА1-11
+            lessonNumbers:
+              - 0
+              - 1
+              - 2
+            type: cancel
+            original:
+              raw: ОБиЗР Физика Биол.
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 36
+              rawGroupName: СА1-11
+              rawLessonNumbers: 0-2
+              rawOriginal: ОБиЗР Физика Биол.
+              rawReplacement: Снято
+              rawRoom: ""
+          - &a85
+            date: 2026-12-23
+            group: СА1-11
+            lessonNumbers:
+              - 3
+              - 4
+            type: add
+            original: null
+            replacement:
+              raw: История Свободина Н.В.
+              room: А203
+            source:
+              shift: first
+              row: 37
+              rawGroupName: СА1-11
+              rawLessonNumbers: 3,4
+              rawOriginal: ""
+              rawReplacement: История Свободина Н.В.
+              rawRoom: А203
+        diagnostics: []
+    replacements:
+      - *a84
+      - *a85
 diagnostics: []
-semanticHash: 9fce56f8adc0842cbddf5415ccef77f0ec0c2af10cf25e160ec43641bb22c19d
+semanticHash: 6dfb471ea7523d5d625847c286560ccd0aebfedaf981334cf908a83f53433f61

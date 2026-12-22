@@ -3190,7 +3190,7 @@ dates:
         day: Вторник
         weekType: numerator
         shift: second
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_second.html
           fileName: rasp_second.html
@@ -3242,9 +3242,77 @@ dates:
               rawReplacement: МДК 01.01 Зайцева О.В.Пономаренко В.С
               rawRoom: Б406Б407
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-23
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          sourceSha256: c45d2774b4bfcad98cdb520b24fce8ef5c19e50296bd05b58a5450cfffe61b9d
     replacements:
       - *a80
       - *a81
+  2026-12-23:
+    date: 2026-12-23
+    day: Среда
+    weekType: numerator
+    shifts:
+      second:
+        date: 2026-12-23
+        day: Среда
+        weekType: numerator
+        shift: second
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          fileName: rasp_second.html
+          sha256: c45d2774b4bfcad98cdb520b24fce8ef5c19e50296bd05b58a5450cfffe61b9d
+          fetchedAt: 2026-12-22T16:38:58.328Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_second.html
+          shift: second
+          etag: W/"6b2a6b67-1aff"
+          lastModified: Tue, 22 Dec 2026 12:21:59 GMT
+        replacements:
+          - &a82
+            date: 2026-12-23
+            group: РК1-41
+            lessonNumbers:
+              - 3
+            type: add
+            original: null
+            replacement:
+              raw: Эф.поведение Малашкевич Д.А.
+              room: ДОТ
+            source:
+              shift: second
+              row: 7
+              rawGroupName: РК1-41
+              rawLessonNumbers: "3"
+              rawOriginal: ""
+              rawReplacement: Эф.поведение Малашкевич Д.А.
+              rawRoom: ДОТ
+          - &a83
+            date: 2026-12-23
+            group: РК1-41
+            lessonNumbers:
+              - 4
+              - 5
+              - 6
+            type: replace
+            original:
+              raw: Ин.язык Осн.фил Осн.соц
+            replacement:
+              raw: МДК 03.01 Девятаева Н.Ф.
+              room: ДОТ
+            source:
+              shift: second
+              row: 8
+              rawGroupName: РК1-41
+              rawLessonNumbers: 4-6
+              rawOriginal: Ин.язык Осн.фил Осн.соц
+              rawReplacement: МДК 03.01 Девятаева Н.Ф.
+              rawRoom: ДОТ
+        diagnostics: []
+    replacements:
+      - *a82
+      - *a83
 diagnostics:
   - provider: ygk
     code: UNKNOWN_REPLACEMENT_TYPE
@@ -3275,4 +3343,4 @@ diagnostics:
       date: 2026-09-22
       shift: second
       sourceSha256: 87d2725a1dc16206f29f744e03bbe9d2ce7f0b69041aa6da6a142e52a16634cd
-semanticHash: 00fdfac8c3cbf9b8d060fc8dbb39ba74b5e1c3fe055272f7f1f6511af7f3c818
+semanticHash: 8e1a63ee3f87fb35acde904bfc7452c9ef7c913a18d49ec9405749f042e85ee2

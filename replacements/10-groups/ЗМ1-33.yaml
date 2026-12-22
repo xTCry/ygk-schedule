@@ -1969,7 +1969,7 @@ dates:
         day: Вторник
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2036,9 +2036,78 @@ dates:
               rawReplacement: Снято
               rawRoom: ""
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-23
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
     replacements:
       - *a50
       - *a51
       - *a52
+  2026-12-23:
+    date: 2026-12-23
+    day: Среда
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-23
+        day: Среда
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1174723df36e7128a513375456512c163a2bfeca90196658a4ae551ad2749481
+          fetchedAt: 2026-12-22T16:38:58.329Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2a6e01-64ab"
+          lastModified: Tue, 22 Dec 2026 12:33:05 GMT
+        replacements:
+          - &a53
+            date: 2026-12-23
+            group: ЗМ1-33
+            lessonNumbers:
+              - 0
+              - 1
+              - 2
+            type: add
+            original: null
+            replacement:
+              raw: Осн.эконом. Белогорская Я.В.
+              room: Б305
+            source:
+              shift: first
+              row: 69
+              rawGroupName: ЗМ1-33
+              rawLessonNumbers: 0-2
+              rawOriginal: ""
+              rawReplacement: Осн.эконом. Белогорская Я.В.
+              rawRoom: Б305
+          - &a54
+            date: 2026-12-23
+            group: ЗМ1-33
+            lessonNumbers:
+              - 4
+              - 5
+              - 6
+            type: cancel
+            original:
+              raw: Осн.бер.пр МДК 02.02
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 70
+              rawGroupName: ЗМ1-33
+              rawLessonNumbers: 4-6
+              rawOriginal: Осн.бер.пр МДК 02.02
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a53
+      - *a54
 diagnostics: []
-semanticHash: fe4bf3f8cf8bf3acc2866eea8a0c2921ce361a9e5a3c3bb9dddd780237234087
+semanticHash: eba325b893115df10cd0cbef2032497cc225a61a420f1538b1087611b66cb4a4
