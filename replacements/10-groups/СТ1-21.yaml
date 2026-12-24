@@ -2562,7 +2562,7 @@ dates:
         day: Четверг
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -2612,8 +2612,77 @@ dates:
               rawReplacement: МДК 01.01 п/гр 2 Краснянская Е.В.
               rawRoom: В102
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-25
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 7ab9a77fb55c9eecc7067c3db4014c607a06ceb9072308dca08b5c2291d8e87e
     replacements:
       - *a70
       - *a71
+  2026-12-25:
+    date: 2026-12-25
+    day: Пятница
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-25
+        day: Пятница
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 7ab9a77fb55c9eecc7067c3db4014c607a06ceb9072308dca08b5c2291d8e87e
+          fetchedAt: 2026-12-24T16:21:30.497Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2cc660-1b75"
+          lastModified: Thu, 24 Dec 2026 07:14:40 GMT
+        replacements:
+          - &a72
+            date: 2026-12-25
+            group: СТ1-21
+            lessonNumbers:
+              - 1
+              - 2
+            type: replace
+            original:
+              raw: ... МДК 01. 05
+            replacement:
+              raw: МДК 02.02 п/гр 2 Сивачева М.С
+              room: В102
+            source:
+              shift: first
+              row: 25
+              rawGroupName: СТ1-21
+              rawLessonNumbers: 1,2
+              rawOriginal: ... МДК 01. 05
+              rawReplacement: МДК 02.02 п/гр 2 Сивачева М.С
+              rawRoom: В102
+          - &a73
+            date: 2026-12-25
+            group: СТ1-21
+            lessonNumbers:
+              - 3
+              - 4
+              - 5
+            type: cancel
+            original:
+              raw: Тех.мех.ИН МДК 02.02
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 26
+              rawGroupName: СТ1-21
+              rawLessonNumbers: 3-5
+              rawOriginal: Тех.мех.ИН МДК 02.02
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a72
+      - *a73
 diagnostics: []
-semanticHash: fcd63f5dd53245255e2b911efe8efca12334c0de24fe3074a779319b6bb9adf5
+semanticHash: ce554201c7aaaae335e353feab1d0668feb4246274bb03ee0d34b5f151963bd1
