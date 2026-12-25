@@ -5239,6 +5239,166 @@ dates:
                 sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
               status: scheduled
               replacements: []
+  2026-12-26:
+    date: 2026-12-26
+    day: Суббота
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-26
+        day: Суббота
+        weekType: numerator
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1b428d10f7e150abf6f2cfc7d5bf3afb130d5610e729863a2daf1cc8b17c7fa4
+          fetchedAt: 2026-12-25T16:27:34.588Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2dfef0-16c9"
+          lastModified: Fri, 25 Dec 2026 05:28:16 GMT
+    groups:
+      СТ1-41:
+        group: СТ1-41
+        date: 2026-12-26
+        day: Суббота
+        lessons:
+          - number: 1
+            variants:
+              - subject: МДК 01.02
+                teacher: Топчиян Е.А.
+                room: Б401
+                weekType: both
+                rawSubject: МДК 01.02 Топчиян Е.А.
+                rawTeacher: Топчиян Е.А.
+                rawRoom: Б401
+                sourceRow: 4
+            source: null
+            status: scheduled
+            replacements:
+              - replacement: &a4
+                  date: 2026-12-26
+                  group: СТ1-41
+                  lessonNumbers:
+                    - 1
+                    - 2
+                  type: add
+                  original: null
+                  replacement:
+                    raw: МДК 01.02 Топчиян Е.А.
+                    room: Б401
+                  source:
+                    shift: first
+                    row: 4
+                    rawGroupName: СТ1-41
+                    rawLessonNumbers: 1,2
+                    rawOriginal: ""
+                    rawReplacement: МДК 01.02 Топчиян Е.А.
+                    rawRoom: Б401
+                lessonNumber: 1
+                strategy: add
+          - number: 2
+            variants:
+              - subject: МДК 01.02
+                teacher: Топчиян Е.А.
+                room: Б401
+                weekType: both
+                rawSubject: МДК 01.02 Топчиян Е.А.
+                rawTeacher: Топчиян Е.А.
+                rawRoom: Б401
+                sourceRow: 4
+            source: null
+            status: scheduled
+            replacements:
+              - replacement: *a4
+                lessonNumber: 2
+                strategy: add
+          - number: 3
+            variants:
+              - subject: МДК 01.02
+                teacher: Топчиян Е.А.
+                room: Б101
+                weekType: both
+                subgroup: "2"
+                rawSubject: МДК 01.02 п/гр 2 Топчиян Е.А.
+                rawTeacher: Топчиян Е.А.
+                rawRoom: Б101
+                sourceRow: 5
+            source:
+              sheet: СТ 4 курс
+              rowStart: 43
+              rowEnd: 44
+              rawGroupName: СТ1-41/СТ1-42
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: scheduled
+            replacements:
+              - replacement:
+                  date: 2026-12-26
+                  group: СТ1-41
+                  lessonNumbers:
+                    - 3
+                  type: replace
+                  original:
+                    raw: МДК 03.01
+                  replacement:
+                    raw: МДК 01.02 п/гр 2 Топчиян Е.А.
+                    room: Б101
+                  source:
+                    shift: first
+                    row: 5
+                    rawGroupName: СТ1-41
+                    rawLessonNumbers: "3"
+                    rawOriginal: МДК 03.01
+                    rawReplacement: МДК 01.02 п/гр 2 Топчиян Е.А.
+                    rawRoom: Б101
+                lessonNumber: 3
+                strategy: subject-module-code
+          - number: 4
+            variants: []
+            source:
+              sheet: СТ 4 курс
+              rowStart: 45
+              rowEnd: 46
+              rawGroupName: СТ1-41/СТ1-42
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: cancelled
+            replacements:
+              - replacement: &a5
+                  date: 2026-12-26
+                  group: СТ1-41
+                  lessonNumbers:
+                    - 4
+                    - 5
+                  type: cancel
+                  original:
+                    raw: МДК 01.02
+                  replacement:
+                    raw: Снято
+                  source:
+                    shift: first
+                    row: 6
+                    rawGroupName: СТ1-41
+                    rawLessonNumbers: 4,5
+                    rawOriginal: МДК 01.02
+                    rawReplacement: Снято
+                    rawRoom: ""
+                lessonNumber: 4
+                strategy: subject-module-code
+          - number: 5
+            variants: []
+            source:
+              sheet: СТ 4 курс
+              rowStart: 47
+              rowEnd: 48
+              rawGroupName: СТ1-41/СТ1-42
+              sourceId: https://ygk.edu.yar.ru/pages/rasp/26-27/so.xlsx
+            status: cancelled
+            replacements:
+              - replacement: *a5
+                lessonNumber: 5
+                strategy: subject-module-code
+        unresolvedReplacements: []
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -5319,4 +5479,4 @@ diagnostics:
           sourceRow: 45
     sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
     sourceUrl: https://menu.sttec.yar.ru/timetable/rasp_first.html
-semanticHash: 5ac8ed397bcab7634ce52b31f9442954855951fa33bac8833afc28a4eb3d000b
+semanticHash: 817980880389faa9a3ea5709730455afc698614949ed0af7dc870714dfa14acd

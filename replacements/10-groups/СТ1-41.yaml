@@ -1641,6 +1641,89 @@ dates:
       - *a42
       - *a43
       - *a44
+  2026-12-26:
+    date: 2026-12-26
+    day: Суббота
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-26
+        day: Суббота
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1b428d10f7e150abf6f2cfc7d5bf3afb130d5610e729863a2daf1cc8b17c7fa4
+          fetchedAt: 2026-12-25T16:27:34.588Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2dfef0-16c9"
+          lastModified: Fri, 25 Dec 2026 05:28:16 GMT
+        replacements:
+          - &a45
+            date: 2026-12-26
+            group: СТ1-41
+            lessonNumbers:
+              - 1
+              - 2
+            type: add
+            original: null
+            replacement:
+              raw: МДК 01.02 Топчиян Е.А.
+              room: Б401
+            source:
+              shift: first
+              row: 4
+              rawGroupName: СТ1-41
+              rawLessonNumbers: 1,2
+              rawOriginal: ""
+              rawReplacement: МДК 01.02 Топчиян Е.А.
+              rawRoom: Б401
+          - &a46
+            date: 2026-12-26
+            group: СТ1-41
+            lessonNumbers:
+              - 3
+            type: replace
+            original:
+              raw: МДК 03.01
+            replacement:
+              raw: МДК 01.02 п/гр 2 Топчиян Е.А.
+              room: Б101
+            source:
+              shift: first
+              row: 5
+              rawGroupName: СТ1-41
+              rawLessonNumbers: "3"
+              rawOriginal: МДК 03.01
+              rawReplacement: МДК 01.02 п/гр 2 Топчиян Е.А.
+              rawRoom: Б101
+          - &a47
+            date: 2026-12-26
+            group: СТ1-41
+            lessonNumbers:
+              - 4
+              - 5
+            type: cancel
+            original:
+              raw: МДК 01.02
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 6
+              rawGroupName: СТ1-41
+              rawLessonNumbers: 4,5
+              rawOriginal: МДК 01.02
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a45
+      - *a46
+      - *a47
 diagnostics:
   - provider: ygk
     code: INVALID_REPLACEMENT_LESSON_NUMBER
@@ -1671,4 +1754,4 @@ diagnostics:
       date: 2026-09-28
       shift: first
       sourceSha256: d7c285a2ac984e80bb095454160508f2224089ef27597a00f65cf5d29188abaf
-semanticHash: 3946bfa70d8e9756af84987f9789ae763865d73aed0c4cc971116fac3cb7bbd0
+semanticHash: 6d9eca65d9203bff29c6d14938f88553e1b11d8397f51fc8a15f358b38c849e7

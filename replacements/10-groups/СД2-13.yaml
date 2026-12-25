@@ -3743,7 +3743,7 @@ dates:
         day: Пятница
         weekType: numerator
         shift: first
-        status: mutable
+        status: finalized
         source:
           id: https://menu.sttec.yar.ru/timetable/rasp_first.html
           fileName: rasp_first.html
@@ -3795,8 +3795,75 @@ dates:
               rawReplacement: История Россия Утешев В.В.
               rawRoom: ДОТ
         diagnostics: []
+        finalizedBy:
+          date: 2026-12-26
+          sourceId: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          sourceSha256: 1b428d10f7e150abf6f2cfc7d5bf3afb130d5610e729863a2daf1cc8b17c7fa4
     replacements:
       - *a105
       - *a106
+  2026-12-26:
+    date: 2026-12-26
+    day: Суббота
+    weekType: numerator
+    shifts:
+      first:
+        date: 2026-12-26
+        day: Суббота
+        weekType: numerator
+        shift: first
+        status: mutable
+        source:
+          id: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          fileName: rasp_first.html
+          sha256: 1b428d10f7e150abf6f2cfc7d5bf3afb130d5610e729863a2daf1cc8b17c7fa4
+          fetchedAt: 2026-12-25T16:27:34.588Z
+          url: https://menu.sttec.yar.ru/timetable/rasp_first.html
+          shift: first
+          etag: W/"6b2dfef0-16c9"
+          lastModified: Fri, 25 Dec 2026 05:28:16 GMT
+        replacements:
+          - &a107
+            date: 2026-12-26
+            group: СД2-13
+            lessonNumbers:
+              - 0
+              - 1
+            type: replace
+            original:
+              raw: Инж.граф.
+            replacement:
+              raw: Физкультура Червякова А.В
+              room: ДОТ
+            source:
+              shift: first
+              row: 10
+              rawGroupName: СД2-13
+              rawLessonNumbers: 0,1
+              rawOriginal: Инж.граф.
+              rawReplacement: Физкультура Червякова А.В
+              rawRoom: ДОТ
+          - &a108
+            date: 2026-12-26
+            group: СД2-13
+            lessonNumbers:
+              - 2
+            type: cancel
+            original:
+              raw: Физкультура
+            replacement:
+              raw: Снято
+            source:
+              shift: first
+              row: 11
+              rawGroupName: СД2-13
+              rawLessonNumbers: "2"
+              rawOriginal: Физкультура
+              rawReplacement: Снято
+              rawRoom: ""
+        diagnostics: []
+    replacements:
+      - *a107
+      - *a108
 diagnostics: []
-semanticHash: 1dc222bb09eabe2d5f54afee989d239f31b5e618fac4d6edd4800616c124b844
+semanticHash: 17599098ee47f51ff021c1c6ae16dd4e3b74468c4cb05355fadb1cdaa933a0b8

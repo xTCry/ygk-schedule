@@ -5281,7 +5281,7 @@
           "day": "Пятница",
           "weekType": "numerator",
           "shift": "first",
-          "status": "mutable",
+          "status": "finalized",
           "source": {
             "id": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
             "fileName": "rasp_first.html",
@@ -5366,7 +5366,12 @@
               }
             }
           ],
-          "diagnostics": []
+          "diagnostics": [],
+          "finalizedBy": {
+            "date": "2026-12-26",
+            "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+            "sourceSha256": "1b428d10f7e150abf6f2cfc7d5bf3afb130d5610e729863a2daf1cc8b17c7fa4"
+          }
         }
       },
       "replacements": [
@@ -5443,8 +5448,137 @@
           }
         }
       ]
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "day": "Суббота",
+      "weekType": "numerator",
+      "shifts": {
+        "first": {
+          "date": "2026-12-26",
+          "day": "Суббота",
+          "weekType": "numerator",
+          "shift": "first",
+          "status": "mutable",
+          "source": {
+            "id": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+            "fileName": "rasp_first.html",
+            "sha256": "1b428d10f7e150abf6f2cfc7d5bf3afb130d5610e729863a2daf1cc8b17c7fa4",
+            "fetchedAt": "2026-12-25T16:27:34.588Z",
+            "url": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+            "shift": "first",
+            "etag": "W/\"6b2dfef0-16c9\"",
+            "lastModified": "Fri, 25 Dec 2026 05:28:16 GMT"
+          },
+          "replacements": [
+            {
+              "date": "2026-12-26",
+              "group": "СТ1-23",
+              "lessonNumbers": [],
+              "type": "unknown",
+              "original": null,
+              "replacement": {
+                "raw": "День самоподготовки"
+              },
+              "source": {
+                "shift": "first",
+                "row": 21,
+                "rawGroupName": "СТ1-23",
+                "rawLessonNumbers": "",
+                "rawOriginal": "",
+                "rawReplacement": "День самоподготовки",
+                "rawRoom": ""
+              }
+            }
+          ],
+          "diagnostics": [
+            {
+              "provider": "ygk",
+              "code": "INVALID_REPLACEMENT_LESSON_NUMBER",
+              "severity": "warning",
+              "message": "Не удалось разобрать номер пары или диапазон из таблицы замен",
+              "fingerprint": "78df7d5804b578d9d1e32e020cf023ba73cf29045b866aa4e2b34a0e7342f8bf",
+              "sheet": "Замены: Первая смена",
+              "row": 21,
+              "normalizedGroup": "СТ1-23",
+              "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+              "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_first.html"
+            },
+            {
+              "provider": "ygk",
+              "code": "UNKNOWN_REPLACEMENT_TYPE",
+              "severity": "warning",
+              "message": "Строка замен не содержит данных, достаточных для определения действия",
+              "fingerprint": "bec413a59b57755ff96d0f292042f39f0f8e333174e0c14b01e0b2607884c1c5",
+              "sheet": "Замены: Первая смена",
+              "row": 21,
+              "normalizedGroup": "СТ1-23",
+              "rawValue": "СТ1-23 |  |  | День самоподготовки",
+              "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+              "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_first.html"
+            }
+          ]
+        }
+      },
+      "replacements": [
+        {
+          "date": "2026-12-26",
+          "group": "СТ1-23",
+          "lessonNumbers": [],
+          "type": "unknown",
+          "original": null,
+          "replacement": {
+            "raw": "День самоподготовки"
+          },
+          "source": {
+            "shift": "first",
+            "row": 21,
+            "rawGroupName": "СТ1-23",
+            "rawLessonNumbers": "",
+            "rawOriginal": "",
+            "rawReplacement": "День самоподготовки",
+            "rawRoom": ""
+          }
+        }
+      ]
     }
   },
-  "diagnostics": [],
-  "semanticHash": "22f772790a5991e2d86f0b71b628e9f41fe8c0eacb866d90fc1b952282fdc024"
+  "diagnostics": [
+    {
+      "provider": "ygk",
+      "code": "INVALID_REPLACEMENT_LESSON_NUMBER",
+      "severity": "warning",
+      "message": "Не удалось разобрать номер пары или диапазон из таблицы замен",
+      "fingerprint": "78df7d5804b578d9d1e32e020cf023ba73cf29045b866aa4e2b34a0e7342f8bf",
+      "sheet": "Замены: Первая смена",
+      "row": 21,
+      "normalizedGroup": "СТ1-23",
+      "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+      "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+      "context": {
+        "date": "2026-12-26",
+        "shift": "first",
+        "sourceSha256": "1b428d10f7e150abf6f2cfc7d5bf3afb130d5610e729863a2daf1cc8b17c7fa4"
+      }
+    },
+    {
+      "provider": "ygk",
+      "code": "UNKNOWN_REPLACEMENT_TYPE",
+      "severity": "warning",
+      "message": "Строка замен не содержит данных, достаточных для определения действия",
+      "fingerprint": "bec413a59b57755ff96d0f292042f39f0f8e333174e0c14b01e0b2607884c1c5",
+      "sheet": "Замены: Первая смена",
+      "row": 21,
+      "normalizedGroup": "СТ1-23",
+      "rawValue": "СТ1-23 |  |  | День самоподготовки",
+      "sourceId": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+      "sourceUrl": "https://menu.sttec.yar.ru/timetable/rasp_first.html",
+      "context": {
+        "date": "2026-12-26",
+        "shift": "first",
+        "sourceSha256": "1b428d10f7e150abf6f2cfc7d5bf3afb130d5610e729863a2daf1cc8b17c7fa4"
+      }
+    }
+  ],
+  "semanticHash": "c28c9fce247bfec47c4b6355f17204a934dca191de3067d609148045ee785608"
 }
